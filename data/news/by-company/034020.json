@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-11-29T03:44:19.137445Z",
+  "generated_at": "2026-11-29T19:13:50.042542Z",
   "company_name": "두산에너빌리티",
   "stock_code": "034020",
-  "status": "ok",
-  "last_successful_update": "2026-11-29T03:44:19.137445Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-11-29T19:13:50.042542Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "92e91e2be685bbf4",
@@ -1840,34 +1845,45 @@
       ]
     },
     {
-      "cluster_id": "707dcd4f75933a0c",
+      "cluster_id": "fd18c7ac5a7c49c0",
       "company_name": "두산에너빌리티",
       "stock_code": "034020",
-      "representative_title": "인사하는 두산에너빌리티 현장소장",
-      "representative_url": "https://yna.co.kr/view/PYH20260830078300013?input=1196m",
-      "representative_source": "yna.co.kr",
+      "representative_title": "수은, 두산에너빌리티 'SMR 전용 공장' 신설에 7,000억 지원",
+      "representative_url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990040.html",
+      "representative_source": "news.tvchosun.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-08-30T14:52:00Z",
-      "last_published_at": "2026-08-30T14:52:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
+      "first_published_at": "2026-11-29T03:52:00Z",
+      "last_published_at": "2026-11-29T15:48:00Z",
+      "article_count": 10,
+      "domestic_article_count": 10,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "yna.co.kr"
+        "dailian.co.kr",
+        "delighti.co.kr",
+        "edaily.co.kr",
+        "fnnews.com",
+        "knnews.co.kr",
+        "kpenews.com",
+        "news.tvchosun.com",
+        "sedaily.com",
+        "vegannews.co.kr",
+        "view.asiae.co.kr"
       ],
       "categories": [
-        "인사·M&A"
+        "공급·규제",
+        "투자·생산"
       ],
       "event_keywords": [
-        "personnel"
+        " 000억",
+        " 7000억",
+        "production"
       ],
-      "importance_score": 50,
-      "importance_level": "watch",
+      "importance_score": 30,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
@@ -1875,11 +1891,239 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "인사하는 두산에너빌리티 현장소장",
-          "url": "https://yna.co.kr/view/PYH20260830078300013?input=1196m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-08-30T23:52:00+09:00",
+          "title": "두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+          "url": "https://vegannews.co.kr/news/article.html?no=413508",
+          "source": "vegannews.co.kr",
+          "source_domain": "vegannews.co.kr",
+          "published_at": "2026-11-30T00:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 생산공장 신설에 7000억원 금융 지원",
+          "url": "https://fnnews.com/news/202611291606432899",
+          "source": "fnnews.com",
+          "source_domain": "fnnews.com",
+          "published_at": "2026-11-29T19:57:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "두산에너빌리티 SMR 공장에 수출입은행 7000억원 지원",
+          "url": "https://knnews.co.kr/news/articleView.php?idxno=1556141",
+          "source": "knnews.co.kr",
+          "source_domain": "knnews.co.kr",
+          "published_at": "2026-11-29T17:12:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수은, 두산에너빌리티 에 7000억원 지원…연간 SMR 20기 생산기반 구축",
+          "url": "https://dailian.co.kr/news/view/1720978?sc=Naver",
+          "source": "dailian.co.kr",
+          "source_domain": "dailian.co.kr",
+          "published_at": "2026-11-29T15:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "두산에너빌리티 , SMR 전용공장 신설..수출입은행 7000억 금융 지원",
+          "url": "https://kpenews.com/View.aspx?No=4334441",
+          "source": "kpenews.com",
+          "source_domain": "kpenews.com",
+          "published_at": "2026-11-29T15:40:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수은, 두산에너빌리티 ‘SMR 공장’에 7000억 지원",
+          "url": "https://sedaily.com/article/20120279",
+          "source": "sedaily.com",
+          "source_domain": "sedaily.com",
+          "published_at": "2026-11-29T15:40:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "한국수출입은행, 두산에너빌리티 SMR 공장 신설에 7000억원 금융 지원",
+          "url": "https://delighti.co.kr/news/articleView.html?idxno=125860",
+          "source": "delighti.co.kr",
+          "source_domain": "delighti.co.kr",
+          "published_at": "2026-11-29T15:16:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 공장 신설에 7000억원 투입",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01731846645650640",
+          "source": "edaily.co.kr",
+          "source_domain": "edaily.co.kr",
+          "published_at": "2026-11-29T14:25:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수은, 두산에너빌리티 SMR 생산공장 신설에 7000억원 지원",
+          "url": "https://view.asiae.co.kr/article/2026112913395090752",
+          "source": "view.asiae.co.kr",
+          "source_domain": "view.asiae.co.kr",
+          "published_at": "2026-11-29T13:39:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "수은, 두산에너빌리티 'SMR 전용 공장' 신설에 7,000억 지원",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990040.html",
+          "source": "news.tvchosun.com",
+          "source_domain": "news.tvchosun.com",
+          "published_at": "2026-11-29T12:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "69619e272ea0fc40",
+      "company_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "representative_title": "두산에너빌리티 주가, '5만빌리티' 재도전 VS 조정…美 원전주도 '빙긋...",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=631726",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-29T15:16:00Z",
+      "last_published_at": "2026-11-29T15:16:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "주가·투자의견"
+      ],
+      "event_keywords": [],
+      "importance_score": 0,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5",
+        "단순 주가·종목 추천 -25"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "두산에너빌리티 주가, '5만빌리티' 재도전 VS 조정…美 원전주도 '빙긋...",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=631726",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-11-30T00:16:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "922b3b7d536a9a48",
+      "company_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "representative_title": "두산에너빌리티 ·창원상의, 취약계층 난방비 1억8000만원 기탁",
+      "representative_url": "https://gndomin.com/news/articleView.html?idxno=498864",
+      "representative_source": "gndomin.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-29T08:52:00Z",
+      "last_published_at": "2026-11-29T08:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "gndomin.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [
+        " 1억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "두산에너빌리티 ·창원상의, 취약계층 난방비 1억8000만원 기탁",
+          "url": "https://gndomin.com/news/articleView.html?idxno=498864",
+          "source": "gndomin.com",
+          "source_domain": "gndomin.com",
+          "published_at": "2026-11-29T17:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "27a64fd967e5fb91",
+      "company_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "representative_title": "수출입은행, 두산에너빌리티 에 7000억원 지원…공급망안정화기금 82.9%",
+      "representative_url": "https://sateconomy.co.kr/news/view/1065602194305064",
+      "representative_source": "sateconomy.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-29T08:40:00Z",
+      "last_published_at": "2026-11-29T08:40:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "sateconomy.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        " 7000억",
+        "supply"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "수출입은행, 두산에너빌리티 에 7000억원 지원…공급망안정화기금 82.9%",
+          "url": "https://sateconomy.co.kr/news/view/1065602194305064",
+          "source": "sateconomy.co.kr",
+          "source_domain": "sateconomy.co.kr",
+          "published_at": "2026-11-29T17:40:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -2144,179 +2388,6 @@
           "source": "fnnews.com",
           "source_domain": "fnnews.com",
           "published_at": "2026-11-27T17:58:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "a4fe7ce94bcf1621",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "두산에너빌리티 , 영주 ‘트리븐 가흥’ 분양…12월 3일 1순위 청약",
-      "representative_url": "https://fntimes.com/html/view.php?ud=202611271628587107048b718333_18",
-      "representative_source": "fntimes.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T08:22:00Z",
-      "last_published_at": "2026-11-27T08:22:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "fntimes.com"
-      ],
-      "categories": [
-        "공급·규제",
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "두산에너빌리티 , 영주 ‘트리븐 가흥’ 분양…12월 3일 1순위 청약",
-          "url": "https://fntimes.com/html/view.php?ud=202611271628587107048b718333_18",
-          "source": "fntimes.com",
-          "source_domain": "fntimes.com",
-          "published_at": "2026-11-27T17:22:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "96f1ffc2aaa94977",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "두산에너빌리티 , 영주 ‘트리븐 가흥’ 765가구 분양",
-      "representative_url": "https://lawissue.co.kr/view.php?ud=20261127163533615367191f6c6e_12",
-      "representative_source": "lawissue.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T07:38:00Z",
-      "last_published_at": "2026-11-27T07:38:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "lawissue.co.kr"
-      ],
-      "categories": [
-        "공급·규제"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "두산에너빌리티 , 영주 ‘트리븐 가흥’ 765가구 분양",
-          "url": "https://lawissue.co.kr/view.php?ud=20261127163533615367191f6c6e_12",
-          "source": "lawissue.co.kr",
-          "source_domain": "lawissue.co.kr",
-          "published_at": "2026-11-27T16:38:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "7465433adf73a5a0",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "[분양 NOW] 포스코이앤씨, 한신공영, BS한양, 태영건설, 두산에너빌리티",
-      "representative_url": "https://wikileaks-kr.org/news/articleView.html?idxno=195404",
-      "representative_source": "wikileaks-kr.org",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T06:08:00Z",
-      "last_published_at": "2026-11-27T06:08:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "wikileaks-kr.org"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[분양 NOW] 포스코이앤씨, 한신공영, BS한양, 태영건설, 두산에너빌리티",
-          "url": "https://wikileaks-kr.org/news/articleView.html?idxno=195404",
-          "source": "wikileaks-kr.org",
-          "source_domain": "wikileaks-kr.org",
-          "published_at": "2026-11-27T15:08:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "67b6b4cbf9be3c29",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "두산에너빌리티 , 경북 영주시 ‘트리븐 가흥’ 27일 견본주택 오픈",
-      "representative_url": "https://viva100.com/article/20261127500464",
-      "representative_source": "viva100.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T06:00:00Z",
-      "last_published_at": "2026-11-27T06:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "viva100.com"
-      ],
-      "categories": [
-        "공급·규제"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "두산에너빌리티 , 경북 영주시 ‘트리븐 가흥’ 27일 견본주택 오픈",
-          "url": "https://viva100.com/article/20261127500464",
-          "source": "viva100.com",
-          "source_domain": "viva100.com",
-          "published_at": "2026-11-27T15:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
