@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-11-30T04:13:30.244091Z",
+  "generated_at": "2026-12-01T00:03:22.821740Z",
   "company_name": "SK하이닉스",
   "stock_code": "000660",
-  "status": "ok",
-  "last_successful_update": "2026-11-30T04:13:30.244091Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-01T00:03:22.821740Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "5477dd9d3631a44e",
@@ -4078,196 +4083,15 @@
       ]
     },
     {
-      "cluster_id": "9c04554462bc6250",
+      "cluster_id": "69fcb8e6b37d771a",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "최태원 회장 \" SK하이닉스 , 일본 반도체 공장 설립 검토\"...그간 입장 반...",
-      "representative_url": "https://zdnet.co.kr/view?no=20260831161528",
-      "representative_source": "zdnet.co.kr",
+      "representative_title": "[속보]삼성전자 1.41%, SK하이닉스 2.26% 나란히 상승 출발",
+      "representative_url": "https://newsis.com/view/NISX20261201_0003889933",
+      "representative_source": "newsis.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-08-31T07:20:00Z",
-      "last_published_at": "2026-08-31T15:43:00Z",
-      "article_count": 13,
-      "domestic_article_count": 13,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "delighti.co.kr",
-        "g-enews.com",
-        "greened.kr",
-        "hankookilbo.com",
-        "joongangenews.com",
-        "kmib.co.kr",
-        "mbnmoney.mbn.co.kr",
-        "newsis.com",
-        "newsway.co.kr",
-        "segye.com",
-        "tfmedia.co.kr",
-        "zdnet.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "executive",
-        "production"
-      ],
-      "importance_score": 50,
-      "importance_level": "watch",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "日도 “ SK하이닉스 오라” 유치 총력… 최태원 “공장 설립 검토”",
-          "url": "https://kmib.co.kr/article/view.asp?arcid=9000007828&cp=nv",
-          "source": "kmib.co.kr",
-          "source_domain": "kmib.co.kr",
-          "published_at": "2026-09-01T00:43:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "[종합] SK하이닉스 \"일본 합작공장 검토 사실 아냐\"…최태원 회장 발언...",
-          "url": "https://joongangenews.com/news/articleView.html?idxno=544342",
-          "source": "joongangenews.com",
-          "source_domain": "joongangenews.com",
-          "published_at": "2026-09-01T00:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 반도체 공장 일본에도 들어서나…최태원 “검토 중, 논의가...",
-          "url": "https://segye.com/newsView/20260831517902?OutUrl=naver",
-          "source": "segye.com",
-          "source_domain": "segye.com",
-          "published_at": "2026-08-31T19:56:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 \"日 전역 살펴보고 있다\"… SK하이닉스 \"합작공장 검토는 아냐\"",
-          "url": "https://g-enews.com/view.php?ud=20260831194303802727fa31d75c_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-08-31T19:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 \"日 반도체 공장 검토\"… SK하이닉스 , 합작공장은 부인(종합)",
-          "url": "https://newsway.co.kr/news/view?ud=2026083119105184870",
-          "source": "newsway.co.kr",
-          "source_domain": "newsway.co.kr",
-          "published_at": "2026-08-31T19:12:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 \"최태원 회장 日 반도체 합작 공장 설립 추진 사실아냐\"",
-          "url": "https://tfmedia.co.kr/news/article.html?no=206880",
-          "source": "tfmedia.co.kr",
-          "source_domain": "tfmedia.co.kr",
-          "published_at": "2026-08-31T18:54:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "日미야기현 “ SK하이닉스 오라” 유치 총력전… 최태원 “일본 공장 검...",
-          "url": "https://kmib.co.kr/article/view.asp?arcid=9000007748&cp=nv",
-          "source": "kmib.co.kr",
-          "source_domain": "kmib.co.kr",
-          "published_at": "2026-08-31T18:39:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 , 일본에 반도체 공장 짓나... 최태원 \"검토 끝나면 밝히겠다...",
-          "url": "https://hankookilbo.com/news/article/A2026083116500001692?did=NA",
-          "source": "hankookilbo.com",
-          "source_domain": "hankookilbo.com",
-          "published_at": "2026-08-31T18:03:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 회장 \" SK하이닉스 , 일본 내 반도체 합작공장 설립 검토 중\"",
-          "url": "https://delighti.co.kr/news/articleView.html?idxno=121075",
-          "source": "delighti.co.kr",
-          "source_domain": "delighti.co.kr",
-          "published_at": "2026-08-31T16:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 회장 \" SK하이닉스 , 日 반도체 합작공장 검토\"",
-          "url": "https://newsis.com/view/NISX20260831_0003770044",
-          "source": "newsis.com",
-          "source_domain": "newsis.com",
-          "published_at": "2026-08-31T16:47:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 \" SK하이닉스 , 일본에 반도체 합작공장 검토\"",
-          "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005912075",
-          "source": "mbnmoney.mbn.co.kr",
-          "source_domain": "mbnmoney.mbn.co.kr",
-          "published_at": "2026-08-31T16:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 회장 \" SK하이닉스 , 일본 반도체 공장 설립 검토\"...그간 입장 반...",
-          "url": "https://zdnet.co.kr/view?no=20260831161528",
-          "source": "zdnet.co.kr",
-          "source_domain": "zdnet.co.kr",
-          "published_at": "2026-08-31T16:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "최태원 회장 \" SK하이닉스 , 일본에 반도체 합작공장 설립 검토\"",
-          "url": "https://greened.kr/news/articleView.html?idxno=348848",
-          "source": "greened.kr",
-          "source_domain": "greened.kr",
-          "published_at": "2026-08-31T16:20:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "014baf20b6ee13b3",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "[투데이온] SK하이닉스 , 3나노 설계 인력 확충…커스텀 HBM 채비",
-      "representative_url": "https://the-today.com/news/articleView.html?idxno=94290",
-      "representative_source": "the-today.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T03:12:00Z",
-      "last_published_at": "2026-11-30T03:12:00Z",
+      "first_published_at": "2026-12-01T00:02:00Z",
+      "last_published_at": "2026-12-01T00:02:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -4275,10 +4099,284 @@
         "naver"
       ],
       "source_domains": [
-        "the-today.com"
+        "newsis.com"
       ],
       "categories": [
-        "기술·제품"
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[속보]삼성전자 1.41%, SK하이닉스 2.26% 나란히 상승 출발",
+          "url": "https://newsis.com/view/NISX20261201_0003889933",
+          "source": "newsis.com",
+          "source_domain": "newsis.com",
+          "published_at": "2026-12-01T09:02:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c5b6f73229e688c6",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 , 미국 ADR 강세…12월 국내 반도체주 상승 기대감",
+      "representative_url": "https://jemin.com/news/articleView.html?idxno=849064",
+      "representative_source": "jemin.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T23:32:00Z",
+      "last_published_at": "2026-11-30T23:32:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "jemin.com"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "실적",
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 미국 ADR 강세…12월 국내 반도체주 상승 기대감",
+          "url": "https://jemin.com/news/articleView.html?idxno=849064",
+          "source": "jemin.com",
+          "source_domain": "jemin.com",
+          "published_at": "2026-12-01T08:32:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0b1fa41be0d1e7fc",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "[온체인 주식선물] SK하이닉스 , 정규장 종가보다 2.01% 웃돈",
+      "representative_url": "https://tokenpost.kr/news/insights/446844",
+      "representative_source": "tokenpost.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T23:32:00Z",
+      "last_published_at": "2026-11-30T23:32:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "tokenpost.kr"
+      ],
+      "categories": [
+        "기술·제품",
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[온체인 주식선물] SK하이닉스 , 정규장 종가보다 2.01% 웃돈",
+          "url": "https://tokenpost.kr/news/insights/446844",
+          "source": "tokenpost.kr",
+          "source_domain": "tokenpost.kr",
+          "published_at": "2026-12-01T08:32:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "1b2e1cd8ba208089",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "美 반도체주 훈풍에 프리마켓 강세…삼성전자· SK하이닉스 상승",
+      "representative_url": "https://ziksir.com/news/articleView.html?idxno=155252",
+      "representative_source": "ziksir.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T23:20:00Z",
+      "last_published_at": "2026-11-30T23:20:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "ziksir.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "美 반도체주 훈풍에 프리마켓 강세…삼성전자· SK하이닉스 상승",
+          "url": "https://ziksir.com/news/articleView.html?idxno=155252",
+          "source": "ziksir.com",
+          "source_domain": "ziksir.com",
+          "published_at": "2026-12-01T08:20:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "bd1f8f32519e2ad7",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "[핀포인트] [ SK하이닉스 ] 가동률 100%에도 점유율 하락…생산 전략 비상",
+      "representative_url": "https://news.dealsitetv.com/articles/179236",
+      "representative_source": "news.dealsitetv.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T23:02:00Z",
+      "last_published_at": "2026-11-30T23:02:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "news.dealsitetv.com"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[핀포인트] [ SK하이닉스 ] 가동률 100%에도 점유율 하락…생산 전략 비상",
+          "url": "https://news.dealsitetv.com/articles/179236",
+          "source": "news.dealsitetv.com",
+          "source_domain": "news.dealsitetv.com",
+          "published_at": "2026-12-01T08:02:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "036fba4d33e38e93",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "마이크론 6.73%· SK하이닉스 ADR 6.66% 급등… HBM 호황 국내 장비주 훈풍...",
+      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509815",
+      "representative_source": "pinpointnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T22:38:00Z",
+      "last_published_at": "2026-11-30T22:38:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "pinpointnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "hbm"
+      ],
+      "importance_score": 0,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5",
+        "단순 주가·종목 추천 -25"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "마이크론 6.73%· SK하이닉스 ADR 6.66% 급등… HBM 호황 국내 장비주 훈풍...",
+          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509815",
+          "source": "pinpointnews.co.kr",
+          "source_domain": "pinpointnews.co.kr",
+          "published_at": "2026-12-01T07:38:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "5a0f1e14bbcf0df0",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "[ SK하이닉스 개편] ② HBM 4 이후 글로벌 전략…미주 R&D·패키징 힘 싣나",
+      "representative_url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202611301021314690155",
+      "representative_source": "dnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T21:00:00Z",
+      "last_published_at": "2026-11-30T21:00:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "dnews.co.kr"
+      ],
+      "categories": [
+        "기술·제품",
+        "인사·M&A"
       ],
       "event_keywords": [
         "hbm"
@@ -4293,11 +4391,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "[투데이온] SK하이닉스 , 3나노 설계 인력 확충…커스텀 HBM 채비",
-          "url": "https://the-today.com/news/articleView.html?idxno=94290",
-          "source": "the-today.com",
-          "source_domain": "the-today.com",
-          "published_at": "2026-11-30T12:12:00+09:00",
+          "title": "[ SK하이닉스 개편] ② HBM 4 이후 글로벌 전략…미주 R&D·패키징 힘 싣나",
+          "url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202611301021314690155",
+          "source": "dnews.co.kr",
+          "source_domain": "dnews.co.kr",
+          "published_at": "2026-12-01T06:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -4305,15 +4403,15 @@
       ]
     },
     {
-      "cluster_id": "2377824aed82821a",
+      "cluster_id": "c52f03b8b9e83a13",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "한은 \"반도체 호황, 삼성· SK하이닉스 쏠림 심화…국내 파급효과 제한\"",
-      "representative_url": "https://youthdaily.co.kr/news/article.html?no=230512",
-      "representative_source": "youthdaily.co.kr",
+      "representative_title": "[ SK하이닉스 개편] ① HBM 넘어 ‘맞춤형·차세대 AI 메모리’로…개발체...",
+      "representative_url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202611301020205510154",
+      "representative_source": "dnews.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T03:10:00Z",
-      "last_published_at": "2026-11-30T03:10:00Z",
+      "first_published_at": "2026-11-30T21:00:00Z",
+      "last_published_at": "2026-11-30T21:00:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -4321,9 +4419,58 @@
         "naver"
       ],
       "source_domains": [
-        "youthdaily.co.kr"
+        "dnews.co.kr"
       ],
       "categories": [
+        "기술·제품",
+        "실적"
+      ],
+      "event_keywords": [
+        "ai_memory",
+        "hbm"
+      ],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[ SK하이닉스 개편] ① HBM 넘어 ‘맞춤형·차세대 AI 메모리’로…개발체...",
+          "url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202611301020205510154",
+          "source": "dnews.co.kr",
+          "source_domain": "dnews.co.kr",
+          "published_at": "2026-12-01T06:00:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "ac2bff4e5a7aa55b",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "고점서 59% 빠진 SK하이닉스 …목표가 105만 vs 264만원, 왜 이렇게 갈렸...",
+      "representative_url": "https://segye.com/newsView/20261201501168?OutUrl=naver",
+      "representative_source": "segye.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T20:02:00Z",
+      "last_published_at": "2026-11-30T20:02:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "segye.com"
+      ],
+      "categories": [
+        "기술·제품",
         "실적"
       ],
       "event_keywords": [],
@@ -4336,11 +4483,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "한은 \"반도체 호황, 삼성· SK하이닉스 쏠림 심화…국내 파급효과 제한\"",
-          "url": "https://youthdaily.co.kr/news/article.html?no=230512",
-          "source": "youthdaily.co.kr",
-          "source_domain": "youthdaily.co.kr",
-          "published_at": "2026-11-30T12:10:00+09:00",
+          "title": "고점서 59% 빠진 SK하이닉스 …목표가 105만 vs 264만원, 왜 이렇게 갈렸...",
+          "url": "https://segye.com/newsView/20261201501168?OutUrl=naver",
+          "source": "segye.com",
+          "source_domain": "segye.com",
+          "published_at": "2026-12-01T05:02:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -4348,192 +4495,15 @@
       ]
     },
     {
-      "cluster_id": "c2746c635950a956",
+      "cluster_id": "e6b35dd6210b81e1",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "美 청문회 서는 젠슨 황에 쏠린 눈…삼성· SK하이닉스 HBM 등 K반도체 영...",
-      "representative_url": "https://newsis.com/view/NISX20261130_0003888346",
-      "representative_source": "newsis.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:55:00Z",
-      "last_published_at": "2026-11-30T02:55:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsis.com"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "hbm"
-      ],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "美 청문회 서는 젠슨 황에 쏠린 눈…삼성· SK하이닉스 HBM 등 K반도체 영...",
-          "url": "https://newsis.com/view/NISX20261130_0003888346",
-          "source": "newsis.com",
-          "source_domain": "newsis.com",
-          "published_at": "2026-11-30T11:55:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "c0715d9dcbfe1812",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "게임 접속하면 SK하이닉스 ·스페이스X 주식 추첨…SK증권, 넥슨과 제휴 ...",
-      "representative_url": "https://pointe.co.kr/news/articleView.html?idxno=88629",
-      "representative_source": "pointe.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:46:00Z",
-      "last_published_at": "2026-11-30T02:46:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pointe.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "게임 접속하면 SK하이닉스 ·스페이스X 주식 추첨…SK증권, 넥슨과 제휴 ...",
-          "url": "https://pointe.co.kr/news/articleView.html?idxno=88629",
-          "source": "pointe.co.kr",
-          "source_domain": "pointe.co.kr",
-          "published_at": "2026-11-30T11:46:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "1f4eaf7a2678cf86",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "SK하이닉스 , 이천 다회용기 73만개 순환..자활 일자리 20명",
-      "representative_url": "https://4th.kr/news/articleView.html?idxno=2122979",
-      "representative_source": "4th.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:36:00Z",
-      "last_published_at": "2026-11-30T02:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "4th.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 , 이천 다회용기 73만개 순환..자활 일자리 20명",
-          "url": "https://4th.kr/news/articleView.html?idxno=2122979",
-          "source": "4th.kr",
-          "source_domain": "4th.kr",
-          "published_at": "2026-11-30T11:36:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "5bb0daf2335ef69c",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "KOSPI Rises 4 % Intraday to 5 , 117 . 88 ; SK Hynix Gains 7 . 66 %",
-      "representative_url": "https://econotimes.com/KOSPI-Rises-4-Intraday-to-5-117-88-SK-Hynix-Gains-7-66-1781574",
-      "representative_source": "econotimes.com",
-      "representative_language": "English",
-      "first_published_at": "2026-11-30T02:30:00Z",
-      "last_published_at": "2026-11-30T02:30:00Z",
-      "article_count": 1,
-      "domestic_article_count": 0,
-      "international_article_count": 1,
-      "providers": [
-        "gdelt"
-      ],
-      "source_domains": [
-        "econotimes.com"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "KOSPI Rises 4 % Intraday to 5 , 117 . 88 ; SK Hynix Gains 7 . 66 %",
-          "url": "https://econotimes.com/KOSPI-Rises-4-Intraday-to-5-117-88-SK-Hynix-Gains-7-66-1781574",
-          "source": "econotimes.com",
-          "source_domain": "econotimes.com",
-          "published_at": "2026-11-30T02:30:00Z",
-          "language": "English",
-          "region": "international",
-          "provider": "GDELT"
-        }
-      ]
-    },
-    {
-      "cluster_id": "20bdeeb2c9352626",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자· SK하이닉스 반등 기...",
-      "representative_url": "https://ddaily.co.kr/page/view/2026113011003988496",
+      "representative_title": "AI 투자 불확실성에도… SK하이닉스 , HBM 앞세워 성장세 잇는다",
+      "representative_url": "https://ddaily.co.kr/page/view/2026113016051924245",
       "representative_source": "ddaily.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:10:00Z",
-      "last_published_at": "2026-11-30T02:10:00Z",
+      "first_published_at": "2026-11-30T08:22:00Z",
+      "last_published_at": "2026-11-30T08:22:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -4544,160 +4514,30 @@
         "ddaily.co.kr"
       ],
       "categories": [
-        "공급·규제",
         "기술·제품",
-        "주가·투자의견",
+        "실적",
         "투자·생산"
       ],
       "event_keywords": [
-        "supply"
+        "hbm",
+        "investment"
       ],
-      "importance_score": 30,
+      "importance_score": 35,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자· SK하이닉스 반등 기...",
-          "url": "https://ddaily.co.kr/page/view/2026113011003988496",
+          "title": "AI 투자 불확실성에도… SK하이닉스 , HBM 앞세워 성장세 잇는다",
+          "url": "https://ddaily.co.kr/page/view/2026113016051924245",
           "source": "ddaily.co.kr",
           "source_domain": "ddaily.co.kr",
-          "published_at": "2026-11-30T11:10:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "d4fd837f4c5eb89d",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "[ 특징주 ] 삼성전자 3 %· SK하이닉스 6 % ↑⋯증안펀드 기대감",
-      "representative_url": "https://inews24.com/view/2031680",
-      "representative_source": "inews24.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T01:45:00Z",
-      "last_published_at": "2026-11-30T01:45:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "gdelt"
-      ],
-      "source_domains": [
-        "inews24.com"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[ 특징주 ] 삼성전자 3 %· SK하이닉스 6 % ↑⋯증안펀드 기대감",
-          "url": "https://inews24.com/view/2031680",
-          "source": "inews24.com",
-          "source_domain": "inews24.com",
-          "published_at": "2026-11-30T01:45:00Z",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "GDELT"
-        }
-      ]
-    },
-    {
-      "cluster_id": "24ff548bbea2cf9e",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "[특징주] SK하이닉스 주가, 8%대 급등... 120만원 돌파",
-      "representative_url": "https://ggilbo.com/news/articleView.html?idxno=1196271",
-      "representative_source": "ggilbo.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T01:24:00Z",
-      "last_published_at": "2026-11-30T01:24:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "ggilbo.com"
-      ],
-      "categories": [
-        "기술·제품",
-        "주가·투자의견"
-      ],
-      "event_keywords": [],
-      "importance_score": 0,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[특징주] SK하이닉스 주가, 8%대 급등... 120만원 돌파",
-          "url": "https://ggilbo.com/news/articleView.html?idxno=1196271",
-          "source": "ggilbo.com",
-          "source_domain": "ggilbo.com",
-          "published_at": "2026-11-30T10:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "36a6144639950a4e",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "삼성전자· SK하이닉스 도 연결됐다…CXL 관련주 러브콜 쏟아진다",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509473",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T01:02:00Z",
-      "last_published_at": "2026-11-30T01:02:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "기술·제품"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성전자· SK하이닉스 도 연결됐다…CXL 관련주 러브콜 쏟아진다",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509473",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-11-30T10:02:00+09:00",
+          "published_at": "2026-11-30T17:22:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-11-30T04:13:30.244091Z",
+  "generated_at": "2026-12-01T00:03:22.821740Z",
   "company_name": "삼성중공업",
   "stock_code": "010140",
-  "status": "ok",
-  "last_successful_update": "2026-11-30T04:13:30.244091Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-01T00:03:22.821740Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "ecc71115a95e4be8",
@@ -3233,205 +3238,42 @@
       ]
     },
     {
-      "cluster_id": "4a027655214c55db",
+      "cluster_id": "5db481e632ab2d31",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 컨테이너선 2척 4445억원 수주",
-      "representative_url": "https://magazine.hankyung.com/business/article/202608313483b",
-      "representative_source": "magazine.hankyung.com",
+      "representative_title": "HD현대중공업, 12월 조선 상장기업 브랜드평판 1위... 삼성중공업 ·HD한국...",
+      "representative_url": "https://thebigdata.co.kr/view.php?ud=202612010745594087d0a8833aad_23",
+      "representative_source": "thebigdata.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-08-31T02:17:00Z",
-      "last_published_at": "2026-08-31T09:16:00Z",
-      "article_count": 15,
-      "domestic_article_count": 15,
+      "first_published_at": "2026-11-30T22:50:00Z",
+      "last_published_at": "2026-11-30T22:50:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "busan.com",
-        "cnbnews.com",
-        "dt.co.kr",
-        "ebn.co.kr",
-        "gndomin.com",
-        "inews24.com",
-        "inthenews.co.kr",
-        "magazine.hankyung.com",
-        "metroseoul.co.kr",
-        "news.lghellovision.net",
-        "newsian.co.kr",
-        "newslock.co.kr",
-        "pointdaily.co.kr",
-        "weekly.hankooki.com",
-        "whitepaper.co.kr"
+        "thebigdata.co.kr"
       ],
       "categories": [
-        "공급·규제",
-        "기타",
-        "실적",
-        "주가·투자의견",
-        "투자·생산"
+        "기타"
       ],
-      "event_keywords": [
-        " 4445억",
-        " 445억"
-      ],
-      "importance_score": 40,
-      "importance_level": "watch",
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
         "최근 24시간 +5"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 컨테이너운반선 2척·4445억 규모 수주",
-          "url": "https://gndomin.com/news/articleView.html?idxno=487412",
-          "source": "gndomin.com",
-          "source_domain": "gndomin.com",
-          "published_at": "2026-08-31T18:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너운반선 2척 4445억 수주…목표 107% 달성",
-          "url": "https://whitepaper.co.kr/news/articleView.html?idxno=266200",
-          "source": "whitepaper.co.kr",
-          "source_domain": "whitepaper.co.kr",
-          "published_at": "2026-08-31T16:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 수주···\"상선 목표 초과 달성\"",
-          "url": "https://cnbnews.com/news/articleView.html?idxno=1013553",
-          "source": "cnbnews.com",
-          "source_domain": "cnbnews.com",
-          "published_at": "2026-08-31T15:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 수주…올해 상선 목표 107% 달성",
-          "url": "https://metroseoul.co.kr/article/20260831500471",
-          "source": "metroseoul.co.kr",
-          "source_domain": "metroseoul.co.kr",
-          "published_at": "2026-08-31T15:36:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형컨선 2척 4445억 원 수주…상선 목표 107% 달성",
-          "url": "https://busan.com/view/busan/view.php?code=2026083114582252779",
-          "source": "busan.com",
-          "source_domain": "busan.com",
-          "published_at": "2026-08-31T15:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 수주…상선 목표 107% 달성",
-          "url": "https://pointdaily.co.kr/news/articleView.html?idxno=317354",
-          "source": "pointdaily.co.kr",
-          "source_domain": "pointdaily.co.kr",
-          "published_at": "2026-08-31T14:42:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너운반선 2척 4,445억원 수주",
-          "url": "https://news.lghellovision.net/news/articleView.html?idxno=553080",
-          "source": "news.lghellovision.net",
-          "source_domain": "news.lghellovision.net",
-          "published_at": "2026-08-31T14:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 4445억원 수주…상선 목표 107% 달성",
-          "url": "https://ebn.co.kr/news/articleView.html?idxno=1722314",
-          "source": "ebn.co.kr",
-          "source_domain": "ebn.co.kr",
-          "published_at": "2026-08-31T14:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 4445억원 수주…상선 목표 초과",
-          "url": "https://inthenews.co.kr/news/article.html?no=91178",
-          "source": "inthenews.co.kr",
-          "source_domain": "inthenews.co.kr",
-          "published_at": "2026-08-31T13:34:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 아프리카서 컨테이너선 2척 수주…4445억원 규모",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7181508",
-          "source": "weekly.hankooki.com",
-          "source_domain": "weekly.hankooki.com",
-          "published_at": "2026-08-31T12:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너운반선 2척 4445억원 수주",
-          "url": "https://newsian.co.kr/news/articleView.html?idxno=94508",
-          "source": "newsian.co.kr",
-          "source_domain": "newsian.co.kr",
-          "published_at": "2026-08-31T12:04:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 4445억원에 수주... 상선 목표 초과 달성",
-          "url": "https://newslock.co.kr/news/articleView.html?idxno=135061",
-          "source": "newslock.co.kr",
-          "source_domain": "newslock.co.kr",
-          "published_at": "2026-08-31T11:28:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너선 2척 4445억원 수주",
-          "url": "https://magazine.hankyung.com/business/article/202608313483b",
-          "source": "magazine.hankyung.com",
-          "source_domain": "magazine.hankyung.com",
-          "published_at": "2026-08-31T11:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너운반선 2척 4445억원에 수주",
-          "url": "https://dt.co.kr/article/12081107",
-          "source": "dt.co.kr",
-          "source_domain": "dt.co.kr",
-          "published_at": "2026-08-31T11:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 컨테이너운반선 2척 수주⋯4445억원 규모",
-          "url": "https://inews24.com/view/1999978",
-          "source": "inews24.com",
-          "source_domain": "inews24.com",
-          "published_at": "2026-08-31T11:17:00+09:00",
+          "title": "HD현대중공업, 12월 조선 상장기업 브랜드평판 1위... 삼성중공업 ·HD한국...",
+          "url": "https://thebigdata.co.kr/view.php?ud=202612010745594087d0a8833aad_23",
+          "source": "thebigdata.co.kr",
+          "source_domain": "thebigdata.co.kr",
+          "published_at": "2026-12-01T07:50:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3439,15 +3281,15 @@
       ]
     },
     {
-      "cluster_id": "845bf89d9f256954",
+      "cluster_id": "612303735bf3438a",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 9703억 규모 자사주 전량 소각…\"주주가치 제고\"",
-      "representative_url": "https://news1.kr/industry/general-industry/6370445",
-      "representative_source": "news1.kr",
+      "representative_title": "\"물 위 데이터센터 띄운다\"…오픈AI·앤스로픽 만난 삼성중공업",
+      "representative_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01521926645674256",
+      "representative_source": "edaily.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T04:12:00Z",
-      "last_published_at": "2026-11-30T04:12:00Z",
+      "first_published_at": "2026-11-30T21:35:00Z",
+      "last_published_at": "2026-11-30T21:35:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3455,29 +3297,157 @@
         "naver"
       ],
       "source_domains": [
-        "news1.kr"
+        "edaily.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "\"물 위 데이터센터 띄운다\"…오픈AI·앤스로픽 만난 삼성중공업",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01521926645674256",
+          "source": "edaily.co.kr",
+          "source_domain": "edaily.co.kr",
+          "published_at": "2026-12-01T06:35:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "13c8dee8b2c09821",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "[브랜드평판] HD현대중공업, 조선 상장기업 12월 1위... 삼성중공업 , HD한...",
+      "representative_url": "https://enetnews.co.kr/news/articleView.html?idxno=56956",
+      "representative_source": "enetnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T21:10:00Z",
+      "last_published_at": "2026-11-30T21:10:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "enetnews.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[브랜드평판] HD현대중공업, 조선 상장기업 12월 1위... 삼성중공업 , HD한...",
+          "url": "https://enetnews.co.kr/news/articleView.html?idxno=56956",
+          "source": "enetnews.co.kr",
+          "source_domain": "enetnews.co.kr",
+          "published_at": "2026-12-01T06:10:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2a644f45dceeda04",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 자사주 2596만4429주 소각 결정",
+      "representative_url": "https://vegannews.co.kr/news/article.html?no=414140",
+      "representative_source": "vegannews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T17:12:00Z",
+      "last_published_at": "2026-11-30T17:12:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "vegannews.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 , 자사주 2596만4429주 소각 결정",
+          "url": "https://vegannews.co.kr/news/article.html?no=414140",
+          "source": "vegannews.co.kr",
+          "source_domain": "vegannews.co.kr",
+          "published_at": "2026-12-01T02:12:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "b910f015100b320f",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 자사주 2천596만주 전량 소각…9천703억원 규모",
+      "representative_url": "https://kjdaily.com/article.php?aid=1796051431693886276",
+      "representative_source": "kjdaily.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T15:12:00Z",
+      "last_published_at": "2026-11-30T15:12:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "kjdaily.com"
       ],
       "categories": [
         "주가·투자의견"
       ],
       "event_keywords": [
-        " 9703억"
+        "703억"
       ],
-      "importance_score": 0,
+      "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
+        "최근 24시간 +5"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 9703억 규모 자사주 전량 소각…\"주주가치 제고\"",
-          "url": "https://news1.kr/industry/general-industry/6370445",
-          "source": "news1.kr",
-          "source_domain": "news1.kr",
-          "published_at": "2026-11-30T13:12:00+09:00",
+          "title": "삼성중공업 , 자사주 2천596만주 전량 소각…9천703억원 규모",
+          "url": "https://kjdaily.com/article.php?aid=1796051431693886276",
+          "source": "kjdaily.com",
+          "source_domain": "kjdaily.com",
+          "published_at": "2026-12-01T00:12:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3485,15 +3455,15 @@
       ]
     },
     {
-      "cluster_id": "988e64651148ad8b",
+      "cluster_id": "2ddc0d37412f477b",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 9,703억원 규모 보유 자사주 전량 소각",
-      "representative_url": "https://srtimes.kr/news/articleView.html?idxno=218995",
-      "representative_source": "srtimes.kr",
+      "representative_title": "삼성중공업 자사주 9,700억 원 소각…주식 총수 3%",
+      "representative_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726608",
+      "representative_source": "news.kbs.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T04:06:00Z",
-      "last_published_at": "2026-11-30T04:06:00Z",
+      "first_published_at": "2026-11-30T13:17:00Z",
+      "last_published_at": "2026-11-30T13:17:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3501,14 +3471,105 @@
         "naver"
       ],
       "source_domains": [
-        "srtimes.kr"
+        "news.kbs.co.kr"
+      ],
+      "categories": [
+        "주가·투자의견"
+      ],
+      "event_keywords": [
+        " 700억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 자사주 9,700억 원 소각…주식 총수 3%",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726608",
+          "source": "news.kbs.co.kr",
+          "source_domain": "news.kbs.co.kr",
+          "published_at": "2026-11-30T22:17:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "093082e7e94ba56a",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 자사주 9703억 전량 소각",
+      "representative_url": "https://gnmaeil.com/news/articleView.html?idxno=599770",
+      "representative_source": "gnmaeil.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T12:18:00Z",
+      "last_published_at": "2026-11-30T12:18:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "gnmaeil.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [
+        " 9703억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 자사주 9703억 전량 소각",
+          "url": "https://gnmaeil.com/news/articleView.html?idxno=599770",
+          "source": "gnmaeil.com",
+          "source_domain": "gnmaeil.com",
+          "published_at": "2026-11-30T21:18:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "342d1cb6f738a920",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 9,703억원 규모 자사주 전량 소각",
+      "representative_url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973681",
+      "representative_source": "mbnmoney.mbn.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T08:52:00Z",
+      "last_published_at": "2026-11-30T09:12:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "gndomin.com",
+        "mbnmoney.mbn.co.kr"
       ],
       "categories": [
         "기타"
       ],
       "event_keywords": [
         " 703억",
-        "shareholder_message"
+        " 9703억"
       ],
       "importance_score": 15,
       "importance_level": "low",
@@ -3519,11 +3580,21 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 9,703억원 규모 보유 자사주 전량 소각",
-          "url": "https://srtimes.kr/news/articleView.html?idxno=218995",
-          "source": "srtimes.kr",
-          "source_domain": "srtimes.kr",
-          "published_at": "2026-11-30T13:06:00+09:00",
+          "title": "삼성중공업 , 9703억원 규모 자사주 전략 소각",
+          "url": "https://gndomin.com/news/articleView.html?idxno=499034",
+          "source": "gndomin.com",
+          "source_domain": "gndomin.com",
+          "published_at": "2026-11-30T18:12:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "삼성중공업 , 9,703억원 규모 자사주 전량 소각",
+          "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973681",
+          "source": "mbnmoney.mbn.co.kr",
+          "source_domain": "mbnmoney.mbn.co.kr",
+          "published_at": "2026-11-30T17:52:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3531,15 +3602,15 @@
       ]
     },
     {
-      "cluster_id": "426c22f1d73486ec",
+      "cluster_id": "585013d7dd386afb",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 자사주 9703억 전량 소각 “주주가치 제고”",
-      "representative_url": "https://etoday.co.kr/news/view/2654686",
-      "representative_source": "etoday.co.kr",
+      "representative_title": "[공시] 삼성중공업 , 9703억원 규모 자사주 전량 소각 결정…\"주주가치 제...",
+      "representative_url": "https://getnews.co.kr/news/articleView.html?idxno=888986",
+      "representative_source": "getnews.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T04:02:00Z",
-      "last_published_at": "2026-11-30T04:02:00Z",
+      "first_published_at": "2026-11-30T08:48:00Z",
+      "last_published_at": "2026-11-30T08:48:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3547,7 +3618,7 @@
         "naver"
       ],
       "source_domains": [
-        "etoday.co.kr"
+        "getnews.co.kr"
       ],
       "categories": [
         "주가·투자의견"
@@ -3565,11 +3636,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 자사주 9703억 전량 소각 “주주가치 제고”",
-          "url": "https://etoday.co.kr/news/view/2654686",
-          "source": "etoday.co.kr",
-          "source_domain": "etoday.co.kr",
-          "published_at": "2026-11-30T13:02:00+09:00",
+          "title": "[공시] 삼성중공업 , 9703억원 규모 자사주 전량 소각 결정…\"주주가치 제...",
+          "url": "https://getnews.co.kr/news/articleView.html?idxno=888986",
+          "source": "getnews.co.kr",
+          "source_domain": "getnews.co.kr",
+          "published_at": "2026-11-30T17:48:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3577,15 +3648,15 @@
       ]
     },
     {
-      "cluster_id": "41fdc63e381066b5",
+      "cluster_id": "f7f1393913e74f77",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 9703억원 자사주 전량 소각…배당 재개도 시동",
-      "representative_url": "https://ddaily.co.kr/page/view/2026113012590775253",
-      "representative_source": "ddaily.co.kr",
+      "representative_title": "삼성중공업 , 불황에도 지킨 '자사주 전부 소각'···주주가치 높인다",
+      "representative_url": "https://paxetv.com/news/articleView.html?idxno=288275",
+      "representative_source": "paxetv.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T04:00:00Z",
-      "last_published_at": "2026-11-30T04:00:00Z",
+      "first_published_at": "2026-11-30T08:24:00Z",
+      "last_published_at": "2026-11-30T08:24:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3593,232 +3664,7 @@
         "naver"
       ],
       "source_domains": [
-        "ddaily.co.kr"
-      ],
-      "categories": [
-        "실적"
-      ],
-      "event_keywords": [
-        " 9703억"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 9703억원 자사주 전량 소각…배당 재개도 시동",
-          "url": "https://ddaily.co.kr/page/view/2026113012590775253",
-          "source": "ddaily.co.kr",
-          "source_domain": "ddaily.co.kr",
-          "published_at": "2026-11-30T13:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "3ee234a7341d8205",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 보유 자사주 전량 소각...발행주식 3% 규모",
-      "representative_url": "https://newslock.co.kr/news/articleView.html?idxno=141301",
-      "representative_source": "newslock.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T03:58:00Z",
-      "last_published_at": "2026-11-30T03:58:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newslock.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [
-        "shareholder_message"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 보유 자사주 전량 소각...발행주식 3% 규모",
-          "url": "https://newslock.co.kr/news/articleView.html?idxno=141301",
-          "source": "newslock.co.kr",
-          "source_domain": "newslock.co.kr",
-          "published_at": "2026-11-30T12:58:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "b69432969ca6262c",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 자기주식 보통주 2026년 12월 14일 소각 예정",
-      "representative_url": "https://topstarnews.net/news/articleView.html?idxno=16289612",
-      "representative_source": "topstarnews.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T03:36:00Z",
-      "last_published_at": "2026-11-30T03:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "topstarnews.net"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 자기주식 보통주 2026년 12월 14일 소각 예정",
-          "url": "https://topstarnews.net/news/articleView.html?idxno=16289612",
-          "source": "topstarnews.net",
-          "source_domain": "topstarnews.net",
-          "published_at": "2026-11-30T12:36:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "8964c23708a99964",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 올해 시설투자 29.4% 감액…내년엔 4천900억",
-      "representative_url": "https://youthdaily.co.kr/news/article.html?no=230442",
-      "representative_source": "youthdaily.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-29T23:02:00Z",
-      "last_published_at": "2026-11-29T23:02:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "youthdaily.co.kr"
-      ],
-      "categories": [
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "900억",
-        "investment"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 올해 시설투자 29.4% 감액…내년엔 4천900억",
-          "url": "https://youthdaily.co.kr/news/article.html?no=230442",
-          "source": "youthdaily.co.kr",
-          "source_domain": "youthdaily.co.kr",
-          "published_at": "2026-11-30T08:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "531850c0bac10455",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 신용등급 A로 상향…'재무 정상화' 속도",
-      "representative_url": "https://bloter.net/news/articleView.html?idxno=679905",
-      "representative_source": "bloter.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-29T05:00:00Z",
-      "last_published_at": "2026-11-29T05:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "bloter.net"
-      ],
-      "categories": [
-        "공급·규제",
-        "실적",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 신용등급 A로 상향…'재무 정상화' 속도",
-          "url": "https://bloter.net/news/articleView.html?idxno=679905",
-          "source": "bloter.net",
-          "source_domain": "bloter.net",
-          "published_at": "2026-11-29T14:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "5e87359e002cf1be",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "11월 4주차 삼성중공업 주가 주초 약세 딛고 반등",
-      "representative_url": "https://topstarnews.net/news/articleView.html?idxno=16288345",
-      "representative_source": "topstarnews.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-28T03:32:00Z",
-      "last_published_at": "2026-11-28T03:32:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "topstarnews.net"
+        "paxetv.com"
       ],
       "categories": [
         "주가·투자의견"
@@ -3834,55 +3680,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "11월 4주차 삼성중공업 주가 주초 약세 딛고 반등",
-          "url": "https://topstarnews.net/news/articleView.html?idxno=16288345",
-          "source": "topstarnews.net",
-          "source_domain": "topstarnews.net",
-          "published_at": "2026-11-28T12:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "afa9e79c14e2dc57",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "국제유가 움직이자 시추업체도 들썩… 삼성중공업 ·한화오션에 기회?",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509132",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-28T02:36:00Z",
-      "last_published_at": "2026-11-28T02:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "실적",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "국제유가 움직이자 시추업체도 들썩… 삼성중공업 ·한화오션에 기회?",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509132",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-11-28T11:36:00+09:00",
+          "title": "삼성중공업 , 불황에도 지킨 '자사주 전부 소각'···주주가치 높인다",
+          "url": "https://paxetv.com/news/articleView.html?idxno=288275",
+          "source": "paxetv.com",
+          "source_domain": "paxetv.com",
+          "published_at": "2026-11-30T17:24:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

@@ -1,11 +1,63 @@
 {
-  "generated_at": "2026-11-30T04:13:30.244091Z",
+  "generated_at": "2026-12-01T00:03:22.821740Z",
   "company_name": "동진쎄미켐",
   "stock_code": "005290",
-  "status": "ok",
-  "last_successful_update": "2026-11-30T04:13:30.244091Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-01T00:03:22.821740Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
+    {
+      "cluster_id": "ea61b6b9ac6740e3",
+      "company_name": "동진쎄미켐",
+      "stock_code": "005290",
+      "representative_title": "ASML 규제 갈등 격화… 동진쎄미켐 ·솔브레인 국산화 수혜 기대",
+      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509784",
+      "representative_source": "pinpointnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-11-30T19:48:00Z",
+      "last_published_at": "2026-11-30T19:48:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "pinpointnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "regulation"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "ASML 규제 갈등 격화… 동진쎄미켐 ·솔브레인 국산화 수혜 기대",
+          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509784",
+          "source": "pinpointnews.co.kr",
+          "source_domain": "pinpointnews.co.kr",
+          "published_at": "2026-12-01T04:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
     {
       "cluster_id": "c94abb592fcf2cf5",
       "company_name": "동진쎄미켐",
@@ -414,53 +466,6 @@
           "source": "newsroad.co.kr",
           "source_domain": "newsroad.co.kr",
           "published_at": "2026-11-03T15:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "6b1c0d9d86a6dad6",
-      "company_name": "동진쎄미켐",
-      "stock_code": "005290",
-      "representative_title": "동진쎄미켐 , 영업이익 51.2% 급등... 매출·순이익도 대폭 상승",
-      "representative_url": "https://gokorea.kr/news/articleView.html?idxno=883823",
-      "representative_source": "gokorea.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-03T06:14:00Z",
-      "last_published_at": "2026-11-03T06:14:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "gokorea.kr"
-      ],
-      "categories": [
-        "실적"
-      ],
-      "event_keywords": [
-        "earnings"
-      ],
-      "importance_score": 5,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15",
-        "단순 주가·종목 추천 -25"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "동진쎄미켐 , 영업이익 51.2% 급등... 매출·순이익도 대폭 상승",
-          "url": "https://gokorea.kr/news/articleView.html?idxno=883823",
-          "source": "gokorea.kr",
-          "source_domain": "gokorea.kr",
-          "published_at": "2026-11-03T15:14:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
