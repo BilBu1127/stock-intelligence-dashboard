@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-01T00:03:22.821740Z",
+  "generated_at": "2026-12-02T08:59:22.864311Z",
   "company_name": "한화에어로스페이스",
   "stock_code": "012450",
-  "status": "ok",
-  "last_successful_update": "2026-12-01T00:03:22.821740Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-02T08:59:22.864311Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "f261ff0f5df0fc89",
@@ -604,15 +609,15 @@
       ]
     },
     {
-      "cluster_id": "65d05b9ef3da5c99",
+      "cluster_id": "0a4a8cb90dbeee2d",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
-      "representative_title": "한화에어로스페이스 , 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁...",
-      "representative_url": "https://g-enews.com/view.php?ud=20261201032102935620990b2dc5_1",
-      "representative_source": "g-enews.com",
+      "representative_title": "경상남도자원봉사센터- 한화에어로스페이스 , '사랑의 김장나눔'으로 이웃...",
+      "representative_url": "https://newsgn.com/news/articleView.html?idxno=589575",
+      "representative_source": "newsgn.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T18:26:00Z",
-      "last_published_at": "2026-11-30T18:26:00Z",
+      "first_published_at": "2026-12-02T08:38:00Z",
+      "last_published_at": "2026-12-02T08:38:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -620,31 +625,74 @@
         "naver"
       ],
       "source_domains": [
-        "g-enews.com"
+        "newsgn.com"
       ],
       "categories": [
-        "공급·규제"
+        "기타"
       ],
-      "event_keywords": [
-        " 1700억",
-        "supply"
-      ],
-      "importance_score": 35,
+      "event_keywords": [],
+      "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "경상남도자원봉사센터- 한화에어로스페이스 , '사랑의 김장나눔'으로 이웃...",
+          "url": "https://newsgn.com/news/articleView.html?idxno=589575",
+          "source": "newsgn.com",
+          "source_domain": "newsgn.com",
+          "published_at": "2026-12-02T17:38:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "8a466db0c68fadce",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "\"실적 피크아웃 논하기엔 일러\"…증권가, 한화에어로스페이스 '저가 매...",
+      "representative_url": "https://lkp.news/news/articleView.html?idxno=86749",
+      "representative_source": "lkp.news",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-02T07:52:00Z",
+      "last_published_at": "2026-12-02T07:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "lkp.news"
+      ],
+      "categories": [
+        "공급·규제",
+        "실적",
+        "주가·투자의견"
+      ],
+      "event_keywords": [
+        "earnings"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "한화에어로스페이스 , 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁...",
-          "url": "https://g-enews.com/view.php?ud=20261201032102935620990b2dc5_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-12-01T03:26:00+09:00",
+          "title": "\"실적 피크아웃 논하기엔 일러\"…증권가, 한화에어로스페이스 '저가 매...",
+          "url": "https://lkp.news/news/articleView.html?idxno=86749",
+          "source": "lkp.news",
+          "source_domain": "lkp.news",
+          "published_at": "2026-12-02T16:52:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -652,15 +700,15 @@
       ]
     },
     {
-      "cluster_id": "194dbd52481b3db8",
+      "cluster_id": "4f9201a0647222f2",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
-      "representative_title": "[공시분석] 한화에어로스페이스 , 채무보증 잔액 2.9조 육박",
-      "representative_url": "https://financialpost.co.kr/news/articleView.html?idxno=304078",
-      "representative_source": "financialpost.co.kr",
+      "representative_title": "한화에어로스페이스 사랑의 김장 나눔으로 온기 전달",
+      "representative_url": "https://mt.co.kr/policy/2026/12/02/2026120215364542374",
+      "representative_source": "mt.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T08:28:00Z",
-      "last_published_at": "2026-11-30T08:28:00Z",
+      "first_published_at": "2026-12-02T06:43:00Z",
+      "last_published_at": "2026-12-02T06:43:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -668,28 +716,215 @@
         "naver"
       ],
       "source_domains": [
-        "financialpost.co.kr"
+        "mt.co.kr"
       ],
       "categories": [
         "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "한화에어로스페이스 사랑의 김장 나눔으로 온기 전달",
+          "url": "https://mt.co.kr/policy/2026/12/02/2026120215364542374",
+          "source": "mt.co.kr",
+          "source_domain": "mt.co.kr",
+          "published_at": "2026-12-02T15:43:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "e6b3c1a28a8a346f",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "한화에어로스페이스 , 경남지역 취약계층에 김장김치 650박스 전달...사랑...",
+      "representative_url": "https://gukjenews.com/news/articleView.html?idxno=3770032",
+      "representative_source": "gukjenews.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-02T06:12:00Z",
+      "last_published_at": "2026-12-02T06:39:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "gukjenews.com",
+        "hankookilbo.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": true,
+      "articles": [
+        {
+          "title": "한화에어로스페이스 , 경남 취약계층에 김장김치 6.5톤 전달",
+          "url": "https://hankookilbo.com/news/article/A2026120214070002439?did=NA",
+          "source": "hankookilbo.com",
+          "source_domain": "hankookilbo.com",
+          "published_at": "2026-12-02T15:39:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "한화에어로스페이스 , 경남지역 취약계층에 김장김치 650박스 전달...사랑...",
+          "url": "https://gukjenews.com/news/articleView.html?idxno=3770032",
+          "source": "gukjenews.com",
+          "source_domain": "gukjenews.com",
+          "published_at": "2026-12-02T15:12:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "590c4dbac0cd58b9",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "한화에어로스페이스 , 창원서 ‘사랑의 김장 나눔’…650상자 전달",
+      "representative_url": "https://knnews.co.kr/news/articleView.php?idxno=1556472",
+      "representative_source": "knnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-02T05:58:00Z",
+      "last_published_at": "2026-12-02T05:58:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "knnews.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "한화에어로스페이스 , 창원서 ‘사랑의 김장 나눔’…650상자 전달",
+          "url": "https://knnews.co.kr/news/articleView.php?idxno=1556472",
+          "source": "knnews.co.kr",
+          "source_domain": "knnews.co.kr",
+          "published_at": "2026-12-02T14:58:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "173091190c1580a1",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "\"지역사회에 온기를\" 한화에어로스페이스 , 사랑의 김장 나눔",
+      "representative_url": "https://nocutnews.co.kr/news/6615987",
+      "representative_source": "nocutnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-02T05:57:00Z",
+      "last_published_at": "2026-12-02T05:57:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "nocutnews.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "\"지역사회에 온기를\" 한화에어로스페이스 , 사랑의 김장 나눔",
+          "url": "https://nocutnews.co.kr/news/6615987",
+          "source": "nocutnews.co.kr",
+          "source_domain": "nocutnews.co.kr",
+          "published_at": "2026-12-02T14:57:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "926adec932a3408d",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "\"고점 대비 주가 반토막 한화에어로스페이스 …실적 삭감·현금 적자 '겹...",
+      "representative_url": "https://newsquest.co.kr/news/articleView.html?idxno=306384",
+      "representative_source": "newsquest.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-02T05:42:00Z",
+      "last_published_at": "2026-12-02T05:42:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "newsquest.co.kr"
+      ],
+      "categories": [
+        "실적",
+        "주가·투자의견",
+        "투자·생산"
       ],
       "event_keywords": [
-        " 9조"
+        "earnings"
       ],
-      "importance_score": 15,
+      "importance_score": 5,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
+        "최근 24시간 +5",
+        "중요 사건 신호 +15",
+        "단순 주가·종목 추천 -25"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "[공시분석] 한화에어로스페이스 , 채무보증 잔액 2.9조 육박",
-          "url": "https://financialpost.co.kr/news/articleView.html?idxno=304078",
-          "source": "financialpost.co.kr",
-          "source_domain": "financialpost.co.kr",
-          "published_at": "2026-11-30T17:28:00+09:00",
+          "title": "\"고점 대비 주가 반토막 한화에어로스페이스 …실적 삭감·현금 적자 '겹...",
+          "url": "https://newsquest.co.kr/news/articleView.html?idxno=306384",
+          "source": "newsquest.co.kr",
+          "source_domain": "newsquest.co.kr",
+          "published_at": "2026-12-02T14:42:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -697,15 +932,15 @@
       ]
     },
     {
-      "cluster_id": "8a2c49d647f01021",
+      "cluster_id": "d16e587c948f9b25",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
-      "representative_title": "방사청, 한화에어로스페이스 와 K9 장거리 포탄 핵심기술 국산화 추진",
-      "representative_url": "https://m-i.kr/news/articleView.html?idxno=2024953",
-      "representative_source": "m-i.kr",
+      "representative_title": "한화에어로스페이스 69만5000원…대전사업장 재개 예정일 정정",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=242501",
+      "representative_source": "job-post.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:22:00Z",
-      "last_published_at": "2026-11-30T02:22:00Z",
+      "first_published_at": "2026-12-02T05:14:00Z",
+      "last_published_at": "2026-12-02T05:14:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -713,10 +948,10 @@
         "naver"
       ],
       "source_domains": [
-        "m-i.kr"
+        "job-post.co.kr"
       ],
       "categories": [
-        "공급·규제"
+        "투자·생산"
       ],
       "event_keywords": [],
       "importance_score": 15,
@@ -728,11 +963,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "방사청, 한화에어로스페이스 와 K9 장거리 포탄 핵심기술 국산화 추진",
-          "url": "https://m-i.kr/news/articleView.html?idxno=2024953",
-          "source": "m-i.kr",
-          "source_domain": "m-i.kr",
-          "published_at": "2026-11-30T11:22:00+09:00",
+          "title": "한화에어로스페이스 69만5000원…대전사업장 재개 예정일 정정",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=242501",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-02T14:14:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -740,15 +975,15 @@
       ]
     },
     {
-      "cluster_id": "df32884cc8800153",
+      "cluster_id": "bb3d747710db7db7",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
-      "representative_title": "한화에어로스페이스 'K9 자주포' 장거리 포탄 정확도 6배 높인다 : 정부...",
-      "representative_url": "https://huffingtonpost.kr/article/262499",
-      "representative_source": "huffingtonpost.kr",
+      "representative_title": "한화에어로스페이스 , 내년 폴란드향 납품 확대…2024년 재현 전망",
+      "representative_url": "https://consumuch.com/news/articleView.html?idxno=79723",
+      "representative_source": "consumuch.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T02:10:00Z",
-      "last_published_at": "2026-11-30T02:10:00Z",
+      "first_published_at": "2026-12-02T05:12:00Z",
+      "last_published_at": "2026-12-02T05:12:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -756,26 +991,31 @@
         "naver"
       ],
       "source_domains": [
-        "huffingtonpost.kr"
+        "consumuch.com"
       ],
       "categories": [
-        "기타"
+        "공급·규제",
+        "실적",
+        "투자·생산"
       ],
-      "event_keywords": [],
-      "importance_score": 15,
+      "event_keywords": [
+        "supply"
+      ],
+      "importance_score": 30,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "한화에어로스페이스 'K9 자주포' 장거리 포탄 정확도 6배 높인다 : 정부...",
-          "url": "https://huffingtonpost.kr/article/262499",
-          "source": "huffingtonpost.kr",
-          "source_domain": "huffingtonpost.kr",
-          "published_at": "2026-11-30T11:10:00+09:00",
+          "title": "한화에어로스페이스 , 내년 폴란드향 납품 확대…2024년 재현 전망",
+          "url": "https://consumuch.com/news/articleView.html?idxno=79723",
+          "source": "consumuch.com",
+          "source_domain": "consumuch.com",
+          "published_at": "2026-12-02T14:12:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -783,15 +1023,15 @@
       ]
     },
     {
-      "cluster_id": "f6e25000c2b518f4",
+      "cluster_id": "2e4d03517f1b3685",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
-      "representative_title": "한화에어로스페이스 ·방사청, 1700억원 규모 탄도수정신관 개발…정밀화...",
-      "representative_url": "https://koreaittimes.com/news/articleView.html?idxno=159588",
+      "representative_title": "한화에어로스페이스 (Hanwha Aerospace), 수출 넘어 글로벌 현지 생산체계...",
+      "representative_url": "https://koreaittimes.com/news/articleView.html?idxno=159685",
       "representative_source": "koreaittimes.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-11-30T01:42:00Z",
-      "last_published_at": "2026-11-30T01:42:00Z",
+      "first_published_at": "2026-12-02T03:46:00Z",
+      "last_published_at": "2026-12-02T03:46:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -802,243 +1042,27 @@
         "koreaittimes.com"
       ],
       "categories": [
-        "기타"
+        "공급·규제",
+        "투자·생산"
       ],
       "event_keywords": [
-        " 1700억"
+        "production"
       ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "한화에어로스페이스 ·방사청, 1700억원 규모 탄도수정신관 개발…정밀화...",
-          "url": "https://koreaittimes.com/news/articleView.html?idxno=159588",
-          "source": "koreaittimes.com",
-          "source_domain": "koreaittimes.com",
-          "published_at": "2026-11-30T10:42:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "71925dd0d1770057",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "방사청· 한화에어로스페이스 , 탄도수정신관 개발 착수…K9 포탄 정확도...",
-      "representative_url": "https://onews.tv/news/articleView.html?idxno=292819",
-      "representative_source": "onews.tv",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-30T01:40:00Z",
-      "last_published_at": "2026-11-30T01:40:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "onews.tv"
-      ],
-      "categories": [
-        "공급·규제"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "방사청· 한화에어로스페이스 , 탄도수정신관 개발 착수…K9 포탄 정확도...",
-          "url": "https://onews.tv/news/articleView.html?idxno=292819",
-          "source": "onews.tv",
-          "source_domain": "onews.tv",
-          "published_at": "2026-11-30T10:40:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "984a1b342a39b90d",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "[테크프론티어] 한화에어로스페이스 , 발사관 그대로 새 무장 쓴다",
-      "representative_url": "https://newsroad.co.kr/news/articleView.html?idxno=68652",
-      "representative_source": "newsroad.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-29T22:32:00Z",
-      "last_published_at": "2026-11-29T22:32:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsroad.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[테크프론티어] 한화에어로스페이스 , 발사관 그대로 새 무장 쓴다",
-          "url": "https://newsroad.co.kr/news/articleView.html?idxno=68652",
-          "source": "newsroad.co.kr",
-          "source_domain": "newsroad.co.kr",
-          "published_at": "2026-11-30T07:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "53175573174ceb7c",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "핵무장국은 9개국, 첨단 제트 엔진은 4개국뿐… 한화에어로스페이스 2030...",
-      "representative_url": "https://g-enews.com/view.php?ud=202611281440063129fbbec65dfb_1",
-      "representative_source": "g-enews.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-28T05:56:00Z",
-      "last_published_at": "2026-11-28T05:56:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "g-enews.com"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [
-        "2030"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "핵무장국은 9개국, 첨단 제트 엔진은 4개국뿐… 한화에어로스페이스 2030...",
-          "url": "https://g-enews.com/view.php?ud=202611281440063129fbbec65dfb_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-11-28T14:56:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "4d09cee1477cbb15",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "미 방산주 랠리 심상치 않다… 한화에어로스페이스 ·LIG넥스원 주가 향방...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509138",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-28T04:48:00Z",
-      "last_published_at": "2026-11-28T04:48:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "주가·투자의견"
-      ],
-      "event_keywords": [],
-      "importance_score": 0,
+      "importance_score": 30,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
+        "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "미 방산주 랠리 심상치 않다… 한화에어로스페이스 ·LIG넥스원 주가 향방...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=509138",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-11-28T13:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "8b6fba31cbaa129b",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "사우디 정유시설 또 피격… 한화에어로스페이스 ·LIG디펜스앤에어로스...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=508967",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T07:20:00Z",
-      "last_published_at": "2026-11-27T07:20:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "사우디 정유시설 또 피격… 한화에어로스페이스 ·LIG디펜스앤에어로스...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=508967",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-11-27T16:20:00+09:00",
+          "title": "한화에어로스페이스 (Hanwha Aerospace), 수출 넘어 글로벌 현지 생산체계...",
+          "url": "https://koreaittimes.com/news/articleView.html?idxno=159685",
+          "source": "koreaittimes.com",
+          "source_domain": "koreaittimes.com",
+          "published_at": "2026-12-02T12:46:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
