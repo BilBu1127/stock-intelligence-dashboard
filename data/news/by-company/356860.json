@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T08:59:22.864311Z",
+  "generated_at": "2026-12-03T13:20:19.512125Z",
   "company_name": "티엘비",
   "stock_code": "356860",
   "status": "partial",
-  "last_successful_update": "2026-12-02T08:59:22.864311Z",
+  "last_successful_update": "2026-12-03T13:20:19.512125Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "JSONDecodeError"
+      "type": "HTTP429"
     }
   ],
   "news": [
@@ -101,6 +101,53 @@
           "source": "etnews.com",
           "source_domain": "etnews.com",
           "published_at": "2026-09-22T16:32:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "abe01b4bf75f0475",
+      "company_name": "티엘비",
+      "stock_code": "356860",
+      "representative_title": "티엘비 4만7400원…3분기 영업이익 약 166억원",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=242804",
+      "representative_source": "job-post.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-03T05:16:00Z",
+      "last_published_at": "2026-12-03T05:16:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "job-post.co.kr"
+      ],
+      "categories": [
+        "실적"
+      ],
+      "event_keywords": [
+        " 166억",
+        "earnings"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "티엘비 4만7400원…3분기 영업이익 약 166억원",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=242804",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-03T14:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -504,49 +551,6 @@
           "source": "job-post.co.kr",
           "source_domain": "job-post.co.kr",
           "published_at": "2026-11-24T13:50:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "a2b93016df12093c",
-      "company_name": "티엘비",
-      "stock_code": "356860",
-      "representative_title": "티엘비 , 우리사주조합에 보통주 5만9880주 출연",
-      "representative_url": "https://vegannews.co.kr/news/article.html?no=410026",
-      "representative_source": "vegannews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-23T13:58:00Z",
-      "last_published_at": "2026-11-23T13:58:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "vegannews.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "티엘비 , 우리사주조합에 보통주 5만9880주 출연",
-          "url": "https://vegannews.co.kr/news/article.html?no=410026",
-          "source": "vegannews.co.kr",
-          "source_domain": "vegannews.co.kr",
-          "published_at": "2026-11-23T22:58:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
