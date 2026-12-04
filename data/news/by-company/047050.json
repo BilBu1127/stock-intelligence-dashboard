@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-03T13:20:19.512125Z",
+  "generated_at": "2026-12-04T11:31:38.864342Z",
   "company_name": "포스코인터내셔널",
   "stock_code": "047050",
-  "status": "ok",
-  "last_successful_update": "2026-12-03T13:20:19.512125Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-04T11:31:38.864342Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "2e6083340f83b61f",
@@ -382,6 +387,50 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-01T07:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "176670d933c4f9b2",
+      "company_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "representative_title": "[제63회 무역의 날-은탑산업훈장] 임재성 | 포스코인터내셔널 전무",
+      "representative_url": "https://weeklytrade.co.kr/news/view.html?category=3&item=&no=102640&section=1",
+      "representative_source": "weeklytrade.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-04T07:04:00Z",
+      "last_published_at": "2026-12-04T07:04:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "weeklytrade.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "실적"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[제63회 무역의 날-은탑산업훈장] 임재성 | 포스코인터내셔널 전무",
+          "url": "https://weeklytrade.co.kr/news/view.html?category=3&item=&no=102640&section=1",
+          "source": "weeklytrade.co.kr",
+          "source_domain": "weeklytrade.co.kr",
+          "published_at": "2026-12-04T16:04:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -798,49 +847,6 @@
           "source": "newspim.com",
           "source_domain": "newspim.com",
           "published_at": "2026-11-30T09:07:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "1a1deb44a65c5efa",
-      "company_name": "포스코인터내셔널",
-      "stock_code": "047050",
-      "representative_title": "서해구, 포스코인터내셔널 과 15년째 지역인재 육성",
-      "representative_url": "https://newstown.co.kr/news/articleView.html?idxno=723657",
-      "representative_source": "newstown.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-27T04:45:00Z",
-      "last_published_at": "2026-11-27T04:45:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newstown.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "서해구, 포스코인터내셔널 과 15년째 지역인재 육성",
-          "url": "https://newstown.co.kr/news/articleView.html?idxno=723657",
-          "source": "newstown.co.kr",
-          "source_domain": "newstown.co.kr",
-          "published_at": "2026-11-27T13:45:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
