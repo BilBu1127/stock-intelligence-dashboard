@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-04T11:31:38.864342Z",
+  "generated_at": "2026-12-05T04:20:10.617933Z",
   "company_name": "두산에너빌리티",
   "stock_code": "034020",
-  "status": "ok",
-  "last_successful_update": "2026-12-04T11:31:38.864342Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-05T04:20:10.617933Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "8eb2fd07b4498fbd",
@@ -2159,6 +2164,50 @@
       ]
     },
     {
+      "cluster_id": "9f97447c0764a1b6",
+      "company_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "representative_title": "12월 1주차 두산에너빌리티 주가 변동 현황",
+      "representative_url": "https://joongangenews.com/news/articleView.html?idxno=569035",
+      "representative_source": "joongangenews.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-05T01:50:00Z",
+      "last_published_at": "2026-12-05T01:50:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "joongangenews.com"
+      ],
+      "categories": [
+        "주가·투자의견"
+      ],
+      "event_keywords": [],
+      "importance_score": 0,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "단순 주가·종목 추천 -25"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "12월 1주차 두산에너빌리티 주가 변동 현황",
+          "url": "https://joongangenews.com/news/articleView.html?idxno=569035",
+          "source": "joongangenews.com",
+          "source_domain": "joongangenews.com",
+          "published_at": "2026-12-05T10:50:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "245064d51b2ac928",
       "company_name": "두산에너빌리티",
       "stock_code": "034020",
@@ -2547,53 +2596,6 @@
           "source": "idomin.com",
           "source_domain": "idomin.com",
           "published_at": "2026-12-03T18:52:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "bbca8925af503ef5",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "[ 두산에너빌리티 리스크] 원자력 공장서 작업자 사망… 박지원 체제 안...",
-      "representative_url": "https://newsclaim.co.kr/news/articleView.html?idxno=3085365",
-      "representative_source": "newsclaim.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T08:26:00Z",
-      "last_published_at": "2026-12-03T08:26:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsclaim.co.kr"
-      ],
-      "categories": [
-        "인사·M&A",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "production"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[ 두산에너빌리티 리스크] 원자력 공장서 작업자 사망… 박지원 체제 안...",
-          "url": "https://newsclaim.co.kr/news/articleView.html?idxno=3085365",
-          "source": "newsclaim.co.kr",
-          "source_domain": "newsclaim.co.kr",
-          "published_at": "2026-12-03T17:26:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
