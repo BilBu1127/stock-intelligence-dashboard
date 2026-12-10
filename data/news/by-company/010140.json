@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-09T07:40:00.218084Z",
+  "generated_at": "2026-12-10T01:28:50.531538Z",
   "company_name": "삼성중공업",
   "stock_code": "010140",
-  "status": "ok",
-  "last_successful_update": "2026-12-09T07:40:00.218084Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-10T01:28:50.531538Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "a9d67d0e46657dbb",
@@ -2904,6 +2909,50 @@
       ]
     },
     {
+      "cluster_id": "8f382961108f7b36",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군...",
+      "representative_url": "https://theguru.co.kr/news/article.html?no=110864",
+      "representative_source": "theguru.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-10T00:36:00Z",
+      "last_published_at": "2026-12-10T00:36:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "theguru.co.kr"
+      ],
+      "categories": [
+        "공급·규제"
+      ],
+      "event_keywords": [],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군...",
+          "url": "https://theguru.co.kr/news/article.html?no=110864",
+          "source": "theguru.co.kr",
+          "source_domain": "theguru.co.kr",
+          "published_at": "2026-12-10T09:36:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "bfe595de1dc68411",
       "company_name": "삼성중공업",
       "stock_code": "010140",
@@ -3315,53 +3364,6 @@
           "source": "hansbiz.co.kr",
           "source_domain": "hansbiz.co.kr",
           "published_at": "2026-12-08T08:46:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "ad71c286964ddc86",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 2억 4800만 달러 LNG선 수주…싱가포르 푸루스 시리즈 5척 ...",
-      "representative_url": "https://g-enews.com/view.php?ud=2026120720585826192bd56fbc3c_1",
-      "representative_source": "g-enews.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-07T19:10:00Z",
-      "last_published_at": "2026-12-07T19:10:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "g-enews.com"
-      ],
-      "categories": [
-        "공급·규제",
-        "기타"
-      ],
-      "event_keywords": [
-        " 2억"
-      ],
-      "importance_score": 25,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 , 2억 4800만 달러 LNG선 수주…싱가포르 푸루스 시리즈 5척 ...",
-          "url": "https://g-enews.com/view.php?ud=2026120720585826192bd56fbc3c_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-12-08T04:10:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

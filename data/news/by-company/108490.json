@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T07:40:00.218084Z",
+  "generated_at": "2026-12-10T01:28:50.531538Z",
   "company_name": "로보티즈",
   "stock_code": "108490",
   "status": "partial",
-  "last_successful_update": "2026-12-09T07:40:00.218084Z",
+  "last_successful_update": "2026-12-10T01:28:50.531538Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "JSONDecodeError"
+      "type": "HTTP429"
     }
   ],
   "news": [
@@ -448,15 +448,15 @@
       ]
     },
     {
-      "cluster_id": "d400d02ef1f57992",
+      "cluster_id": "145287f32a5c0aae",
       "company_name": "로보티즈",
       "stock_code": "108490",
-      "representative_title": "한투증권 \" 로보티즈 , 허깅페이스향 액추에이터 공급 증가 예상\"",
-      "representative_url": "https://yna.co.kr/view/AKR20260910024000008?input=1195m",
-      "representative_source": "yna.co.kr",
+      "representative_title": "[모닝 리포트] 로보티즈 , 내년 생산능력 2배로…흑자전환 기대",
+      "representative_url": "https://newspim.com/news/view/20261210000131",
+      "representative_source": "newspim.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-09-09T23:16:00Z",
-      "last_published_at": "2026-09-09T23:16:00Z",
+      "first_published_at": "2026-12-09T23:57:00Z",
+      "last_published_at": "2026-12-09T23:57:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -464,19 +464,18 @@
         "naver"
       ],
       "source_domains": [
-        "yna.co.kr"
+        "newspim.com"
       ],
       "categories": [
-        "공급·규제",
+        "실적",
         "투자·생산"
       ],
       "event_keywords": [
-        "supply"
+        "production"
       ],
-      "importance_score": 50,
-      "importance_level": "watch",
+      "importance_score": 30,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
@@ -484,11 +483,287 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "한투증권 \" 로보티즈 , 허깅페이스향 액추에이터 공급 증가 예상\"",
-          "url": "https://yna.co.kr/view/AKR20260910024000008?input=1195m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-09-10T08:16:00+09:00",
+          "title": "[모닝 리포트] 로보티즈 , 내년 생산능력 2배로…흑자전환 기대",
+          "url": "https://newspim.com/news/view/20261210000131",
+          "source": "newspim.com",
+          "source_domain": "newspim.com",
+          "published_at": "2026-12-10T08:57:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "9d4c0d4f2a7c245f",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "로보티즈 , 우즈베키스탄 공장 가동 지연…목표가↓-iM證",
+      "representative_url": "https://press9.kr/news/articleView.html?idxno=88053",
+      "representative_source": "press9.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T23:34:00Z",
+      "last_published_at": "2026-12-09T23:34:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "press9.kr"
+      ],
+      "categories": [
+        "실적",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "로보티즈 , 우즈베키스탄 공장 가동 지연…목표가↓-iM證",
+          "url": "https://press9.kr/news/articleView.html?idxno=88053",
+          "source": "press9.kr",
+          "source_domain": "press9.kr",
+          "published_at": "2026-12-10T08:34:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "eaadace2185ffcaa",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "iM증권 \" 로보티즈 , 액추에이터 수주잔고 100만 개 넘어…생산능력 확대...",
+      "representative_url": "https://popcornnews.net/news/articleView.html?idxno=143507",
+      "representative_source": "popcornnews.net",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T23:20:00Z",
+      "last_published_at": "2026-12-09T23:20:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "popcornnews.net"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "iM증권 \" 로보티즈 , 액추에이터 수주잔고 100만 개 넘어…생산능력 확대...",
+          "url": "https://popcornnews.net/news/articleView.html?idxno=143507",
+          "source": "popcornnews.net",
+          "source_domain": "popcornnews.net",
+          "published_at": "2026-12-10T08:20:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "18851bbf5f979dd8",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "삼전 휴머노이드 확대에 로봇株 목표가↑…레인보우로보틱스· 로보티즈 ...",
+      "representative_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01804006645677208",
+      "representative_source": "edaily.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T22:56:00Z",
+      "last_published_at": "2026-12-09T22:56:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "edaily.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼전 휴머노이드 확대에 로봇株 목표가↑…레인보우로보틱스· 로보티즈 ...",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01804006645677208",
+          "source": "edaily.co.kr",
+          "source_domain": "edaily.co.kr",
+          "published_at": "2026-12-10T07:56:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c868b36e3e6b25e0",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "로보티즈 , 수주잔고 100만개 돌파…내년 생산능력 확대 주목-iM",
+      "representative_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01800726645677208",
+      "representative_source": "edaily.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T22:55:00Z",
+      "last_published_at": "2026-12-09T22:55:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "edaily.co.kr"
+      ],
+      "categories": [
+        "실적",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "로보티즈 , 수주잔고 100만개 돌파…내년 생산능력 확대 주목-iM",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01800726645677208",
+          "source": "edaily.co.kr",
+          "source_domain": "edaily.co.kr",
+          "published_at": "2026-12-10T07:55:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "34f347ed94b188cb",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "iM證 \" 로보티즈 , 내년 생산능력 확대 본격화…수주잔고↑\"",
+      "representative_url": "https://etoday.co.kr/news/view/2659075",
+      "representative_source": "etoday.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T22:52:00Z",
+      "last_published_at": "2026-12-09T22:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "etoday.co.kr"
+      ],
+      "categories": [
+        "실적",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "iM證 \" 로보티즈 , 내년 생산능력 확대 본격화…수주잔고↑\"",
+          "url": "https://etoday.co.kr/news/view/2659075",
+          "source": "etoday.co.kr",
+          "source_domain": "etoday.co.kr",
+          "published_at": "2026-12-10T07:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "e0b11f6ebdc84165",
+      "company_name": "로보티즈",
+      "stock_code": "108490",
+      "representative_title": "[종목 브리핑] 로보티즈 기관 이틀간 123.1억원 순매수",
+      "representative_url": "https://vegannews.co.kr/news/article.html?no=419493",
+      "representative_source": "vegannews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-09T19:58:00Z",
+      "last_published_at": "2026-12-09T19:58:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "vegannews.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [
+        " 1억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[종목 브리핑] 로보티즈 기관 이틀간 123.1억원 순매수",
+          "url": "https://vegannews.co.kr/news/article.html?no=419493",
+          "source": "vegannews.co.kr",
+          "source_domain": "vegannews.co.kr",
+          "published_at": "2026-12-10T04:58:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -626,320 +901,6 @@
           "source": "vegannews.co.kr",
           "source_domain": "vegannews.co.kr",
           "published_at": "2026-12-08T04:10:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "b717e8a5fbf001b5",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "[로봇 키맨 ④] '휴머노이드 야심가' 김병수 로보티즈 대표···부품 기...",
-      "representative_url": "https://seoulfn.com/news/articleView.html?idxno=644959",
-      "representative_source": "seoulfn.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-05T05:00:00Z",
-      "last_published_at": "2026-12-05T05:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "seoulfn.com"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[로봇 키맨 ④] '휴머노이드 야심가' 김병수 로보티즈 대표···부품 기...",
-          "url": "https://seoulfn.com/news/articleView.html?idxno=644959",
-          "source": "seoulfn.com",
-          "source_domain": "seoulfn.com",
-          "published_at": "2026-12-05T14:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "fd1d3abb3feb1231",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "무빈, 사람의 움직임을 휴머노이드 학습 데이터로… 로보티즈 와 데이터...",
-      "representative_url": "https://venturesquare.net/1134215",
-      "representative_source": "venturesquare.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-04T13:01:00Z",
-      "last_published_at": "2026-12-04T13:01:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "venturesquare.net"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "무빈, 사람의 움직임을 휴머노이드 학습 데이터로… 로보티즈 와 데이터...",
-          "url": "https://venturesquare.net/1134215",
-          "source": "venturesquare.net",
-          "source_domain": "venturesquare.net",
-          "published_at": "2026-12-04T22:01:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "9cd63659556a8d06",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "유진투자증권 \"현대모비스 로봇 핸드 공개 임박\"… 로보티즈 ·에스피지 ...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=511260",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-04T05:36:00Z",
-      "last_published_at": "2026-12-04T05:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "investment"
-      ],
-      "importance_score": 35,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "유진투자증권 \"현대모비스 로봇 핸드 공개 임박\"… 로보티즈 ·에스피지 ...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=511260",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-04T14:36:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "71039dc6a1ce23c2",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "사람의 움직임이 '로봇 교과서'로…무빈· 로보티즈 '맞손'",
-      "representative_url": "https://mt.co.kr/future/2026/12/04/2026120409324329982",
-      "representative_source": "mt.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-04T05:00:00Z",
-      "last_published_at": "2026-12-04T05:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "mt.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "사람의 움직임이 '로봇 교과서'로…무빈· 로보티즈 '맞손'",
-          "url": "https://mt.co.kr/future/2026/12/04/2026120409324329982",
-          "source": "mt.co.kr",
-          "source_domain": "mt.co.kr",
-          "published_at": "2026-12-04T14:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "f2a7d1b55bdbec97",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "로보티즈 , 인건비 찾아 우즈벡 갔는데…모터 조달난에 자동화로 원가 6...",
-      "representative_url": "https://newsquest.co.kr/news/articleView.html?idxno=306472",
-      "representative_source": "newsquest.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T07:04:00Z",
-      "last_published_at": "2026-12-03T07:04:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsquest.co.kr"
-      ],
-      "categories": [
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "로보티즈 , 인건비 찾아 우즈벡 갔는데…모터 조달난에 자동화로 원가 6...",
-          "url": "https://newsquest.co.kr/news/articleView.html?idxno=306472",
-          "source": "newsquest.co.kr",
-          "source_domain": "newsquest.co.kr",
-          "published_at": "2026-12-03T16:04:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "a3371b7c55e57481",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "유진투자증권 \"삼성·현대차·LG 로봇 경쟁 본격화… 로보티즈 ·씨메스로...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=510786",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T03:12:00Z",
-      "last_published_at": "2026-12-03T03:12:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "investment"
-      ],
-      "importance_score": 35,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "유진투자증권 \"삼성·현대차·LG 로봇 경쟁 본격화… 로보티즈 ·씨메스로...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=510786",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-03T12:12:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "15312c5fde0bb91b",
-      "company_name": "로보티즈",
-      "stock_code": "108490",
-      "representative_title": "\" 로보티즈 , 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
-      "representative_url": "https://mt.co.kr/stock/2026/12/03/2026120308445266508",
-      "representative_source": "mt.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T00:00:00Z",
-      "last_published_at": "2026-12-03T00:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "mt.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "실적",
-        "주가·투자의견"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "\" 로보티즈 , 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
-          "url": "https://mt.co.kr/stock/2026/12/03/2026120308445266508",
-          "source": "mt.co.kr",
-          "source_domain": "mt.co.kr",
-          "published_at": "2026-12-03T09:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
