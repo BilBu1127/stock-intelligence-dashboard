@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-10T01:28:50.531538Z",
+  "generated_at": "2026-12-11T04:23:19.102156Z",
   "company_name": "POSCO홀딩스",
   "stock_code": "005490",
-  "status": "ok",
-  "last_successful_update": "2026-12-10T01:28:50.531538Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-11T04:23:19.102156Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "59cf7d238d91ad6d",
@@ -49,6 +54,51 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-09-29T07:55:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "73a4f39c85af1223",
+      "company_name": "POSCO홀딩스",
+      "stock_code": "005490",
+      "representative_title": "수출 사상 최대 랠리에도 반도체 쏠림…현대차·기아· POSCO홀딩스 온도...",
+      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=513271",
+      "representative_source": "pinpointnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-11T01:16:00Z",
+      "last_published_at": "2026-12-11T01:16:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "pinpointnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "실적"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "수출 사상 최대 랠리에도 반도체 쏠림…현대차·기아· POSCO홀딩스 온도...",
+          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=513271",
+          "source": "pinpointnews.co.kr",
+          "source_domain": "pinpointnews.co.kr",
+          "published_at": "2026-12-11T10:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -454,49 +504,6 @@
           "source": "job-post.co.kr",
           "source_domain": "job-post.co.kr",
           "published_at": "2026-12-03T13:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "3b60a0bc1ed5fe38",
-      "company_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "representative_title": "철강주, 업황 바닥 통과 기대... POSCO홀딩스 ·현대제철· 세아베스틸지...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=510711",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T00:50:00Z",
-      "last_published_at": "2026-12-03T00:50:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "철강주, 업황 바닥 통과 기대... POSCO홀딩스 ·현대제철· 세아베스틸지...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=510711",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-03T09:50:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

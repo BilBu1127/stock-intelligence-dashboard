@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-10T01:28:50.531538Z",
+  "generated_at": "2026-12-11T04:23:19.102156Z",
   "company_name": "포스코인터내셔널",
   "stock_code": "047050",
-  "status": "ok",
-  "last_successful_update": "2026-12-10T01:28:50.531538Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-11T04:23:19.102156Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "2e6083340f83b61f",
@@ -382,6 +387,52 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-01T07:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "374dd16afa4259ef",
+      "company_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "representative_title": "포스코인터내셔널 , 외국인 457억 팔고 기관 517억 샀다",
+      "representative_url": "https://vegannews.co.kr/news/article.html?no=419922",
+      "representative_source": "vegannews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-10T19:28:00Z",
+      "last_published_at": "2026-12-10T19:28:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "vegannews.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [
+        " 457억",
+        " 517억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "포스코인터내셔널 , 외국인 457억 팔고 기관 517억 샀다",
+          "url": "https://vegannews.co.kr/news/article.html?no=419922",
+          "source": "vegannews.co.kr",
+          "source_domain": "vegannews.co.kr",
+          "published_at": "2026-12-11T04:28:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -782,52 +833,6 @@
           "source": "businesspost.co.kr",
           "source_domain": "businesspost.co.kr",
           "published_at": "2026-12-03T10:52:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "98b62efa9cf1607e",
-      "company_name": "포스코인터내셔널",
-      "stock_code": "047050",
-      "representative_title": "DB증권 \" 포스코인터내셔널 , 인니 팜 농장 신품종으로 500억 이상 증익 기...",
-      "representative_url": "https://popcornnews.net/news/articleView.html?idxno=142540",
-      "representative_source": "popcornnews.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-02T23:38:00Z",
-      "last_published_at": "2026-12-02T23:38:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "popcornnews.net"
-      ],
-      "categories": [
-        "주가·투자의견",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        " 500억"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "DB증권 \" 포스코인터내셔널 , 인니 팜 농장 신품종으로 500억 이상 증익 기...",
-          "url": "https://popcornnews.net/news/articleView.html?idxno=142540",
-          "source": "popcornnews.net",
-          "source_domain": "popcornnews.net",
-          "published_at": "2026-12-03T08:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
