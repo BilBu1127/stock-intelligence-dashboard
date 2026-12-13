@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-12T04:10:27.114747Z",
+  "generated_at": "2026-12-13T02:50:47.937124Z",
   "company_name": "포스코인터내셔널",
   "stock_code": "047050",
-  "status": "ok",
-  "last_successful_update": "2026-12-12T04:10:27.114747Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-13T02:50:47.937124Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "2e6083340f83b61f",
@@ -382,6 +387,51 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-01T07:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0e91dbf7ad1683c3",
+      "company_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "representative_title": "포스코인터내셔널 , 셸 제치고 인니 대형 가스전 지분 20% 품나",
+      "representative_url": "https://g-enews.com/view.php?ud=202612130447281948c1ed9d56c_1",
+      "representative_source": "g-enews.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-12T20:32:00Z",
+      "last_published_at": "2026-12-12T20:32:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "g-enews.com"
+      ],
+      "categories": [
+        "공급·규제",
+        "인사·M&A",
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "포스코인터내셔널 , 셸 제치고 인니 대형 가스전 지분 20% 품나",
+          "url": "https://g-enews.com/view.php?ud=202612130447281948c1ed9d56c_1",
+          "source": "g-enews.com",
+          "source_domain": "g-enews.com",
+          "published_at": "2026-12-13T05:32:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -783,51 +833,6 @@
           "source": "cbci.co.kr",
           "source_domain": "cbci.co.kr",
           "published_at": "2026-12-03T11:52:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "57e3ae1bc91bd418",
-      "company_name": "포스코인터내셔널",
-      "stock_code": "047050",
-      "representative_title": "DB증권 \" 포스코인터내셔널 인니 팜 정제시설 가동률 상승, 내년 500억 이...",
-      "representative_url": "https://businesspost.co.kr/BP?command=article_view&num=453570",
-      "representative_source": "businesspost.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-03T01:52:00Z",
-      "last_published_at": "2026-12-03T01:52:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "businesspost.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [
-        " 500억"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "DB증권 \" 포스코인터내셔널 인니 팜 정제시설 가동률 상승, 내년 500억 이...",
-          "url": "https://businesspost.co.kr/BP?command=article_view&num=453570",
-          "source": "businesspost.co.kr",
-          "source_domain": "businesspost.co.kr",
-          "published_at": "2026-12-03T10:52:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
