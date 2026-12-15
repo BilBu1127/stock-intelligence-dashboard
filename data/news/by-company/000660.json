@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-14T02:27:32.301820Z",
+  "generated_at": "2026-12-15T08:38:07.412359Z",
   "company_name": "SK하이닉스",
   "stock_code": "000660",
-  "status": "ok",
-  "last_successful_update": "2026-12-14T02:27:32.301820Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-15T08:38:07.412359Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "b343f9ca309675e1",
@@ -5248,15 +5253,15 @@
       ]
     },
     {
-      "cluster_id": "188fcdb52b12309f",
+      "cluster_id": "2694a46c175f79bc",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "HBM '독주'에 균열…1년 만에 점유율 12%p 뛴 삼성전자, SK하이닉스 와 한...",
-      "representative_url": "https://thepublic.kr/news/articleView.html?idxno=331284",
-      "representative_source": "thepublic.kr",
+      "representative_title": "SK하이닉스 , 'SK' 브랜드 사용료 껑충..내년 6500억",
+      "representative_url": "https://smarttoday.co.kr/ko-kr/articles/114644",
+      "representative_source": "smarttoday.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-14T02:08:00Z",
-      "last_published_at": "2026-12-14T02:08:00Z",
+      "first_published_at": "2026-12-15T08:36:00Z",
+      "last_published_at": "2026-12-15T08:36:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5264,30 +5269,123 @@
         "naver"
       ],
       "source_domains": [
-        "thepublic.kr"
+        "smarttoday.co.kr"
       ],
       "categories": [
+        "공급·규제"
+      ],
+      "event_keywords": [
+        " 6500억"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 'SK' 브랜드 사용료 껑충..내년 6500억",
+          "url": "https://smarttoday.co.kr/ko-kr/articles/114644",
+          "source": "smarttoday.co.kr",
+          "source_domain": "smarttoday.co.kr",
+          "published_at": "2026-12-15T17:36:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "8de845c4381644b0",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 \"일본 후공정 공장 건설, 확정된 바 없어\"",
+      "representative_url": "https://news.mtn.co.kr/article/2026121516094989741",
+      "representative_source": "news.mtn.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T08:36:00Z",
+      "last_published_at": "2026-12-15T08:36:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "news.mtn.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 \"일본 후공정 공장 건설, 확정된 바 없어\"",
+          "url": "https://news.mtn.co.kr/article/2026121516094989741",
+          "source": "news.mtn.co.kr",
+          "source_domain": "news.mtn.co.kr",
+          "published_at": "2026-12-15T17:36:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "09cc4d7482ff72c8",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "삼성전자· SK하이닉스 , 내년 낸드값 하락 전망…실적 영향은 제한적일 ...",
+      "representative_url": "https://straightnews.co.kr/news/articleView.html?idxno=317779",
+      "representative_source": "straightnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T08:30:00Z",
+      "last_published_at": "2026-12-15T08:30:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "straightnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
         "기술·제품",
         "실적"
       ],
       "event_keywords": [
-        "hbm"
+        "earnings",
+        "nand"
       ],
-      "importance_score": 20,
+      "importance_score": 30,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "HBM '독주'에 균열…1년 만에 점유율 12%p 뛴 삼성전자, SK하이닉스 와 한...",
-          "url": "https://thepublic.kr/news/articleView.html?idxno=331284",
-          "source": "thepublic.kr",
-          "source_domain": "thepublic.kr",
-          "published_at": "2026-12-14T11:08:00+09:00",
+          "title": "삼성전자· SK하이닉스 , 내년 낸드값 하락 전망…실적 영향은 제한적일 ...",
+          "url": "https://straightnews.co.kr/news/articleView.html?idxno=317779",
+          "source": "straightnews.co.kr",
+          "source_domain": "straightnews.co.kr",
+          "published_at": "2026-12-15T17:30:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5295,15 +5393,15 @@
       ]
     },
     {
-      "cluster_id": "3f345d9127f45fd2",
+      "cluster_id": "b5359a7a8391370b",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "SK하이닉스 바짝 추격한 삼성전자…HBM4로 부활, 내년 역전 전망도",
-      "representative_url": "https://newspim.com/news/view/20261214000410",
-      "representative_source": "newspim.com",
+      "representative_title": "SK하이닉스 자사주 취득 '막바지'…외인 투매 속 5,000선 턱걸이",
+      "representative_url": "https://youthdaily.co.kr/news/article.html?no=231240",
+      "representative_source": "youthdaily.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-14T01:57:00Z",
-      "last_published_at": "2026-12-14T01:57:00Z",
+      "first_published_at": "2026-12-15T08:28:00Z",
+      "last_published_at": "2026-12-15T08:28:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5311,56 +5409,10 @@
         "naver"
       ],
       "source_domains": [
-        "newspim.com"
+        "youthdaily.co.kr"
       ],
       "categories": [
-        "기술·제품"
-      ],
-      "event_keywords": [
-        "hbm"
-      ],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 바짝 추격한 삼성전자…HBM4로 부활, 내년 역전 전망도",
-          "url": "https://newspim.com/news/view/20261214000410",
-          "source": "newspim.com",
-          "source_domain": "newspim.com",
-          "published_at": "2026-12-14T10:57:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "779fcd891eb08f21",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "'중국발 우려' 완화...반도체 최선호주 '삼성전자, SK하이닉스 '",
-      "representative_url": "https://newsfc.co.kr/news/articleView.html?idxno=83140",
-      "representative_source": "newsfc.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-14T01:46:00Z",
-      "last_published_at": "2026-12-14T01:46:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsfc.co.kr"
-      ],
-      "categories": [
-        "기술·제품"
+        "기타"
       ],
       "event_keywords": [],
       "importance_score": 15,
@@ -5372,11 +5424,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "'중국발 우려' 완화...반도체 최선호주 '삼성전자, SK하이닉스 '",
-          "url": "https://newsfc.co.kr/news/articleView.html?idxno=83140",
-          "source": "newsfc.co.kr",
-          "source_domain": "newsfc.co.kr",
-          "published_at": "2026-12-14T10:46:00+09:00",
+          "title": "SK하이닉스 자사주 취득 '막바지'…외인 투매 속 5,000선 턱걸이",
+          "url": "https://youthdaily.co.kr/news/article.html?no=231240",
+          "source": "youthdaily.co.kr",
+          "source_domain": "youthdaily.co.kr",
+          "published_at": "2026-12-15T17:28:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5384,81 +5436,55 @@
       ]
     },
     {
-      "cluster_id": "619ac187bfcaf8cf",
+      "cluster_id": "b1ca8cda7df25c1f",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "삼성전자 HBM 점유율 35%… SK하이닉스 와 격차 9%p로 좁혀",
-      "representative_url": "https://kjdaily.com/article.php?aid=1797175836695231276",
-      "representative_source": "kjdaily.com",
+      "representative_title": "SK하이닉스 \"메모리가 곧 AI 성능\"…'맞춤형 AI 메모리' 전략 공개",
+      "representative_url": "https://view.asiae.co.kr/article/2026121516094205306",
+      "representative_source": "view.asiae.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-13T15:32:00Z",
-      "last_published_at": "2026-12-14T01:36:00Z",
-      "article_count": 4,
-      "domestic_article_count": 4,
+      "first_published_at": "2026-12-15T07:09:00Z",
+      "last_published_at": "2026-12-15T08:26:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "kjdaily.com",
-        "sedaily.com",
-        "sentv.co.kr",
-        "weeklytoday.com"
+        "view.asiae.co.kr",
+        "whitepaper.co.kr"
       ],
       "categories": [
-        "공급·규제",
-        "기술·제품",
-        "실적",
-        "투자·생산"
+        "기술·제품"
       ],
       "event_keywords": [
-        "hbm"
+        "ai_memory"
       ],
-      "importance_score": 20,
+      "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
         "최근 24시간 +5"
       ],
       "needs_review": true,
       "articles": [
         {
-          "title": "삼성전자 HBM 점유율 35%… SK하이닉스 와 격차 9%P",
-          "url": "https://sedaily.com/article/20126298",
-          "source": "sedaily.com",
-          "source_domain": "sedaily.com",
-          "published_at": "2026-12-14T10:36:00+09:00",
+          "title": "SK하이닉스 \"메모리 성능이 곧 AI 성능\"···맞춤형 AI 전략 공개",
+          "url": "https://whitepaper.co.kr/news/articleView.html?idxno=269766",
+          "source": "whitepaper.co.kr",
+          "source_domain": "whitepaper.co.kr",
+          "published_at": "2026-12-15T17:26:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
         },
         {
-          "title": "[위클리오늘] 삼성 HBM 점유율 35% 급등… SK하이닉스 와 격차 9%p로 좁혔다",
-          "url": "https://weeklytoday.com/news/articleView.html?idxno=805365",
-          "source": "weeklytoday.com",
-          "source_domain": "weeklytoday.com",
-          "published_at": "2026-12-14T09:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성, HBM 점유율 35%… SK하이닉스 와 격차 9%p",
-          "url": "https://sentv.co.kr/article/view/sentv202612140004",
-          "source": "sentv.co.kr",
-          "source_domain": "sentv.co.kr",
-          "published_at": "2026-12-14T08:24:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성전자 HBM 점유율 35%… SK하이닉스 와 격차 9%p로 좁혀",
-          "url": "https://kjdaily.com/article.php?aid=1797175836695231276",
-          "source": "kjdaily.com",
-          "source_domain": "kjdaily.com",
-          "published_at": "2026-12-14T00:32:00+09:00",
+          "title": "SK하이닉스 \"메모리가 곧 AI 성능\"…'맞춤형 AI 메모리' 전략 공개",
+          "url": "https://view.asiae.co.kr/article/2026121516094205306",
+          "source": "view.asiae.co.kr",
+          "source_domain": "view.asiae.co.kr",
+          "published_at": "2026-12-15T16:09:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5466,199 +5492,15 @@
       ]
     },
     {
-      "cluster_id": "dd39445960fb8c8c",
+      "cluster_id": "cf64be6b576771a8",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "SK하이닉스 , 'AI 메모리 풀 스택' 성과 인정받아…초격차 기술 리더십으...",
-      "representative_url": "https://wikileaks-kr.org/news/articleView.html?idxno=196250",
-      "representative_source": "wikileaks-kr.org",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-14T01:12:00Z",
-      "last_published_at": "2026-12-14T01:12:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "wikileaks-kr.org"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품"
-      ],
-      "event_keywords": [
-        "ai_memory"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 , 'AI 메모리 풀 스택' 성과 인정받아…초격차 기술 리더십으...",
-          "url": "https://wikileaks-kr.org/news/articleView.html?idxno=196250",
-          "source": "wikileaks-kr.org",
-          "source_domain": "wikileaks-kr.org",
-          "published_at": "2026-12-14T10:12:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "0dec6ff720b14c33",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "삼성전자· SK하이닉스 HBM 패권 경쟁 격화…AI 메모리 시장 판도 변화 주...",
-      "representative_url": "https://jemin.com/news/articleView.html?idxno=851811",
-      "representative_source": "jemin.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-14T01:10:00Z",
-      "last_published_at": "2026-12-14T01:10:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "jemin.com"
-      ],
-      "categories": [
-        "기술·제품",
-        "실적"
-      ],
-      "event_keywords": [
-        "ai_memory",
-        "hbm"
-      ],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성전자· SK하이닉스 HBM 패권 경쟁 격화…AI 메모리 시장 판도 변화 주...",
-          "url": "https://jemin.com/news/articleView.html?idxno=851811",
-          "source": "jemin.com",
-          "source_domain": "jemin.com",
-          "published_at": "2026-12-14T10:10:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "4db69a7a7d4e0ae5",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "SK하이닉스 , GSA 반도체 기업상 2년 연속 수상···AI 메모리 사업 확대",
-      "representative_url": "https://enewstoday.co.kr/news/articleView.html?idxno=2503856",
-      "representative_source": "enewstoday.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-14T00:56:00Z",
-      "last_published_at": "2026-12-14T00:56:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "enewstoday.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품"
-      ],
-      "event_keywords": [
-        "ai_memory"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 , GSA 반도체 기업상 2년 연속 수상···AI 메모리 사업 확대",
-          "url": "https://enewstoday.co.kr/news/articleView.html?idxno=2503856",
-          "source": "enewstoday.co.kr",
-          "source_domain": "enewstoday.co.kr",
-          "published_at": "2026-12-14T09:56:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "458201153e9e77ce",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "SK하이닉스 , ‘GSA 어워즈’ 아·태 부문 2년 연속 수상…글로벌 기술력...",
-      "representative_url": "https://inthenews.co.kr/news/article.html?no=95862",
-      "representative_source": "inthenews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-14T00:26:00Z",
-      "last_published_at": "2026-12-14T00:26:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "inthenews.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 , ‘GSA 어워즈’ 아·태 부문 2년 연속 수상…글로벌 기술력...",
-          "url": "https://inthenews.co.kr/news/article.html?no=95862",
-          "source": "inthenews.co.kr",
-          "source_domain": "inthenews.co.kr",
-          "published_at": "2026-12-14T09:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "dc196749584524de",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "SK하이닉스 · SK 이노베이션 E&S, GSA 어워즈 아시아 태평양 부문 2년 연속...",
-      "representative_url": "https://wsobi.com/news/articleView.html?idxno=400438",
+      "representative_title": "SK하이닉스 , 협력사 인재 확보 지원·IEDM 2026서 '통합 AI 메모리 플랫...",
+      "representative_url": "https://wsobi.com/news/articleView.html?idxno=400536",
       "representative_source": "wsobi.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-14T00:16:00Z",
-      "last_published_at": "2026-12-14T00:16:00Z",
+      "first_published_at": "2026-12-15T08:26:00Z",
+      "last_published_at": "2026-12-15T08:26:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5669,8 +5511,52 @@
         "wsobi.com"
       ],
       "categories": [
-        "공급·규제",
         "기술·제품"
+      ],
+      "event_keywords": [
+        "ai_memory"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 협력사 인재 확보 지원·IEDM 2026서 '통합 AI 메모리 플랫...",
+          "url": "https://wsobi.com/news/articleView.html?idxno=400536",
+          "source": "wsobi.com",
+          "source_domain": "wsobi.com",
+          "published_at": "2026-12-15T17:26:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "3da5e65f88ea44e2",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "용인 SK하이닉스 건설 현장서 정전…인명피해 없어",
+      "representative_url": "https://incheonilbo.com/news/articleView.html?idxno=1339454",
+      "representative_source": "incheonilbo.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T08:22:00Z",
+      "last_published_at": "2026-12-15T08:22:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "incheonilbo.com"
+      ],
+      "categories": [
+        "기타"
       ],
       "event_keywords": [],
       "importance_score": 15,
@@ -5682,11 +5568,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "SK하이닉스 · SK 이노베이션 E&S, GSA 어워즈 아시아 태평양 부문 2년 연속...",
-          "url": "https://wsobi.com/news/articleView.html?idxno=400438",
-          "source": "wsobi.com",
-          "source_domain": "wsobi.com",
-          "published_at": "2026-12-14T09:16:00+09:00",
+          "title": "용인 SK하이닉스 건설 현장서 정전…인명피해 없어",
+          "url": "https://incheonilbo.com/news/articleView.html?idxno=1339454",
+          "source": "incheonilbo.com",
+          "source_domain": "incheonilbo.com",
+          "published_at": "2026-12-15T17:22:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5694,30 +5580,26 @@
       ]
     },
     {
-      "cluster_id": "c54636576e73cd71",
+      "cluster_id": "254d1b02af4a9387",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "SK하이닉스 , GSA 어워즈 2년 연속 수상…AI 메모리 경쟁력 입증",
-      "representative_url": "https://hansbiz.co.kr/news/articleView.html?idxno=893488",
-      "representative_source": "hansbiz.co.kr",
+      "representative_title": "AI 학습·추론에 맞춰 회로 설계… SK하이닉스 , ‘통합 AI 메모리 플랫폼...",
+      "representative_url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612151645164700435",
+      "representative_source": "dnews.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-13T23:18:00Z",
-      "last_published_at": "2026-12-14T00:12:00Z",
-      "article_count": 2,
-      "domestic_article_count": 2,
+      "first_published_at": "2026-12-15T08:20:00Z",
+      "last_published_at": "2026-12-15T08:20:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "epnc.co.kr",
-        "hansbiz.co.kr"
+        "dnews.co.kr"
       ],
       "categories": [
-        "공급·규제",
-        "기술·제품",
-        "실적",
-        "투자·생산"
+        "기술·제품"
       ],
       "event_keywords": [
         "ai_memory"
@@ -5728,24 +5610,176 @@
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5"
       ],
-      "needs_review": true,
+      "needs_review": false,
       "articles": [
         {
-          "title": "SK하이닉스 , GSA 어워즈 2년 연속 수상…AI 메모리 주도권 강화",
-          "url": "https://epnc.co.kr/news/articleView.html?idxno=411139",
-          "source": "epnc.co.kr",
-          "source_domain": "epnc.co.kr",
-          "published_at": "2026-12-14T09:12:00+09:00",
+          "title": "AI 학습·추론에 맞춰 회로 설계… SK하이닉스 , ‘통합 AI 메모리 플랫폼...",
+          "url": "https://dnews.co.kr/uhtml/view.jsp?idxno=202612151645164700435",
+          "source": "dnews.co.kr",
+          "source_domain": "dnews.co.kr",
+          "published_at": "2026-12-15T17:20:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "4cbb6723b7d3f6b5",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 , IEDM 2026 기조연설서 '통합 AI 메모리 플랫폼' 비전 제시",
+      "representative_url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065590711605004",
+      "representative_source": "megaeconomy.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T05:28:00Z",
+      "last_published_at": "2026-12-15T08:18:00Z",
+      "article_count": 6,
+      "domestic_article_count": 6,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "biz.chosun.com",
+        "consumernews.co.kr",
+        "dailian.co.kr",
+        "ddaily.co.kr",
+        "megaeconomy.co.kr",
+        "updownnews.co.kr"
+      ],
+      "categories": [
+        "기술·제품",
+        "실적"
+      ],
+      "event_keywords": [
+        "2026",
+        "ai_memory"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 'IEDM 2026'서 AI 메모리 혁신 전략 공개...\"메모리 성능이 ...",
+          "url": "https://consumernews.co.kr/news/articleView.html?idxno=770564",
+          "source": "consumernews.co.kr",
+          "source_domain": "consumernews.co.kr",
+          "published_at": "2026-12-15T17:18:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
         },
         {
-          "title": "SK하이닉스 , GSA 어워즈 2년 연속 수상…AI 메모리 경쟁력 입증",
-          "url": "https://hansbiz.co.kr/news/articleView.html?idxno=893488",
-          "source": "hansbiz.co.kr",
-          "source_domain": "hansbiz.co.kr",
-          "published_at": "2026-12-14T08:18:00+09:00",
+          "title": "SK하이닉스 , IEDM 기조연설서 '통합 AI 메모리 플랫폼' 비전 제시...주변...",
+          "url": "https://updownnews.co.kr/news/articleView.html?idxno=320047",
+          "source": "updownnews.co.kr",
+          "source_domain": "updownnews.co.kr",
+          "published_at": "2026-12-15T16:10:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 , IEDM서 '통합 AI 메모리 플랫폼' 비전 제시",
+          "url": "https://dailian.co.kr/news/view/1727665?sc=Naver",
+          "source": "dailian.co.kr",
+          "source_domain": "dailian.co.kr",
+          "published_at": "2026-12-15T16:04:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 , 'IEDM 2026'서 AI 메모리 논문 12편 발표… 웨이퍼 본딩·DTC...",
+          "url": "https://ddaily.co.kr/page/view/2026121514140811803",
+          "source": "ddaily.co.kr",
+          "source_domain": "ddaily.co.kr",
+          "published_at": "2026-12-15T15:53:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 , IEDM서 ‘통합 AI 메모리 플랫폼’ 제시…“메모리 성능이...",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/15/BECA3SK2C5CCPDIKTJA754FR2Y",
+          "source": "biz.chosun.com",
+          "source_domain": "biz.chosun.com",
+          "published_at": "2026-12-15T14:35:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 , IEDM 2026 기조연설서 '통합 AI 메모리 플랫폼' 비전 제시",
+          "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065590711605004",
+          "source": "megaeconomy.co.kr",
+          "source_domain": "megaeconomy.co.kr",
+          "published_at": "2026-12-15T14:28:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "b67352f6d8dfdbe2",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 잇따른 '日 공장 투자' 검토설…그 배경의 네 가지 맥락",
+      "representative_url": "https://opinionnews.co.kr/news/articleView.html?idxno=148382",
+      "representative_source": "opinionnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T05:38:00Z",
+      "last_published_at": "2026-12-15T08:18:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "asiatoday.co.kr",
+        "opinionnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "investment",
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 일본 미야기에 반도체 후공정 공장 추진…수천억엔 투자 검...",
+          "url": "https://asiatoday.co.kr/kn/view.php?key=20261215010006033",
+          "source": "asiatoday.co.kr",
+          "source_domain": "asiatoday.co.kr",
+          "published_at": "2026-12-15T17:18:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 잇따른 '日 공장 투자' 검토설…그 배경의 네 가지 맥락",
+          "url": "https://opinionnews.co.kr/news/articleView.html?idxno=148382",
+          "source": "opinionnews.co.kr",
+          "source_domain": "opinionnews.co.kr",
+          "published_at": "2026-12-15T14:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

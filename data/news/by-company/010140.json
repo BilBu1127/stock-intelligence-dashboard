@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-14T02:27:32.301820Z",
+  "generated_at": "2026-12-15T08:38:07.412359Z",
   "company_name": "삼성중공업",
   "stock_code": "010140",
-  "status": "ok",
-  "last_successful_update": "2026-12-14T02:27:32.301820Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-15T08:38:07.412359Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "a9d67d0e46657dbb",
@@ -2558,220 +2563,15 @@
       ]
     },
     {
-      "cluster_id": "493b8ec167543c2a",
+      "cluster_id": "74517c8020a33cb1",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , LNG선·원유선 6척 1.6조 수주 …작년 실적 초과",
-      "representative_url": "https://yna.co.kr/view/AKR20260914080700003?input=1195m",
-      "representative_source": "yna.co.kr",
+      "representative_title": "삼성중공업 , 미 해군 함정정비 자격 확보…마스가 보폭 넓힌다",
+      "representative_url": "https://mediapen.com/news/view/1144972",
+      "representative_source": "mediapen.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-09-14T02:00:00Z",
-      "last_published_at": "2026-09-14T08:31:00Z",
-      "article_count": 15,
-      "domestic_article_count": 15,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "dailian.co.kr",
-        "ddaily.co.kr",
-        "fetv.co.kr",
-        "g-enews.com",
-        "kpenews.com",
-        "livebiz.today",
-        "munhwa.com",
-        "newsinside.kr",
-        "socialvalue.kr",
-        "view.asiae.co.kr",
-        "whitepaper.co.kr",
-        "wikileaks-kr.org",
-        "wowtv.co.kr",
-        "yna.co.kr",
-        "ytn.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기타",
-        "실적"
-      ],
-      "event_keywords": [
-        " 6조",
-        "earnings"
-      ],
-      "importance_score": 65,
-      "importance_level": "important",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +15",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[기업] 삼성중공업 , LNG선·원유선 6척 1.6조에 수주...지난해 실적 초과",
-          "url": "https://ytn.co.kr/_ln/0102_202609141731592434",
-          "source": "ytn.co.kr",
-          "source_domain": "ytn.co.kr",
-          "published_at": "2026-09-14T17:31:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG운반선 등 6척 1.6조 수주…작년 실적 이미 넘었다",
-          "url": "https://socialvalue.kr/news/view/1065599592582065",
-          "source": "socialvalue.kr",
-          "source_domain": "socialvalue.kr",
-          "published_at": "2026-09-14T17:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG선·원유선 6척 1.6조 수주",
-          "url": "https://newsinside.kr/news/articleView.html?idxno=5000412",
-          "source": "newsinside.kr",
-          "source_domain": "newsinside.kr",
-          "published_at": "2026-09-14T17:08:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG선·원유선 6척 1.6조 수주…작년 실적 넘었다",
-          "url": "https://ddaily.co.kr/page/view/2026091416283676086",
-          "source": "ddaily.co.kr",
-          "source_domain": "ddaily.co.kr",
-          "published_at": "2026-09-14T16:59:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG선·원유선 6척 수주…1.6조원 규모",
-          "url": "https://munhwa.com/article/11616900",
-          "source": "munhwa.com",
-          "source_domain": "munhwa.com",
-          "published_at": "2026-09-14T16:33:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 1.6조 규모 LNG선·원유선 6척 수주 …실적·목표액 초과 달...",
-          "url": "https://whitepaper.co.kr/news/articleView.html?idxno=266780",
-          "source": "whitepaper.co.kr",
-          "source_domain": "whitepaper.co.kr",
-          "published_at": "2026-09-14T15:44:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 1.6조 규모 LNG선·원유선 6척 수주 ...\"상선부문 작년 실적...",
-          "url": "https://livebiz.today/news/articleView.html?idxno=204859",
-          "source": "livebiz.today",
-          "source_domain": "livebiz.today",
-          "published_at": "2026-09-14T14:12:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG운반선 등 6척 수주 …1.6조 규모",
-          "url": "https://fetv.co.kr/news/articleView.html?idxno=310143",
-          "source": "fetv.co.kr",
-          "source_domain": "fetv.co.kr",
-          "published_at": "2026-09-14T13:40:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG운반선 등 1.6조 수주 …작년 실적 넘었다",
-          "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202609140078&t=NN",
-          "source": "wowtv.co.kr",
-          "source_domain": "wowtv.co.kr",
-          "published_at": "2026-09-14T13:13:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 올해 상선 수주 작년 실적 넘어서..LNG선 등 1.6조 수주",
-          "url": "https://kpenews.com/View.aspx?No=4225867",
-          "source": "kpenews.com",
-          "source_domain": "kpenews.com",
-          "published_at": "2026-09-14T12:20:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG·원유운반선 6척 ‘1.6조’ 수주 …지난해 상선 실적 넘...",
-          "url": "https://g-enews.com/view.php?ud=20260914104622370924debea800_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-09-14T11:46:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG선·원유선 6척 1.6조 수주 …작년 실적 초과",
-          "url": "https://yna.co.kr/view/AKR20260914080700003?input=1195m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-09-14T11:39:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 1.6조원 규모 선박 6척 수주 …'작년 상선 실적' 반년 만에 ...",
-          "url": "https://wikileaks-kr.org/news/articleView.html?idxno=191991",
-          "source": "wikileaks-kr.org",
-          "source_domain": "wikileaks-kr.org",
-          "published_at": "2026-09-14T11:30:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG선 등 1.6조 수주 …작년 상선 실적 넘었다",
-          "url": "https://view.asiae.co.kr/article/2026091411073277583",
-          "source": "view.asiae.co.kr",
-          "source_domain": "view.asiae.co.kr",
-          "published_at": "2026-09-14T11:07:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , LNG·원유운반선 총 6척 1.6조 수주 …작년 상선 실적 넘었다",
-          "url": "https://dailian.co.kr/news/view/1690016?sc=Naver",
-          "source": "dailian.co.kr",
-          "source_domain": "dailian.co.kr",
-          "published_at": "2026-09-14T11:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "a8e17eb5a9510b5e",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 '잭팟'…1조 6476억원 규모 선박 6척 수주",
-      "representative_url": "https://etnews.com/20260914000333",
-      "representative_source": "etnews.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-09-14T05:57:00Z",
-      "last_published_at": "2026-09-14T05:57:00Z",
+      "first_published_at": "2026-12-15T08:38:00Z",
+      "last_published_at": "2026-12-15T08:38:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -2779,103 +2579,7 @@
         "naver"
       ],
       "source_domains": [
-        "etnews.com"
-      ],
-      "categories": [
-        "실적"
-      ],
-      "event_keywords": [
-        " 1조",
-        " 6476억"
-      ],
-      "importance_score": 45,
-      "importance_level": "watch",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "삼성중공업 '잭팟'…1조 6476억원 규모 선박 6척 수주",
-          "url": "https://etnews.com/20260914000333",
-          "source": "etnews.com",
-          "source_domain": "etnews.com",
-          "published_at": "2026-09-14T14:57:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "eb9943276e70da08",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "“LNG선 주문 폭주 ‘잭팟’ 터졌다”… 삼성중공업 1.6조원 선박 수주",
-      "representative_url": "https://mk.co.kr/article/12151943",
-      "representative_source": "mk.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-09-14T04:29:00Z",
-      "last_published_at": "2026-09-14T04:29:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "mk.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "실적"
-      ],
-      "event_keywords": [
-        " 6조"
-      ],
-      "importance_score": 50,
-      "importance_level": "watch",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +15",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "“LNG선 주문 폭주 ‘잭팟’ 터졌다”… 삼성중공업 1.6조원 선박 수주",
-          "url": "https://mk.co.kr/article/12151943",
-          "source": "mk.co.kr",
-          "source_domain": "mk.co.kr",
-          "published_at": "2026-09-14T13:29:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "819a02db8539ded2",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 김장김치 6500포기 거제 이웃에 나눠",
-      "representative_url": "https://dealsite.co.kr/articles/174584",
-      "representative_source": "dealsite.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T23:58:00Z",
-      "last_published_at": "2026-12-13T23:58:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "dealsite.co.kr"
+        "mediapen.com"
       ],
       "categories": [
         "기타"
@@ -2890,11 +2594,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 김장김치 6500포기 거제 이웃에 나눠",
-          "url": "https://dealsite.co.kr/articles/174584",
-          "source": "dealsite.co.kr",
-          "source_domain": "dealsite.co.kr",
-          "published_at": "2026-12-14T08:58:00+09:00",
+          "title": "삼성중공업 , 미 해군 함정정비 자격 확보…마스가 보폭 넓힌다",
+          "url": "https://mediapen.com/news/view/1144972",
+          "source": "mediapen.com",
+          "source_domain": "mediapen.com",
+          "published_at": "2026-12-15T17:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -2902,313 +2606,284 @@
       ]
     },
     {
-      "cluster_id": "e3ca883ee8981837",
+      "cluster_id": "96b0ef51197fff3f",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 지역사회에 6,500포기 김장 나눔",
-      "representative_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443",
-      "representative_source": "news.kbs.co.kr",
+      "representative_title": "삼성중공업 , 美 함정 정비 진출 본격화",
+      "representative_url": "https://thelec.kr/news/articleView.html?idxno=66867",
+      "representative_source": "thelec.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-13T12:52:00Z",
-      "last_published_at": "2026-12-13T22:50:00Z",
-      "article_count": 2,
-      "domestic_article_count": 2,
+      "first_published_at": "2026-12-15T08:00:00Z",
+      "last_published_at": "2026-12-15T08:00:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "news.kbs.co.kr",
-        "news.knn.co.kr"
+        "thelec.kr"
       ],
       "categories": [
-        "기타",
-        "인사·M&A"
+        "기타"
       ],
       "event_keywords": [],
       "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 , 美 함정 정비 진출 본격화",
+          "url": "https://thelec.kr/news/articleView.html?idxno=66867",
+          "source": "thelec.kr",
+          "source_domain": "thelec.kr",
+          "published_at": "2026-12-15T17:00:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "be75742d3f916c34",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , '美 전투함 MRO 자격증' 함정정비협약 체결",
+      "representative_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590222.html",
+      "representative_source": "news.tvchosun.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T07:58:00Z",
+      "last_published_at": "2026-12-15T07:58:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "news.tvchosun.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 , '美 전투함 MRO 자격증' 함정정비협약 체결",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590222.html",
+          "source": "news.tvchosun.com",
+          "source_domain": "news.tvchosun.com",
+          "published_at": "2026-12-15T16:58:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "6447dff8795da3a2",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전",
+      "representative_url": "https://hani.co.kr/arti/economy/marketing/1292104.html",
+      "representative_source": "hani.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T07:52:00Z",
+      "last_published_at": "2026-12-15T07:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "hani.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전",
+          "url": "https://hani.co.kr/arti/economy/marketing/1292104.html",
+          "source": "hani.co.kr",
+          "source_domain": "hani.co.kr",
+          "published_at": "2026-12-15T16:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "e96f5513eb6a6709",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 美 해군 함정정비협약 체결…전투함 MRO 입찰 자격 확보",
+      "representative_url": "https://popcornnews.net/news/articleView.html?idxno=144155",
+      "representative_source": "popcornnews.net",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T00:38:00Z",
+      "last_published_at": "2026-12-15T07:38:00Z",
+      "article_count": 11,
+      "domestic_article_count": 11,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "ajunews.com",
+        "e-science.co.kr",
+        "g-enews.com",
+        "hansbiz.co.kr",
+        "metroseoul.co.kr",
+        "newsworks.co.kr",
+        "pinpointnews.co.kr",
+        "popcornnews.net",
+        "s-journal.co.kr",
+        "srtimes.kr",
+        "ziksir.com"
+      ],
+      "categories": [
+        "공급·규제",
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
         "최근 24시간 +5"
       ],
       "needs_review": true,
       "articles": [
         {
-          "title": "삼성중공업 , 지역사회에 6천5백포기 김장 나눔",
-          "url": "https://news.knn.co.kr/news/article/195730",
-          "source": "news.knn.co.kr",
-          "source_domain": "news.knn.co.kr",
-          "published_at": "2026-12-14T07:50:00+09:00",
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결…전투함 MRO 시장 진출 발판",
+          "url": "https://metroseoul.co.kr/article/20261215500564",
+          "source": "metroseoul.co.kr",
+          "source_domain": "metroseoul.co.kr",
+          "published_at": "2026-12-15T16:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
         },
         {
-          "title": "삼성중공업 , 지역사회에 6,500포기 김장 나눔",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737443",
-          "source": "news.kbs.co.kr",
-          "source_domain": "news.kbs.co.kr",
-          "published_at": "2026-12-13T21:52:00+09:00",
+          "title": "삼성중공업 , 미 해군과 함정정비협약 체결…전투함 MRO 입찰 자격 확보",
+          "url": "https://ziksir.com/news/articleView.html?idxno=157062",
+          "source": "ziksir.com",
+          "source_domain": "ziksir.com",
+          "published_at": "2026-12-15T14:30:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "0d602f68977a3635",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 거제서 ‘행복나눔 김치데이’",
-      "representative_url": "https://donga.com/news/Economy/article/all/20261213/135191828/2",
-      "representative_source": "donga.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T15:31:00Z",
-      "last_published_at": "2026-12-13T15:31:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "donga.com"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "삼성중공업 , 거제서 ‘행복나눔 김치데이’",
-          "url": "https://donga.com/news/Economy/article/all/20261213/135191828/2",
-          "source": "donga.com",
-          "source_domain": "donga.com",
-          "published_at": "2026-12-14T00:31:00+09:00",
+          "title": "삼성중공업 , 미 해군 함정정비협약 체결…전투함 MRO 입찰 교두보",
+          "url": "https://srtimes.kr/news/articleView.html?idxno=220393",
+          "source": "srtimes.kr",
+          "source_domain": "srtimes.kr",
+          "published_at": "2026-12-15T12:50:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "638f6660b488c83f",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 김장나눔행사 400여명 동참",
-      "representative_url": "https://gnmaeil.com/news/articleView.html?idxno=600807",
-      "representative_source": "gnmaeil.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T12:26:00Z",
-      "last_published_at": "2026-12-13T12:26:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "gnmaeil.com"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "삼성중공업 , 김장나눔행사 400여명 동참",
-          "url": "https://gnmaeil.com/news/articleView.html?idxno=600807",
-          "source": "gnmaeil.com",
-          "source_domain": "gnmaeil.com",
-          "published_at": "2026-12-13T21:26:00+09:00",
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결… 전투함까지 입찰 범위 확대",
+          "url": "https://s-journal.co.kr/news/articleView.html?idxno=46366",
+          "source": "s-journal.co.kr",
+          "source_domain": "s-journal.co.kr",
+          "published_at": "2026-12-15T12:24:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "e38b608ef65ce082",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 거제 지역사회에 김장 6500포기 전달…14년째 '따뜻한 나눔...",
-      "representative_url": "https://newsian.co.kr/news/articleView.html?idxno=103120",
-      "representative_source": "newsian.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T02:36:00Z",
-      "last_published_at": "2026-12-13T02:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newsian.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "삼성중공업 , 거제 지역사회에 김장 6500포기 전달…14년째 '따뜻한 나눔...",
-          "url": "https://newsian.co.kr/news/articleView.html?idxno=103120",
-          "source": "newsian.co.kr",
-          "source_domain": "newsian.co.kr",
-          "published_at": "2026-12-13T11:36:00+09:00",
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결…전투함 MRO 수주 경쟁 합류",
+          "url": "https://ajunews.com/view/20261215093329085",
+          "source": "ajunews.com",
+          "source_domain": "ajunews.com",
+          "published_at": "2026-12-15T10:20:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cc77b14b9b1fc80e",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 지역사회에 김치 6500포기 기부…14년째 김장나눔",
-      "representative_url": "https://idomin.com/news/articleView.html?idxno=2022033",
-      "representative_source": "idomin.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T02:06:00Z",
-      "last_published_at": "2026-12-13T02:06:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "idomin.com"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "삼성중공업 , 지역사회에 김치 6500포기 기부…14년째 김장나눔",
-          "url": "https://idomin.com/news/articleView.html?idxno=2022033",
-          "source": "idomin.com",
-          "source_domain": "idomin.com",
-          "published_at": "2026-12-13T11:06:00+09:00",
+          "title": "삼성중공업 , 미 해군과 함정정비협약…전투함 정비 입찰 자격 확보",
+          "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894118",
+          "source": "hansbiz.co.kr",
+          "source_domain": "hansbiz.co.kr",
+          "published_at": "2026-12-15T10:18:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "59fd313583372d5b",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "조선주 약세…한화오션· 삼성중공업 등 새주 주가 향방은?",
-      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=635834",
-      "representative_source": "cbci.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-12T23:30:00Z",
-      "last_published_at": "2026-12-12T23:30:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "cbci.co.kr"
-      ],
-      "categories": [
-        "주가·투자의견"
-      ],
-      "event_keywords": [],
-      "importance_score": 0,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "조선주 약세…한화오션· 삼성중공업 등 새주 주가 향방은?",
-          "url": "https://cbci.co.kr/news/articleView.html?idxno=635834",
-          "source": "cbci.co.kr",
-          "source_domain": "cbci.co.kr",
-          "published_at": "2026-12-13T08:30:00+09:00",
+          "title": "삼성중공업 , 미 해군 함정정비협약 체결...전투함 정비 입찰 길 열어",
+          "url": "https://e-science.co.kr/news/articleView.html?idxno=142255",
+          "source": "e-science.co.kr",
+          "source_domain": "e-science.co.kr",
+          "published_at": "2026-12-15T10:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "8dd1d9b134393c66",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "삼성중공업 , 지역사회와 함께하는 '행복나눔 김치데이' 행사",
-      "representative_url": "https://news1.kr/local/busan-gyeongnam/6384697",
-      "representative_source": "news1.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-12T03:24:00Z",
-      "last_published_at": "2026-12-12T03:24:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "news1.kr"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
+        },
         {
-          "title": "삼성중공업 , 지역사회와 함께하는 '행복나눔 김치데이' 행사",
-          "url": "https://news1.kr/local/busan-gyeongnam/6384697",
-          "source": "news1.kr",
-          "source_domain": "news1.kr",
-          "published_at": "2026-12-12T12:24:00+09:00",
+          "title": "삼성중공업 , 미 해군 함정정비협약 체결…전투함 MRO 입찰 발판",
+          "url": "https://newsworks.co.kr/news/articleView.html?idxno=906729",
+          "source": "newsworks.co.kr",
+          "source_domain": "newsworks.co.kr",
+          "published_at": "2026-12-15T10:10:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결…현지 함정 MRO 입찰 자격 확보",
+          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=514191",
+          "source": "pinpointnews.co.kr",
+          "source_domain": "pinpointnews.co.kr",
+          "published_at": "2026-12-15T10:06:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결…전투함 MRO 시장 진출 기반 확...",
+          "url": "https://g-enews.com/view.php?ud=20261215094556426124debea800_1",
+          "source": "g-enews.com",
+          "source_domain": "g-enews.com",
+          "published_at": "2026-12-15T10:02:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "삼성중공업 , 美 해군 함정정비협약 체결…전투함 MRO 입찰 자격 확보",
+          "url": "https://popcornnews.net/news/articleView.html?idxno=144155",
+          "source": "popcornnews.net",
+          "source_domain": "popcornnews.net",
+          "published_at": "2026-12-15T09:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3216,15 +2891,15 @@
       ]
     },
     {
-      "cluster_id": "8c7f6f62cd2e4b9a",
+      "cluster_id": "cd91af7de07724f4",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "14년 동안 7만 4600포기… 삼성중공업 ‘행복나눔 김치데이’ 올해도 훈...",
-      "representative_url": "https://busan.com/view/busan/view.php?code=2026121212091933917",
-      "representative_source": "busan.com",
+      "representative_title": "삼성중공업 , 美 해군 함정 정비 '입장권' 땄다… MRO 시장 공략 속도",
+      "representative_url": "https://industrynews.co.kr/news/articleView.html?idxno=91546",
+      "representative_source": "industrynews.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-12T03:10:00Z",
-      "last_published_at": "2026-12-12T03:10:00Z",
+      "first_published_at": "2026-12-15T07:18:00Z",
+      "last_published_at": "2026-12-15T07:18:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3232,7 +2907,7 @@
         "naver"
       ],
       "source_domains": [
-        "busan.com"
+        "industrynews.co.kr"
       ],
       "categories": [
         "기타"
@@ -3247,11 +2922,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "14년 동안 7만 4600포기… 삼성중공업 ‘행복나눔 김치데이’ 올해도 훈...",
-          "url": "https://busan.com/view/busan/view.php?code=2026121212091933917",
-          "source": "busan.com",
-          "source_domain": "busan.com",
-          "published_at": "2026-12-12T12:10:00+09:00",
+          "title": "삼성중공업 , 美 해군 함정 정비 '입장권' 땄다… MRO 시장 공략 속도",
+          "url": "https://industrynews.co.kr/news/articleView.html?idxno=91546",
+          "source": "industrynews.co.kr",
+          "source_domain": "industrynews.co.kr",
+          "published_at": "2026-12-15T16:18:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3259,15 +2934,15 @@
       ]
     },
     {
-      "cluster_id": "a50d850b2075103e",
+      "cluster_id": "8356d820b20adfd0",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 지역사회에 6천500포기 김장 나눔…14년째 지속",
-      "representative_url": "https://yna.co.kr/view/AKR20261212030000052?input=1195m",
-      "representative_source": "yna.co.kr",
+      "representative_title": "[중공업 레이더] HJ중공업· 삼성중공업 , 해군 사업 확대…고속정 2척 수...",
+      "representative_url": "https://thevaluenews.co.kr/news/view.php?idx=204392",
+      "representative_source": "thevaluenews.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-12T03:00:00Z",
-      "last_published_at": "2026-12-12T03:00:00Z",
+      "first_published_at": "2026-12-15T07:10:00Z",
+      "last_published_at": "2026-12-15T07:10:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3275,27 +2950,157 @@
         "naver"
       ],
       "source_domains": [
-        "yna.co.kr"
+        "thevaluenews.co.kr"
       ],
       "categories": [
-        "인사·M&A"
+        "기타"
       ],
       "event_keywords": [],
-      "importance_score": 35,
+      "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 지역사회에 6천500포기 김장 나눔…14년째 지속",
-          "url": "https://yna.co.kr/view/AKR20261212030000052?input=1195m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-12-12T12:00:00+09:00",
+          "title": "[중공업 레이더] HJ중공업· 삼성중공업 , 해군 사업 확대…고속정 2척 수...",
+          "url": "https://thevaluenews.co.kr/news/view.php?idx=204392",
+          "source": "thevaluenews.co.kr",
+          "source_domain": "thevaluenews.co.kr",
+          "published_at": "2026-12-15T16:10:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "f1d4edd47ff4e4fb",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 미 해군 전투함 정비 길 열었다",
+      "representative_url": "https://khan.co.kr/article/202612151552001",
+      "representative_source": "khan.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T06:52:00Z",
+      "last_published_at": "2026-12-15T06:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "khan.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 , 미 해군 전투함 정비 길 열었다",
+          "url": "https://khan.co.kr/article/202612151552001",
+          "source": "khan.co.kr",
+          "source_domain": "khan.co.kr",
+          "published_at": "2026-12-15T15:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0dd7c2082e8d8be5",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 , 美 해군 전투함 정비 입찰 자격 확보…MRO 사업 본격화",
+      "representative_url": "https://econovill.com/news/articleView.html?idxno=760930",
+      "representative_source": "econovill.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T06:40:00Z",
+      "last_published_at": "2026-12-15T06:40:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "econovill.com"
+      ],
+      "categories": [
+        "기타",
+        "실적"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 , 美 해군 전투함 정비 입찰 자격 확보…MRO 사업 본격화",
+          "url": "https://econovill.com/news/articleView.html?idxno=760930",
+          "source": "econovill.com",
+          "source_domain": "econovill.com",
+          "published_at": "2026-12-15T15:40:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "6c8f49d3bf22f439",
+      "company_name": "삼성중공업",
+      "stock_code": "010140",
+      "representative_title": "삼성중공업 도 '미 함정 MRO' 시장 진입, 빅3 경쟁 '본격화'",
+      "representative_url": "https://newsprime.co.kr/news/article.html?no=759328",
+      "representative_source": "newsprime.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-15T06:26:00Z",
+      "last_published_at": "2026-12-15T06:26:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "newsprime.co.kr"
+      ],
+      "categories": [
+        "기타",
+        "실적"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "삼성중공업 도 '미 함정 MRO' 시장 진입, 빅3 경쟁 '본격화'",
+          "url": "https://newsprime.co.kr/news/article.html?no=759328",
+          "source": "newsprime.co.kr",
+          "source_domain": "newsprime.co.kr",
+          "published_at": "2026-12-15T15:26:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
