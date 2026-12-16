@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-16T05:01:14.149300Z",
+  "generated_at": "2026-12-16T20:16:10.177740Z",
   "company_name": "한화에어로스페이스",
   "stock_code": "012450",
-  "status": "ok",
-  "last_successful_update": "2026-12-16T05:01:14.149300Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-16T20:16:10.177740Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "f261ff0f5df0fc89",
@@ -557,6 +562,49 @@
       ]
     },
     {
+      "cluster_id": "b32c4c4b85874868",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "한화에어로스페이스 66만1000원…방산 인도 일정 속 2.07% 하락",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=245709",
+      "representative_source": "job-post.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-16T05:36:00Z",
+      "last_published_at": "2026-12-16T05:36:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "job-post.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "한화에어로스페이스 66만1000원…방산 인도 일정 속 2.07% 하락",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=245709",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-16T14:36:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "2f5b5306d9dea4e6",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
@@ -963,49 +1011,6 @@
           "source": "businesskorea.co.kr",
           "source_domain": "businesskorea.co.kr",
           "published_at": "2026-12-10T10:28:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "d09a63116cf7598f",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "\"K9 팔고 교육훈련·정비로 또 번다\" 한화에어로스페이스 , 노르웨이에 7...",
-      "representative_url": "https://catchnews.kr/news/articleView.html?idxno=131496",
-      "representative_source": "catchnews.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-10T01:26:00Z",
-      "last_published_at": "2026-12-10T01:26:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "catchnews.kr"
-      ],
-      "categories": [
-        "인사·M&A"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "\"K9 팔고 교육훈련·정비로 또 번다\" 한화에어로스페이스 , 노르웨이에 7...",
-          "url": "https://catchnews.kr/news/articleView.html?idxno=131496",
-          "source": "catchnews.kr",
-          "source_domain": "catchnews.kr",
-          "published_at": "2026-12-10T10:26:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
