@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-17T03:14:25.306004Z",
+  "generated_at": "2026-12-17T17:12:54.148796Z",
   "company_name": "POSCO홀딩스",
   "stock_code": "005490",
-  "status": "ok",
-  "last_successful_update": "2026-12-17T03:14:25.306004Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-17T17:12:54.148796Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "59cf7d238d91ad6d",
@@ -49,6 +54,49 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-09-29T07:55:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "4f4666ea2ed2322d",
+      "company_name": "POSCO홀딩스",
+      "stock_code": "005490",
+      "representative_title": "POSCO홀딩스 26만원대로 밀려…LS증권은 철강·리튬 업황 회복에 주목",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=246037",
+      "representative_source": "job-post.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-17T04:58:00Z",
+      "last_published_at": "2026-12-17T04:58:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "job-post.co.kr"
+      ],
+      "categories": [
+        "주가·투자의견"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "POSCO홀딩스 26만원대로 밀려…LS증권은 철강·리튬 업황 회복에 주목",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=246037",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-17T13:58:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -457,53 +505,6 @@
           "source": "job-post.co.kr",
           "source_domain": "job-post.co.kr",
           "published_at": "2026-12-09T13:46:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "62fdf93ed05e6662",
-      "company_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "representative_title": "POSCO홀딩스 ·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=511952",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-08T00:16:00Z",
-      "last_published_at": "2026-12-08T00:16:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "실적",
-        "주가·투자의견"
-      ],
-      "event_keywords": [
-        "earnings"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "POSCO홀딩스 ·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=511952",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-08T09:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
