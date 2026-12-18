@@ -1,11 +1,78 @@
 {
-  "generated_at": "2026-12-18T02:17:04.247715Z",
+  "generated_at": "2026-12-18T16:46:02.730114Z",
   "company_name": "SK하이닉스",
   "stock_code": "000660",
-  "status": "ok",
-  "last_successful_update": "2026-12-18T02:17:04.247715Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-18T16:46:02.730114Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
+    {
+      "cluster_id": "27c805690c187891",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "제너셈, SK하이닉스 와 80억원 규모 후공정 장비 공급계약 체결",
+      "representative_url": "https://zdnet.co.kr/view?no=20261218102222",
+      "representative_source": "zdnet.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-18T02:26:00Z",
+      "last_published_at": "2026-12-18T07:52:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "thelec.kr",
+        "zdnet.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        " 80억",
+        "supply"
+      ],
+      "importance_score": 55,
+      "importance_level": "watch",
+      "scoring_reasons": [
+        "Tier 1 출처 +20",
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "제너셈, SK하이닉스 에 80억원 규모 후공정 장비 공급…내년 추가 수주 전...",
+          "url": "https://thelec.kr/news/articleView.html?idxno=67075",
+          "source": "thelec.kr",
+          "source_domain": "thelec.kr",
+          "published_at": "2026-12-18T16:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "제너셈, SK하이닉스 와 80억원 규모 후공정 장비 공급계약 체결",
+          "url": "https://zdnet.co.kr/view?no=20261218102222",
+          "source": "zdnet.co.kr",
+          "source_domain": "zdnet.co.kr",
+          "published_at": "2026-12-18T11:26:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
     {
       "cluster_id": "7f14457853af9f58",
       "company_name": "SK하이닉스",
@@ -4591,349 +4658,48 @@
       ]
     },
     {
-      "cluster_id": "99db5beea1914478",
+      "cluster_id": "f5c1c16446781eb0",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "SK하이닉스 손자회사 솔리다임, 美 첫 낸드 공장 구축 추진",
-      "representative_url": "https://zdnet.co.kr/view?no=20260918125305",
-      "representative_source": "zdnet.co.kr",
+      "representative_title": "삼성전자, HBM 밀려도 올해 D램 매출 1위 탈환 전망… SK하이닉스 와 격차...",
+      "representative_url": "https://wikitree.co.kr/articles/1184546",
+      "representative_source": "wikitree.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-09-18T04:45:00Z",
-      "last_published_at": "2026-09-18T11:02:00Z",
-      "article_count": 28,
-      "domestic_article_count": 28,
+      "first_published_at": "2026-12-18T16:08:00Z",
+      "last_published_at": "2026-12-18T16:08:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "biz.sbs.co.kr",
-        "businesspost.co.kr",
-        "catchnews.kr",
-        "daily.hankooki.com",
-        "dailysportshankook.co.kr",
-        "ddaily.co.kr",
-        "ebn.co.kr",
-        "fnnews.com",
-        "joongangenews.com",
-        "joseilbo.com",
-        "kpenews.com",
-        "kukinews.com",
-        "livebiz.today",
-        "m-i.kr",
-        "magazine.hankyung.com",
-        "mbnmoney.mbn.co.kr",
-        "mediafine.co.kr",
-        "newsfc.co.kr",
-        "newspim.com",
-        "pointdaily.co.kr",
-        "seouleconews.com",
-        "slist.kr",
-        "thelec.kr",
-        "viva100.com",
-        "wowtv.co.kr",
-        "yna.co.kr",
-        "zdnet.co.kr",
-        "ziksir.com"
+        "wikitree.co.kr"
       ],
       "categories": [
-        "공급·규제",
         "기술·제품",
-        "실적",
-        "투자·생산"
+        "실적"
       ],
       "event_keywords": [
-        "investment",
-        "nand",
-        "production"
+        "earnings",
+        "hbm"
       ],
-      "importance_score": 60,
-      "importance_level": "important",
+      "importance_score": 35,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
-        "서로 다른 신뢰 매체 3곳 이상 +10",
+        "핵심 키워드 +5",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "SK하이닉스 손자회사 솔리다임, 美 동부에 낸드 생산거점 검토",
-          "url": "https://dailysportshankook.co.kr/news/articleView.html?idxno=433681",
-          "source": "dailysportshankook.co.kr",
-          "source_domain": "dailysportshankook.co.kr",
-          "published_at": "2026-09-18T20:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 美 낸드 공장 구축 검토",
-          "url": "https://thelec.kr/news/articleView.html?idxno=62529",
-          "source": "thelec.kr",
-          "source_domain": "thelec.kr",
-          "published_at": "2026-09-18T18:40:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 미국 첫 낸드공장 검토",
-          "url": "https://m-i.kr/news/articleView.html?idxno=1416106",
-          "source": "m-i.kr",
-          "source_domain": "m-i.kr",
-          "published_at": "2026-09-18T18:28:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 美 낸드공장 검토설…첫 현지 생산거점 주목",
-          "url": "https://newspim.com/news/view/20260918001095",
-          "source": "newspim.com",
-          "source_domain": "newspim.com",
-          "published_at": "2026-09-18T18:05:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 美에 낸드공장 검토",
-          "url": "https://biz.sbs.co.kr/article_hub/20000335649?division=NAVER",
-          "source": "biz.sbs.co.kr",
-          "source_domain": "biz.sbs.co.kr",
-          "published_at": "2026-09-18T18:01:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "로이터 “ SK하이닉스 '솔리다임', 美 낸드 공장 검토”…뉴욕주 거론",
-          "url": "https://joseilbo.com/news/news_read.php?class=42&grp=&uid=576019",
-          "source": "joseilbo.com",
-          "source_domain": "joseilbo.com",
-          "published_at": "2026-09-18T17:54:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 , 손자회사 솔리다임 美 낸드 생산거점 검토",
-          "url": "https://ddaily.co.kr/page/view/2026091816024060619",
-          "source": "ddaily.co.kr",
-          "source_domain": "ddaily.co.kr",
-          "published_at": "2026-09-18T17:54:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "“ SK하이닉스 손자회사 솔리다임, 美 첫 낸드 생산시설 검토”",
-          "url": "https://viva100.com/article/20260918500841",
-          "source": "viva100.com",
-          "source_domain": "viva100.com",
-          "published_at": "2026-09-18T17:44:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "솔리다임, 미국 동부 낸드 생산거점 검토… SK하이닉스 현지 투자 확대",
-          "url": "https://mediafine.co.kr/news/articleView.html?idxno=90170",
-          "source": "mediafine.co.kr",
-          "source_domain": "mediafine.co.kr",
-          "published_at": "2026-09-18T17:10:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 , 미국서 낸드 공장 검토…현지 첫 생산거점 되나",
-          "url": "https://kukinews.com/article/view/kuk202609180165",
-          "source": "kukinews.com",
-          "source_domain": "kukinews.com",
-          "published_at": "2026-09-18T17:10:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 美에 첫 낸드공장 검토...반도체 생산거...",
-          "url": "https://livebiz.today/news/articleView.html?idxno=204989",
-          "source": "livebiz.today",
-          "source_domain": "livebiz.today",
-          "published_at": "2026-09-18T16:54:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 미국 현지 생산거점 구축하나..솔리다임 미국에 첫 낸드공장...",
-          "url": "https://kpenews.com/View.aspx?No=4233722",
-          "source": "kpenews.com",
-          "source_domain": "kpenews.com",
-          "published_at": "2026-09-18T16:44:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 美 동부에 낸드공장 구축 검토",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1407963",
-          "source": "daily.hankooki.com",
-          "source_domain": "daily.hankooki.com",
-          "published_at": "2026-09-18T16:42:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 미국에 첫 낸드 공장 검토",
-          "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005924250",
-          "source": "mbnmoney.mbn.co.kr",
-          "source_domain": "mbnmoney.mbn.co.kr",
-          "published_at": "2026-09-18T16:34:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 미국 동부 낸드 생산기지 신설 검토",
-          "url": "https://businesspost.co.kr/BP?command=article_view&num=447596",
-          "source": "businesspost.co.kr",
-          "source_domain": "businesspost.co.kr",
-          "published_at": "2026-09-18T16:30:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 낸드 생산지도 美로 확장…솔리다임 동부 공장 검토",
-          "url": "https://newsfc.co.kr/news/articleView.html?idxno=81256",
-          "source": "newsfc.co.kr",
-          "source_domain": "newsfc.co.kr",
-          "published_at": "2026-09-18T16:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "\"낸드도 美서 만들까\" SK하이닉스 子회사 솔리다임, 현지생산 '저울질'",
-          "url": "https://catchnews.kr/news/articleView.html?idxno=128639",
-          "source": "catchnews.kr",
-          "source_domain": "catchnews.kr",
-          "published_at": "2026-09-18T16:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 美 첫 낸드 생산거점 검토…현지 투자 확대하나",
-          "url": "https://pointdaily.co.kr/news/articleView.html?idxno=319873",
-          "source": "pointdaily.co.kr",
-          "source_domain": "pointdaily.co.kr",
-          "published_at": "2026-09-18T16:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "인텔 협력 이어 美 낸드 공장까지? SK하이닉스 , 미국 행보 ‘속도’",
-          "url": "https://magazine.hankyung.com/business/article/202609184152b",
-          "source": "magazine.hankyung.com",
-          "source_domain": "magazine.hankyung.com",
-          "published_at": "2026-09-18T15:43:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "솔리다임, 美 동부에 낸드 생산거점 검토… SK하이닉스 , 현지 투자 확대...",
-          "url": "https://ebn.co.kr/news/articleView.html?idxno=1724886",
-          "source": "ebn.co.kr",
-          "source_domain": "ebn.co.kr",
-          "published_at": "2026-09-18T15:34:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 자회사 솔리다임, 美 생산 진출 검토…현지투자 확대",
-          "url": "https://seouleconews.com/news/articleView.html?idxno=93864",
-          "source": "seouleconews.com",
-          "source_domain": "seouleconews.com",
-          "published_at": "2026-09-18T15:28:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 미국 첫 낸드 공장 신설 검토…AI 서버 수요 선제...",
-          "url": "https://ziksir.com/news/articleView.html?idxno=146930",
-          "source": "ziksir.com",
-          "source_domain": "ziksir.com",
-          "published_at": "2026-09-18T15:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 솔리다임, 美에 첫 낸드 공장 검토…현지 생산 확대 시동 거...",
-          "url": "https://fnnews.com/news/202609181454176470",
-          "source": "fnnews.com",
-          "source_domain": "fnnews.com",
-          "published_at": "2026-09-18T15:04:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "낸드도 美서 만든다… SK하이닉스 솔리다임, 현지 생산 검토",
-          "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202609180471&t=NN",
-          "source": "wowtv.co.kr",
-          "source_domain": "wowtv.co.kr",
-          "published_at": "2026-09-18T14:55:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 , 미국서 '낸드'도 만든다?…자회사 솔리다임 첫 현지 생산거...",
-          "url": "https://joongangenews.com/news/articleView.html?idxno=549274",
-          "source": "joongangenews.com",
-          "source_domain": "joongangenews.com",
-          "published_at": "2026-09-18T14:52:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 자회사 솔리다임, 美 낸드 생산기지 검토...AI 서버 수요 대...",
-          "url": "https://slist.kr/news/articleView.html?idxno=767245",
-          "source": "slist.kr",
-          "source_domain": "slist.kr",
-          "published_at": "2026-09-18T14:48:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 미국에 첫 낸드공장 검토",
-          "url": "https://yna.co.kr/view/AKR20260918116200003?input=1195m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-09-18T14:39:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "SK하이닉스 손자회사 솔리다임, 美 첫 낸드 공장 구축 추진",
-          "url": "https://zdnet.co.kr/view?no=20260918125305",
-          "source": "zdnet.co.kr",
-          "source_domain": "zdnet.co.kr",
-          "published_at": "2026-09-18T13:45:00+09:00",
+          "title": "삼성전자, HBM 밀려도 올해 D램 매출 1위 탈환 전망… SK하이닉스 와 격차...",
+          "url": "https://wikitree.co.kr/articles/1184546",
+          "source": "wikitree.co.kr",
+          "source_domain": "wikitree.co.kr",
+          "published_at": "2026-12-19T01:08:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -4941,15 +4707,15 @@
       ]
     },
     {
-      "cluster_id": "2c94db560413ca15",
+      "cluster_id": "288ce665d1df38e5",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "청주서부소방서, SK하이닉스 지하구 대상 ‘화재안전 안전행보’ 추진",
-      "representative_url": "https://fpn119.co.kr/261089",
-      "representative_source": "fpn119.co.kr",
+      "representative_title": "SK하이닉스 , 20조원 자사주 매입 완료",
+      "representative_url": "https://kjdaily.com/article.php?aid=1797606984695809276",
+      "representative_source": "kjdaily.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-18T02:08:00Z",
-      "last_published_at": "2026-12-18T02:08:00Z",
+      "first_published_at": "2026-12-18T15:18:00Z",
+      "last_published_at": "2026-12-18T15:18:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -4957,12 +4723,14 @@
         "naver"
       ],
       "source_domains": [
-        "fpn119.co.kr"
+        "kjdaily.com"
       ],
       "categories": [
         "기타"
       ],
-      "event_keywords": [],
+      "event_keywords": [
+        " 20조"
+      ],
       "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
@@ -4972,11 +4740,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "청주서부소방서, SK하이닉스 지하구 대상 ‘화재안전 안전행보’ 추진",
-          "url": "https://fpn119.co.kr/261089",
-          "source": "fpn119.co.kr",
-          "source_domain": "fpn119.co.kr",
-          "published_at": "2026-12-18T11:08:00+09:00",
+          "title": "SK하이닉스 , 20조원 자사주 매입 완료",
+          "url": "https://kjdaily.com/article.php?aid=1797606984695809276",
+          "source": "kjdaily.com",
+          "source_domain": "kjdaily.com",
+          "published_at": "2026-12-19T00:18:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -4984,15 +4752,15 @@
       ]
     },
     {
-      "cluster_id": "b7107262fa35704b",
+      "cluster_id": "8894282360fa983b",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "中 빅테크, 삼성· SK하이닉스 에 주문 축소 추진",
-      "representative_url": "https://newspim.com/news/view/20261218000572",
-      "representative_source": "newspim.com",
+      "representative_title": "애플, 미국산 D램 미리 확보…삼성· SK하이닉스 , 美 생산거점이 수주 경...",
+      "representative_url": "https://sateconomy.co.kr/news/view/1065623147335175",
+      "representative_source": "sateconomy.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-18T02:08:00Z",
-      "last_published_at": "2026-12-18T02:08:00Z",
+      "first_published_at": "2026-12-18T14:46:00Z",
+      "last_published_at": "2026-12-18T14:46:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5000,169 +4768,31 @@
         "naver"
       ],
       "source_domains": [
-        "newspim.com"
+        "sateconomy.co.kr"
       ],
       "categories": [
         "공급·규제",
         "기술·제품",
         "투자·생산"
       ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "中 빅테크, 삼성· SK하이닉스 에 주문 축소 추진",
-          "url": "https://newspim.com/news/view/20261218000572",
-          "source": "newspim.com",
-          "source_domain": "newspim.com",
-          "published_at": "2026-12-18T11:08:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "917f753765f5a08e",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "SK하이닉스 , 용인 반도체 클러스터 상생협력 강화···글로벌 AI 메모리...",
-      "representative_url": "https://smartbizn.com/news/articleView.html?idxno=162874",
-      "representative_source": "smartbizn.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:58:00Z",
-      "last_published_at": "2026-12-18T01:58:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "smartbizn.com"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
       "event_keywords": [
-        "ai_memory"
+        "production"
       ],
-      "importance_score": 15,
+      "importance_score": 30,
       "importance_level": "low",
       "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK하이닉스 , 용인 반도체 클러스터 상생협력 강화···글로벌 AI 메모리...",
-          "url": "https://smartbizn.com/news/articleView.html?idxno=162874",
-          "source": "smartbizn.com",
-          "source_domain": "smartbizn.com",
-          "published_at": "2026-12-18T10:58:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "01afc0bd87aaa3f5",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "[기로에 선 낸드]④80조 베팅한 SK하이닉스 …삼성도 깊어지는 고민",
-      "representative_url": "https://bloter.net/news/articleView.html?idxno=681764",
-      "representative_source": "bloter.net",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:55:00Z",
-      "last_published_at": "2026-12-18T01:55:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "bloter.net"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        " 480조",
-        "nand"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "[기로에 선 낸드]④80조 베팅한 SK하이닉스 …삼성도 깊어지는 고민",
-          "url": "https://bloter.net/news/articleView.html?idxno=681764",
-          "source": "bloter.net",
-          "source_domain": "bloter.net",
-          "published_at": "2026-12-18T10:55:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "4f34c3904d71f6ed",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "“지금이 마지막 탈출 기회?”… 삼성전자· SK하이닉스 주가 30년간 못 ...",
-      "representative_url": "https://etnews.com/20261218000202",
-      "representative_source": "etnews.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:55:00Z",
-      "last_published_at": "2026-12-18T01:55:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "etnews.com"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "주가·투자의견",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 10,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
         "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
+        "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "“지금이 마지막 탈출 기회?”… 삼성전자· SK하이닉스 주가 30년간 못 ...",
-          "url": "https://etnews.com/20261218000202",
-          "source": "etnews.com",
-          "source_domain": "etnews.com",
-          "published_at": "2026-12-18T10:55:00+09:00",
+          "title": "애플, 미국산 D램 미리 확보…삼성· SK하이닉스 , 美 생산거점이 수주 경...",
+          "url": "https://sateconomy.co.kr/news/view/1065623147335175",
+          "source": "sateconomy.co.kr",
+          "source_domain": "sateconomy.co.kr",
+          "published_at": "2026-12-18T23:46:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5170,15 +4800,15 @@
       ]
     },
     {
-      "cluster_id": "98395443620f41eb",
+      "cluster_id": "2eb57457fe89674c",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "마이크론, D램부터 美서 만든다… SK하이닉스 는 한국산 웨이퍼 공수",
-      "representative_url": "https://financialpost.co.kr/news/articleView.html?idxno=307566",
-      "representative_source": "financialpost.co.kr",
+      "representative_title": "삼성전자· SK하이닉스 주춤, 두산에너빌리티 4.92% , 현대모비스 6.41% 상...",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=637627",
+      "representative_source": "cbci.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:52:00Z",
-      "last_published_at": "2026-12-18T01:52:00Z",
+      "first_published_at": "2026-12-18T13:38:00Z",
+      "last_published_at": "2026-12-18T13:38:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5186,51 +4816,7 @@
         "naver"
       ],
       "source_domains": [
-        "financialpost.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "마이크론, D램부터 美서 만든다… SK하이닉스 는 한국산 웨이퍼 공수",
-          "url": "https://financialpost.co.kr/news/articleView.html?idxno=307566",
-          "source": "financialpost.co.kr",
-          "source_domain": "financialpost.co.kr",
-          "published_at": "2026-12-18T10:52:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "e6c6442c0696f756",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "충북도, SK하이닉스 등 5개 기업과 반도체 클러스터 지정 협약",
-      "representative_url": "https://newstnt.com/news/articleView.html?idxno=734840",
-      "representative_source": "newstnt.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:44:00Z",
-      "last_published_at": "2026-12-18T01:44:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "newstnt.com"
+        "cbci.co.kr"
       ],
       "categories": [
         "기타"
@@ -5245,11 +4831,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "충북도, SK하이닉스 등 5개 기업과 반도체 클러스터 지정 협약",
-          "url": "https://newstnt.com/news/articleView.html?idxno=734840",
-          "source": "newstnt.com",
-          "source_domain": "newstnt.com",
-          "published_at": "2026-12-18T10:44:00+09:00",
+          "title": "삼성전자· SK하이닉스 주춤, 두산에너빌리티 4.92% , 현대모비스 6.41% 상...",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=637627",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-18T22:38:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5257,15 +4843,15 @@
       ]
     },
     {
-      "cluster_id": "cbc9beea0c2edac2",
+      "cluster_id": "802e729df40ba0a6",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "제너셈, SK하이닉스 에 80억원 규모 반도체 후공정 장비 공급",
-      "representative_url": "https://paxetv.com/news/articleView.html?idxno=289763",
-      "representative_source": "paxetv.com",
+      "representative_title": "경기도·안성시 SK하이닉스 방류수 수질기준 대폭 강화",
+      "representative_url": "https://newsclaim.co.kr/news/articleView.html?idxno=3087693",
+      "representative_source": "newsclaim.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:22:00Z",
-      "last_published_at": "2026-12-18T01:22:00Z",
+      "first_published_at": "2026-12-18T13:04:00Z",
+      "last_published_at": "2026-12-18T13:04:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5273,14 +4859,101 @@
         "naver"
       ],
       "source_domains": [
-        "paxetv.com"
+        "newsclaim.co.kr"
+      ],
+      "categories": [
+        "인사·M&A"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "경기도·안성시 SK하이닉스 방류수 수질기준 대폭 강화",
+          "url": "https://newsclaim.co.kr/news/articleView.html?idxno=3087693",
+          "source": "newsclaim.co.kr",
+          "source_domain": "newsclaim.co.kr",
+          "published_at": "2026-12-18T22:04:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "7430ed72e0aa6d53",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 , 용인 산단 상생협력 강화",
+      "representative_url": "https://kfenews.co.kr/news/articleView.html?idxno=670338",
+      "representative_source": "kfenews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-18T10:40:00Z",
+      "last_published_at": "2026-12-18T10:40:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "kfenews.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 용인 산단 상생협력 강화",
+          "url": "https://kfenews.co.kr/news/articleView.html?idxno=670338",
+          "source": "kfenews.co.kr",
+          "source_domain": "kfenews.co.kr",
+          "published_at": "2026-12-18T19:40:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "668bdf28f889b5f0",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "HBM 만들수록 귀해지는 D램…삼성· SK하이닉스 증설에도 공급난 계속",
+      "representative_url": "https://ajunews.com/view/20261218145804119",
+      "representative_source": "ajunews.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-18T09:52:00Z",
+      "last_published_at": "2026-12-18T09:52:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "ajunews.com"
       ],
       "categories": [
         "공급·규제",
-        "실적"
+        "기술·제품",
+        "투자·생산"
       ],
       "event_keywords": [
-        " 80억",
+        "hbm",
         "supply"
       ],
       "importance_score": 35,
@@ -5294,11 +4967,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "제너셈, SK하이닉스 에 80억원 규모 반도체 후공정 장비 공급",
-          "url": "https://paxetv.com/news/articleView.html?idxno=289763",
-          "source": "paxetv.com",
-          "source_domain": "paxetv.com",
-          "published_at": "2026-12-18T10:22:00+09:00",
+          "title": "HBM 만들수록 귀해지는 D램…삼성· SK하이닉스 증설에도 공급난 계속",
+          "url": "https://ajunews.com/view/20261218145804119",
+          "source": "ajunews.com",
+          "source_domain": "ajunews.com",
+          "published_at": "2026-12-18T18:52:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -5306,15 +4979,15 @@
       ]
     },
     {
-      "cluster_id": "318d04798f79ce63",
+      "cluster_id": "20c4aad5a1c3a951",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "美 마이크론 \"내년 HBM 시장, 3배 커진다\"···삼성전자· SK하이닉스 '기...",
-      "representative_url": "https://seoulfn.com/news/articleView.html?idxno=646190",
-      "representative_source": "seoulfn.com",
+      "representative_title": "용인 ‘ SK하이닉스 반도체 방류수’ 안성 고삼저수지 우회… 관계기관 ...",
+      "representative_url": "https://kyeongin.com/article/1777088",
+      "representative_source": "kyeongin.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-18T01:13:00Z",
-      "last_published_at": "2026-12-18T01:13:00Z",
+      "first_published_at": "2026-12-18T09:52:00Z",
+      "last_published_at": "2026-12-18T09:52:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -5322,59 +4995,10 @@
         "naver"
       ],
       "source_domains": [
-        "seoulfn.com"
+        "kyeongin.com"
       ],
       "categories": [
-        "기술·제품",
-        "실적"
-      ],
-      "event_keywords": [
-        "hbm"
-      ],
-      "importance_score": 20,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "美 마이크론 \"내년 HBM 시장, 3배 커진다\"···삼성전자· SK하이닉스 '기...",
-          "url": "https://seoulfn.com/news/articleView.html?idxno=646190",
-          "source": "seoulfn.com",
-          "source_domain": "seoulfn.com",
-          "published_at": "2026-12-18T10:13:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "876f631d324b0d7b",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "中 메모리 반도체 시장 '이상 기류'...삼성전자· SK하이닉스 영향은?",
-      "representative_url": "https://choicenews.co.kr/news/articleView.html?idxno=174137",
-      "representative_source": "choicenews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-17T23:52:00Z",
-      "last_published_at": "2026-12-17T23:52:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "choicenews.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "실적"
+        "기타"
       ],
       "event_keywords": [],
       "importance_score": 15,
@@ -5386,11 +5010,119 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "中 메모리 반도체 시장 '이상 기류'...삼성전자· SK하이닉스 영향은?",
-          "url": "https://choicenews.co.kr/news/articleView.html?idxno=174137",
-          "source": "choicenews.co.kr",
-          "source_domain": "choicenews.co.kr",
-          "published_at": "2026-12-18T08:52:00+09:00",
+          "title": "용인 ‘ SK하이닉스 반도체 방류수’ 안성 고삼저수지 우회… 관계기관 ...",
+          "url": "https://kyeongin.com/article/1777088",
+          "source": "kyeongin.com",
+          "source_domain": "kyeongin.com",
+          "published_at": "2026-12-18T18:52:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "bfd243aa7fb772e4",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 ·기획예산처, '탄소제거 산업' 육성",
+      "representative_url": "https://nocutnews.co.kr/news/6624280",
+      "representative_source": "nocutnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-18T08:46:00Z",
+      "last_published_at": "2026-12-18T09:26:00Z",
+      "article_count": 3,
+      "domestic_article_count": 3,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "nocutnews.co.kr",
+        "sisacast.kr",
+        "thelec.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": true,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 기획예산처와 탄소제거 산업 육성 MOU",
+          "url": "https://thelec.kr/news/articleView.html?idxno=67084",
+          "source": "thelec.kr",
+          "source_domain": "thelec.kr",
+          "published_at": "2026-12-18T18:26:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 , 기획예산처와 '탄소제거 산업 육성' MOU 체결",
+          "url": "https://sisacast.kr/news/articleView.html?idxno=103402",
+          "source": "sisacast.kr",
+          "source_domain": "sisacast.kr",
+          "published_at": "2026-12-18T17:50:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "SK하이닉스 ·기획예산처, '탄소제거 산업' 육성",
+          "url": "https://nocutnews.co.kr/news/6624280",
+          "source": "nocutnews.co.kr",
+          "source_domain": "nocutnews.co.kr",
+          "published_at": "2026-12-18T17:46:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "691e90913465f425",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "SK하이닉스 , 용인 반도체 방류수 고삼저수지 우회관로 설치",
+      "representative_url": "https://jnilbo.com/news/articleView.html?idxno=90000095100",
+      "representative_source": "jnilbo.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-18T09:26:00Z",
+      "last_published_at": "2026-12-18T09:26:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "jnilbo.com"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "SK하이닉스 , 용인 반도체 방류수 고삼저수지 우회관로 설치",
+          "url": "https://jnilbo.com/news/articleView.html?idxno=90000095100",
+          "source": "jnilbo.com",
+          "source_domain": "jnilbo.com",
+          "published_at": "2026-12-18T18:26:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
