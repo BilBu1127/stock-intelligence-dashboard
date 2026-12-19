@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T16:46:02.730114Z",
+  "generated_at": "2026-12-19T02:07:08.453193Z",
   "company_name": "코미코",
   "stock_code": "183300",
   "status": "partial",
-  "last_successful_update": "2026-12-18T16:46:02.730114Z",
+  "last_successful_update": "2026-12-19T02:07:08.453193Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "JSONDecodeError"
+      "type": "HTTP429"
     }
   ],
   "news": [
@@ -52,6 +52,49 @@
           "source": "thebell.co.kr",
           "source_domain": "thebell.co.kr",
           "published_at": "2026-12-03T09:38:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "757051e5714cc532",
+      "company_name": "코미코",
+      "stock_code": "183300",
+      "representative_title": "코미코 5%대 상승…신재생에너지주 혼조, HD현대에너지솔루션 3%대 약세",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=637698",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-19T00:36:00Z",
+      "last_published_at": "2026-12-19T00:36:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "코미코 5%대 상승…신재생에너지주 혼조, HD현대에너지솔루션 3%대 약세",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=637698",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-19T09:36:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -368,52 +411,6 @@
           "source": "jasm.co.kr",
           "source_domain": "jasm.co.kr",
           "published_at": "2026-11-24T08:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "dcb52f9882879bfd",
-      "company_name": "코미코",
-      "stock_code": "183300",
-      "representative_title": "코미코 3분기 매출 17.1% 늘고 이익 감소",
-      "representative_url": "https://vegannews.co.kr/news/article.html?no=406771",
-      "representative_source": "vegannews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-11-17T17:00:00Z",
-      "last_published_at": "2026-11-17T17:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "vegannews.co.kr"
-      ],
-      "categories": [
-        "실적"
-      ],
-      "event_keywords": [
-        "earnings"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "코미코 3분기 매출 17.1% 늘고 이익 감소",
-          "url": "https://vegannews.co.kr/news/article.html?no=406771",
-          "source": "vegannews.co.kr",
-          "source_domain": "vegannews.co.kr",
-          "published_at": "2026-11-18T02:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
