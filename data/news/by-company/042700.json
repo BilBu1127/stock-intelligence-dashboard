@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-20T01:55:02.041204Z",
+  "generated_at": "2026-12-20T16:08:04.018361Z",
   "company_name": "한미반도체",
   "stock_code": "042700",
-  "status": "ok",
-  "last_successful_update": "2026-12-20T01:55:02.041204Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-20T16:08:04.018361Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "7ab8360a79301690",
@@ -3097,6 +3102,52 @@
       ]
     },
     {
+      "cluster_id": "c9e91283c1869d0d",
+      "company_name": "한미반도체",
+      "stock_code": "042700",
+      "representative_title": "한미반도체 , 애프터마켓서 낙폭 확대…월요일 18만원 회복할까",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=637899",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-20T08:06:00Z",
+      "last_published_at": "2026-12-20T08:06:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "기술·제품",
+        "기타",
+        "주가·투자의견",
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "한미반도체 , 애프터마켓서 낙폭 확대…월요일 18만원 회복할까",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=637899",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-20T17:06:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "216dc12019ea2630",
       "company_name": "한미반도체",
       "stock_code": "042700",
@@ -3532,53 +3583,6 @@
           "source": "biz.chosun.com",
           "source_domain": "biz.chosun.com",
           "published_at": "2026-12-18T11:44:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "14149b1817618044",
-      "company_name": "한미반도체",
-      "stock_code": "042700",
-      "representative_title": "한미반도체 , 연말 1억3000만원 기부…독립유공자 후손 지원",
-      "representative_url": "https://inews24.com/view/2038890",
-      "representative_source": "inews24.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-18T02:14:00Z",
-      "last_published_at": "2026-12-18T02:14:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "inews24.com"
-      ],
-      "categories": [
-        "기술·제품",
-        "기타",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        " 1억"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "한미반도체 , 연말 1억3000만원 기부…독립유공자 후손 지원",
-          "url": "https://inews24.com/view/2038890",
-          "source": "inews24.com",
-          "source_domain": "inews24.com",
-          "published_at": "2026-12-18T11:14:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
