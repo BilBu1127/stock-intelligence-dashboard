@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-21T02:01:23.862430Z",
+  "generated_at": "2026-12-21T20:13:34.878148Z",
   "company_name": "POSCO홀딩스",
   "stock_code": "005490",
-  "status": "ok",
-  "last_successful_update": "2026-12-21T02:01:23.862430Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-21T20:13:34.878148Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "59cf7d238d91ad6d",
@@ -49,6 +54,49 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-09-29T07:55:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c32df2e8b87d6719",
+      "company_name": "POSCO홀딩스",
+      "stock_code": "005490",
+      "representative_title": "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=246766",
+      "representative_source": "job-post.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-21T05:30:00Z",
+      "last_published_at": "2026-12-21T05:30:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "job-post.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=246766",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-21T14:30:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -447,52 +495,6 @@
           "source": "vegannews.co.kr",
           "source_domain": "vegannews.co.kr",
           "published_at": "2026-12-15T03:14:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "c2d34e1c7d91730a",
-      "company_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "representative_title": "POSCO홀딩스 , MinPos 30% 취득액 1조95억원",
-      "representative_url": "https://vegannews.co.kr/news/article.html?no=421756",
-      "representative_source": "vegannews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-13T20:36:00Z",
-      "last_published_at": "2026-12-13T20:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "vegannews.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [
-        " 1조",
-        "95억"
-      ],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "POSCO홀딩스 , MinPos 30% 취득액 1조95억원",
-          "url": "https://vegannews.co.kr/news/article.html?no=421756",
-          "source": "vegannews.co.kr",
-          "source_domain": "vegannews.co.kr",
-          "published_at": "2026-12-14T05:36:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
