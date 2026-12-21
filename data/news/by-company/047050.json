@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-20T16:08:04.018361Z",
+  "generated_at": "2026-12-21T02:01:23.862430Z",
   "company_name": "포스코인터내셔널",
   "stock_code": "047050",
-  "status": "ok",
-  "last_successful_update": "2026-12-20T16:08:04.018361Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-21T02:01:23.862430Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "2e6083340f83b61f",
@@ -382,6 +387,49 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-01T07:48:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "be8bb9093d901904",
+      "company_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "representative_title": "포스코인터내셔널 , 해외 모터코아 경영권 이관…제조 전문사에 무게",
+      "representative_url": "https://bloter.net/news/articleView.html?idxno=681927",
+      "representative_source": "bloter.net",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-21T00:49:00Z",
+      "last_published_at": "2026-12-21T00:49:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "bloter.net"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "포스코인터내셔널 , 해외 모터코아 경영권 이관…제조 전문사에 무게",
+          "url": "https://bloter.net/news/articleView.html?idxno=681927",
+          "source": "bloter.net",
+          "source_domain": "bloter.net",
+          "published_at": "2026-12-21T09:49:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -801,51 +849,6 @@
           "source": "newspim.com",
           "source_domain": "newspim.com",
           "published_at": "2026-12-08T08:54:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "07dc121a87480d60",
-      "company_name": "포스코인터내셔널",
-      "stock_code": "047050",
-      "representative_title": "유안타증권 “ 포스코인터내셔널 , 인니 팜 사업 성장 본격화…상승여력...",
-      "representative_url": "https://mk.co.kr/article/12228462",
-      "representative_source": "mk.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-07T23:20:00Z",
-      "last_published_at": "2026-12-07T23:20:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "mk.co.kr"
-      ],
-      "categories": [
-        "주가·투자의견",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 35,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "Tier 1 출처 +20",
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "유안타증권 “ 포스코인터내셔널 , 인니 팜 사업 성장 본격화…상승여력...",
-          "url": "https://mk.co.kr/article/12228462",
-          "source": "mk.co.kr",
-          "source_domain": "mk.co.kr",
-          "published_at": "2026-12-08T08:20:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
