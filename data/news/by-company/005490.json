@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-23T03:18:44.881058Z",
+  "generated_at": "2026-12-23T17:53:47.081850Z",
   "company_name": "POSCO홀딩스",
   "stock_code": "005490",
-  "status": "ok",
-  "last_successful_update": "2026-12-23T03:18:44.881058Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-23T17:53:47.081850Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "59cf7d238d91ad6d",
@@ -49,6 +54,51 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-09-29T07:55:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "e87f9f6e80d1bec9",
+      "company_name": "POSCO홀딩스",
+      "stock_code": "005490",
+      "representative_title": "POSCO홀딩스 28만원선 올라…리튬 지주사 지분 취득액 1조원대",
+      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=247395",
+      "representative_source": "job-post.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-23T05:18:00Z",
+      "last_published_at": "2026-12-23T05:18:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "job-post.co.kr"
+      ],
+      "categories": [
+        "주가·투자의견"
+      ],
+      "event_keywords": [
+        " 1조"
+      ],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "POSCO홀딩스 28만원선 올라…리튬 지주사 지분 취득액 1조원대",
+          "url": "https://job-post.co.kr/news/articleView.html?idxno=247395",
+          "source": "job-post.co.kr",
+          "source_domain": "job-post.co.kr",
+          "published_at": "2026-12-23T14:18:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -443,53 +493,6 @@
           "source": "pinpointnews.co.kr",
           "source_domain": "pinpointnews.co.kr",
           "published_at": "2026-12-15T15:06:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "88e2f9c29c1d4ac7",
-      "company_name": "POSCO홀딩스",
-      "stock_code": "005490",
-      "representative_title": "POSCO홀딩스 27만원대서 2.52% 내려…리튬 투자 정정 공시",
-      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=245370",
-      "representative_source": "job-post.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-15T05:16:00Z",
-      "last_published_at": "2026-12-15T05:16:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "job-post.co.kr"
-      ],
-      "categories": [
-        "주가·투자의견",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        "investment"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "POSCO홀딩스 27만원대서 2.52% 내려…리튬 투자 정정 공시",
-          "url": "https://job-post.co.kr/news/articleView.html?idxno=245370",
-          "source": "job-post.co.kr",
-          "source_domain": "job-post.co.kr",
-          "published_at": "2026-12-15T14:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-23T03:18:44.881058Z",
+  "generated_at": "2026-12-23T17:53:47.081850Z",
   "company_name": "원익IPS",
   "stock_code": "240810",
-  "status": "ok",
-  "last_successful_update": "2026-12-23T03:18:44.881058Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-23T17:53:47.081850Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "56320d2bf210d88b",
@@ -160,6 +165,54 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-12T08:23:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c96c623d5d880bbc",
+      "company_name": "원익IPS",
+      "stock_code": "240810",
+      "representative_title": "미국 대중 반도체 규제 강화…주성엔지니어링· 원익IPS 영향권",
+      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=517378",
+      "representative_source": "pinpointnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-23T08:04:00Z",
+      "last_published_at": "2026-12-23T08:04:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "pinpointnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "regulation"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "미국 대중 반도체 규제 강화…주성엔지니어링· 원익IPS 영향권",
+          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=517378",
+          "source": "pinpointnews.co.kr",
+          "source_domain": "pinpointnews.co.kr",
+          "published_at": "2026-12-23T17:04:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -567,53 +620,6 @@
           "source": "pinpointnews.co.kr",
           "source_domain": "pinpointnews.co.kr",
           "published_at": "2026-12-16T17:22:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "250f6ce663d6365b",
-      "company_name": "원익IPS",
-      "stock_code": "240810",
-      "representative_title": "외국인 반도체 ETF 집중 매수…한미반도체· 원익IPS 수혜 '슬금슬금'",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=514856",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-16T07:16:00Z",
-      "last_published_at": "2026-12-16T07:16:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "주가·투자의견",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 0,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "단순 주가·종목 추천 -25"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "외국인 반도체 ETF 집중 매수…한미반도체· 원익IPS 수혜 '슬금슬금'",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=514856",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-16T16:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
