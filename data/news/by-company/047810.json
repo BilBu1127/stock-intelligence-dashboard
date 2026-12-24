@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T17:53:47.081850Z",
+  "generated_at": "2026-12-24T03:13:56.864710Z",
   "company_name": "한국항공우주",
   "stock_code": "047810",
   "status": "partial",
-  "last_successful_update": "2026-12-23T17:53:47.081850Z",
+  "last_successful_update": "2026-12-24T03:13:56.864710Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "HTTP429"
+      "type": "JSONDecodeError"
     }
   ],
   "news": [
@@ -3475,15 +3475,15 @@
       ]
     },
     {
-      "cluster_id": "972ef570ebbb2ee2",
+      "cluster_id": "12517ee25f572bcd",
       "company_name": "한국항공우주",
       "stock_code": "047810",
-      "representative_title": "한화가 KAI를 인수한다면…K국방 득실은?",
-      "representative_url": "https://hankyung.com/article/202609244496i",
-      "representative_source": "hankyung.com",
+      "representative_title": "방산주 대체로 올라… 한국항공우주 ·한화에어로스페이스 2%대, 한화시스...",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=638872",
+      "representative_source": "cbci.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-09-24T01:01:00Z",
-      "last_published_at": "2026-09-24T01:01:00Z",
+      "first_published_at": "2026-12-23T21:40:00Z",
+      "last_published_at": "2026-12-23T21:40:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -3491,32 +3491,73 @@
         "naver"
       ],
       "source_domains": [
-        "hankyung.com"
+        "cbci.co.kr"
       ],
       "categories": [
-        "공급·규제",
-        "인사·M&A"
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "방산주 대체로 올라… 한국항공우주 ·한화에어로스페이스 2%대, 한화시스...",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=638872",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-24T06:40:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "99efa9ea88da803d",
+      "company_name": "한국항공우주",
+      "stock_code": "047810",
+      "representative_title": "KAI, KF-21 양산 전환 속 1~9월 매출 49%↑·영업이익 1.4%↑…영업이익률...",
+      "representative_url": "https://g-enews.com/view.php?ud=202612231857533162fbbec65dfb_1",
+      "representative_source": "g-enews.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-23T19:16:00Z",
+      "last_published_at": "2026-12-23T19:16:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "g-enews.com"
+      ],
+      "categories": [
+        "실적"
       ],
       "event_keywords": [
-        "m_and_a"
+        "earnings",
+        "production"
       ],
-      "importance_score": 55,
-      "importance_level": "watch",
+      "importance_score": 30,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "한화가 KAI를 인수한다면…K국방 득실은?",
-          "url": "https://hankyung.com/article/202609244496i",
-          "source": "hankyung.com",
-          "source_domain": "hankyung.com",
-          "published_at": "2026-09-24T10:01:00+09:00",
+          "title": "KAI, KF-21 양산 전환 속 1~9월 매출 49%↑·영업이익 1.4%↑…영업이익률...",
+          "url": "https://g-enews.com/view.php?ud=202612231857533162fbbec65dfb_1",
+          "source": "g-enews.com",
+          "source_domain": "g-enews.com",
+          "published_at": "2026-12-24T04:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3904,96 +3945,6 @@
           "source": "cbci.co.kr",
           "source_domain": "cbci.co.kr",
           "published_at": "2026-12-23T06:00:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "7b103a86d20613db",
-      "company_name": "한국항공우주",
-      "stock_code": "047810",
-      "representative_title": "KAI, 보잉 B787 핵심 구조물 공급 2033년까지 연장…티타늄 가공 경쟁력...",
-      "representative_url": "https://news2day.co.kr/article/20261222500374",
-      "representative_source": "news2day.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-22T13:32:00Z",
-      "last_published_at": "2026-12-22T13:32:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "news2day.co.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "실적"
-      ],
-      "event_keywords": [
-        "supply"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "KAI, 보잉 B787 핵심 구조물 공급 2033년까지 연장…티타늄 가공 경쟁력...",
-          "url": "https://news2day.co.kr/article/20261222500374",
-          "source": "news2day.co.kr",
-          "source_domain": "news2day.co.kr",
-          "published_at": "2026-12-22T22:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "19cdf1de06f5882d",
-      "company_name": "한국항공우주",
-      "stock_code": "047810",
-      "representative_title": "KAI, FA-50·AAP 유·무인 복합비행 성공…AI 자율비행도 성공",
-      "representative_url": "https://gndomin.com/news/articleView.html?idxno=502154",
-      "representative_source": "gndomin.com",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-22T09:07:00Z",
-      "last_published_at": "2026-12-22T09:07:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "gndomin.com"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "KAI, FA-50·AAP 유·무인 복합비행 성공…AI 자율비행도 성공",
-          "url": "https://gndomin.com/news/articleView.html?idxno=502154",
-          "source": "gndomin.com",
-          "source_domain": "gndomin.com",
-          "published_at": "2026-12-22T18:07:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

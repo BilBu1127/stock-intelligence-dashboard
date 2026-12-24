@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-23T17:53:47.081850Z",
+  "generated_at": "2026-12-24T03:13:56.864710Z",
   "company_name": "포스코인터내셔널",
   "stock_code": "047050",
-  "status": "ok",
-  "last_successful_update": "2026-12-23T17:53:47.081850Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-24T03:13:56.864710Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "332ed0e9eed3eda7",
@@ -769,6 +774,52 @@
       ]
     },
     {
+      "cluster_id": "65b54d7a296a51dd",
+      "company_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "representative_title": "IBK투자증권 \" 포스코인터내셔널 , 인니 가스전 투자 긍정적…잔여 물량 ...",
+      "representative_url": "https://etoday.co.kr/news/view/2664903",
+      "representative_source": "etoday.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-23T23:34:00Z",
+      "last_published_at": "2026-12-23T23:34:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "etoday.co.kr"
+      ],
+      "categories": [
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "investment"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "IBK투자증권 \" 포스코인터내셔널 , 인니 가스전 투자 긍정적…잔여 물량 ...",
+          "url": "https://etoday.co.kr/news/view/2664903",
+          "source": "etoday.co.kr",
+          "source_domain": "etoday.co.kr",
+          "published_at": "2026-12-24T08:34:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "43711ddbce4a6820",
       "company_name": "포스코인터내셔널",
       "stock_code": "047050",
@@ -1207,53 +1258,6 @@
           "source": "topstarnews.net",
           "source_domain": "topstarnews.net",
           "published_at": "2026-12-23T14:40:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "94aefe49ef296c94",
-      "company_name": "포스코인터내셔널",
-      "stock_code": "047050",
-      "representative_title": "포스코인터내셔널 10.86% 올라…인도네시아 가스전 인수대금 보증",
-      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=247381",
-      "representative_source": "job-post.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-23T05:02:00Z",
-      "last_published_at": "2026-12-23T05:02:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "job-post.co.kr"
-      ],
-      "categories": [
-        "인사·M&A",
-        "주가·투자의견"
-      ],
-      "event_keywords": [
-        "m_and_a"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "포스코인터내셔널 10.86% 올라…인도네시아 가스전 인수대금 보증",
-          "url": "https://job-post.co.kr/news/articleView.html?idxno=247381",
-          "source": "job-post.co.kr",
-          "source_domain": "job-post.co.kr",
-          "published_at": "2026-12-23T14:02:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
