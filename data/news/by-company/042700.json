@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-24T17:42:34.719830Z",
+  "generated_at": "2026-12-25T03:03:35.047348Z",
   "company_name": "한미반도체",
   "stock_code": "042700",
-  "status": "ok",
-  "last_successful_update": "2026-12-24T17:42:34.719830Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-25T03:03:35.047348Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "7ab8360a79301690",
@@ -2813,6 +2818,49 @@
       ]
     },
     {
+      "cluster_id": "da7c342d15dc7a67",
+      "company_name": "한미반도체",
+      "stock_code": "042700",
+      "representative_title": "주성엔지니어링·티씨케이 1%대 상승…반도체 장비주 혼조, 한미반도체 ...",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=639172",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-25T00:06:00Z",
+      "last_published_at": "2026-12-25T00:06:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "주성엔지니어링·티씨케이 1%대 상승…반도체 장비주 혼조, 한미반도체 ...",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=639172",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-25T09:06:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "a526f459bcdd7faf",
       "company_name": "한미반도체",
       "stock_code": "042700",
@@ -3226,55 +3274,6 @@
           "source": "job-post.co.kr",
           "source_domain": "job-post.co.kr",
           "published_at": "2026-12-22T14:58:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "61c9bd7b953f957f",
-      "company_name": "한미반도체",
-      "stock_code": "042700",
-      "representative_title": "한미반도체 ·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적",
-      "representative_url": "https://greened.kr/news/articleView.html?idxno=358290",
-      "representative_source": "greened.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-22T05:32:00Z",
-      "last_published_at": "2026-12-22T05:32:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "greened.kr"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품",
-        "실적"
-      ],
-      "event_keywords": [
-        "earnings",
-        "regulation"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "한미반도체 ·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적",
-          "url": "https://greened.kr/news/articleView.html?idxno=358290",
-          "source": "greened.kr",
-          "source_domain": "greened.kr",
-          "published_at": "2026-12-22T14:32:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
