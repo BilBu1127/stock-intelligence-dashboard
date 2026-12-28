@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-27T17:22:24.976254Z",
+  "generated_at": "2026-12-28T02:51:08.636753Z",
   "company_name": "한화에어로스페이스",
   "stock_code": "012450",
-  "status": "ok",
-  "last_successful_update": "2026-12-27T17:22:24.976254Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-28T02:51:08.636753Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "0452564a1416dafd",
@@ -697,6 +702,49 @@
       ]
     },
     {
+      "cluster_id": "5ea913e66f4b9883",
+      "company_name": "한화에어로스페이스",
+      "stock_code": "012450",
+      "representative_title": "한화에어로스페이스 , 美 해상 천무 사격시험 '막전막후' 공개",
+      "representative_url": "https://theguru.co.kr/news/article.html?no=111578",
+      "representative_source": "theguru.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-28T02:22:00Z",
+      "last_published_at": "2026-12-28T02:22:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "theguru.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "한화에어로스페이스 , 美 해상 천무 사격시험 '막전막후' 공개",
+          "url": "https://theguru.co.kr/news/article.html?no=111578",
+          "source": "theguru.co.kr",
+          "source_domain": "theguru.co.kr",
+          "published_at": "2026-12-28T11:22:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "1c5ecddcb52a0d81",
       "company_name": "한화에어로스페이스",
       "stock_code": "012450",
@@ -1089,49 +1137,6 @@
           "source": "pinpointnews.co.kr",
           "source_domain": "pinpointnews.co.kr",
           "published_at": "2026-12-23T14:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "ed7cca92913e6fcf",
-      "company_name": "한화에어로스페이스",
-      "stock_code": "012450",
-      "representative_title": "한국항공우주 6%대 강세 이끈 방산주… 한화에어로스페이스 도 3%대 올라",
-      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=638460",
-      "representative_source": "cbci.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-22T21:00:00Z",
-      "last_published_at": "2026-12-22T21:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "cbci.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "한국항공우주 6%대 강세 이끈 방산주… 한화에어로스페이스 도 3%대 올라",
-          "url": "https://cbci.co.kr/news/articleView.html?idxno=638460",
-          "source": "cbci.co.kr",
-          "source_domain": "cbci.co.kr",
-          "published_at": "2026-12-23T06:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
