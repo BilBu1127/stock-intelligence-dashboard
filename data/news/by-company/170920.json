@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T21:29:11.598903Z",
+  "generated_at": "2026-12-29T04:38:48.612869Z",
   "company_name": "엘티씨",
   "stock_code": "170920",
   "status": "partial",
-  "last_successful_update": "2026-12-28T21:29:11.598903Z",
+  "last_successful_update": "2026-12-29T04:38:48.612869Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "JSONDecodeError"
+      "type": "HTTP429"
     }
   ],
   "news": [
@@ -52,6 +52,57 @@
           "source": "thebell.co.kr",
           "source_domain": "thebell.co.kr",
           "published_at": "2026-11-16T11:02:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c78d383ce79d4911",
+      "company_name": "엘티씨",
+      "stock_code": "170920",
+      "representative_title": "[종목뷰] 엘티씨 , 반도체 신규 공장 투자·낸드 고단화에 실적 성장 전망",
+      "representative_url": "https://finomy.com/news/articleView.html?idxno=271244",
+      "representative_source": "finomy.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-29T00:04:00Z",
+      "last_published_at": "2026-12-29T00:04:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "finomy.com"
+      ],
+      "categories": [
+        "기술·제품",
+        "실적",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "earnings",
+        "investment",
+        "nand",
+        "production"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "[종목뷰] 엘티씨 , 반도체 신규 공장 투자·낸드 고단화에 실적 성장 전망",
+          "url": "https://finomy.com/news/articleView.html?idxno=271244",
+          "source": "finomy.com",
+          "source_domain": "finomy.com",
+          "published_at": "2026-12-29T09:04:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
