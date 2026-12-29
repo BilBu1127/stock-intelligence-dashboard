@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-29T04:38:48.612869Z",
+  "generated_at": "2026-12-29T18:49:26.380015Z",
   "company_name": "원익IPS",
   "stock_code": "240810",
-  "status": "ok",
-  "last_successful_update": "2026-12-29T04:38:48.612869Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-29T18:49:26.380015Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "56320d2bf210d88b",
@@ -160,6 +165,49 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-12T08:23:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "c1210365c1255134",
+      "company_name": "원익IPS",
+      "stock_code": "240810",
+      "representative_title": "원익IPS , 가족친화인증 획득…일·육아 병행 지원 확대",
+      "representative_url": "https://newstown.co.kr/news/articleView.html?idxno=727088",
+      "representative_source": "newstown.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-29T12:16:00Z",
+      "last_published_at": "2026-12-29T12:16:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "newstown.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "원익IPS , 가족친화인증 획득…일·육아 병행 지원 확대",
+          "url": "https://newstown.co.kr/news/articleView.html?idxno=727088",
+          "source": "newstown.co.kr",
+          "source_domain": "newstown.co.kr",
+          "published_at": "2026-12-29T21:16:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -562,50 +610,6 @@
           "source": "pinpointnews.co.kr",
           "source_domain": "pinpointnews.co.kr",
           "published_at": "2026-12-23T04:32:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "26c387801e8a77c3",
-      "company_name": "원익IPS",
-      "stock_code": "240810",
-      "representative_title": "중국에 팔던 장비, 이제 싹 다 막힌다…한미반도체· 원익IPS 진짜 괜찮을...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=516549",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-21T23:22:00Z",
-      "last_published_at": "2026-12-21T23:22:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "중국에 팔던 장비, 이제 싹 다 막힌다…한미반도체· 원익IPS 진짜 괜찮을...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=516549",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-22T08:22:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
