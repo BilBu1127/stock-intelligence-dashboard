@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-29T18:49:26.380015Z",
+  "generated_at": "2026-12-30T03:30:23.513430Z",
   "company_name": "삼성중공업",
   "stock_code": "010140",
-  "status": "ok",
-  "last_successful_update": "2026-12-29T18:49:26.380015Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-30T03:30:23.513430Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "9a858d06781df432",
@@ -2661,138 +2666,49 @@
       ]
     },
     {
-      "cluster_id": "55e7535adb369d9e",
+      "cluster_id": "44307e2eaccbedec",
       "company_name": "삼성중공업",
       "stock_code": "010140",
-      "representative_title": "삼성중공업 , 대형가스운반선 2척 3천74억원에 수주",
-      "representative_url": "https://yna.co.kr/view/AKR20260930041700003?input=1195m",
-      "representative_source": "yna.co.kr",
+      "representative_title": "호실적에도 주가 쉰 조선 3사···상선 수주 질주한 삼성중공업",
+      "representative_url": "https://newsfreezone.co.kr/news/articleView.html?idxno=726509",
+      "representative_source": "newsfreezone.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-09-30T00:12:00Z",
-      "last_published_at": "2026-09-30T01:56:00Z",
-      "article_count": 9,
-      "domestic_article_count": 9,
+      "first_published_at": "2026-12-29T23:54:00Z",
+      "last_published_at": "2026-12-29T23:54:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
         "naver"
       ],
       "source_domains": [
-        "edaily.co.kr",
-        "g-enews.com",
-        "gasnews.com",
-        "idomin.com",
-        "news.tf.co.kr",
-        "news1.kr",
-        "view.asiae.co.kr",
-        "weekly.hankooki.com",
-        "yna.co.kr"
+        "newsfreezone.co.kr"
       ],
       "categories": [
         "공급·규제",
-        "기타",
-        "실적"
+        "실적",
+        "주가·투자의견"
       ],
       "event_keywords": [
-        " 074억",
-        " 3074억",
-        "74억"
+        "earnings"
       ],
-      "importance_score": 40,
-      "importance_level": "watch",
+      "importance_score": 10,
+      "importance_level": "low",
       "scoring_reasons": [
-        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
         "핵심 키워드 +5",
-        "최근 24시간 +5"
+        "최근 24시간 +5",
+        "중요 사건 신호 +15",
+        "단순 주가·종목 추천 -25"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "삼성중공업 , 대형가스운반선 2척 3074억 원 수주",
-          "url": "https://idomin.com/news/articleView.html?idxno=2015940",
-          "source": "idomin.com",
-          "source_domain": "idomin.com",
-          "published_at": "2026-09-30T10:56:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형 가스운반선 2척 수주…3074억 규모",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7186569",
-          "source": "weekly.hankooki.com",
-          "source_domain": "weekly.hankooki.com",
-          "published_at": "2026-09-30T10:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 3,074억원 수주",
-          "url": "https://gasnews.com/news/articleView.html?idxno=127000",
-          "source": "gasnews.com",
-          "source_domain": "gasnews.com",
-          "published_at": "2026-09-30T09:36:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 수주…3074억 규모",
-          "url": "https://g-enews.com/view.php?ud=20260930092246422424debea800_1",
-          "source": "g-enews.com",
-          "source_domain": "g-enews.com",
-          "published_at": "2026-09-30T09:26:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 수주…3074억원 규모",
-          "url": "https://news.tf.co.kr/read/economy/2371072.htm",
-          "source": "news.tf.co.kr",
-          "source_domain": "news.tf.co.kr",
-          "published_at": "2026-09-30T09:23:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 3074억원 수주",
-          "url": "https://view.asiae.co.kr/article/2026093009160361572",
-          "source": "view.asiae.co.kr",
-          "source_domain": "view.asiae.co.kr",
-          "published_at": "2026-09-30T09:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 3천74억원에 수주",
-          "url": "https://yna.co.kr/view/AKR20260930041700003?input=1195m",
-          "source": "yna.co.kr",
-          "source_domain": "yna.co.kr",
-          "published_at": "2026-09-30T09:15:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 대형가스운반선 2척 수주…총 3074억원 규모",
-          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02955286645585368",
-          "source": "edaily.co.kr",
-          "source_domain": "edaily.co.kr",
-          "published_at": "2026-09-30T09:14:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        },
-        {
-          "title": "삼성중공업 , 초대형 가스운반선 2척 3074억원 수주",
-          "url": "https://news1.kr/industry/general-industry/6305476",
-          "source": "news1.kr",
-          "source_domain": "news1.kr",
-          "published_at": "2026-09-30T09:12:00+09:00",
+          "title": "호실적에도 주가 쉰 조선 3사···상선 수주 질주한 삼성중공업",
+          "url": "https://newsfreezone.co.kr/news/articleView.html?idxno=726509",
+          "source": "newsfreezone.co.kr",
+          "source_domain": "newsfreezone.co.kr",
+          "published_at": "2026-12-30T08:54:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -3189,49 +3105,6 @@
           "source": "greened.kr",
           "source_domain": "greened.kr",
           "published_at": "2026-12-25T10:02:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "1ba3e73b8a640f43",
-      "company_name": "삼성중공업",
-      "stock_code": "010140",
-      "representative_title": "거제시의회 ' 삼성중공업 , 체육관 건립이행 촉구' 부결",
-      "representative_url": "https://news.knn.co.kr/news/article/196265",
-      "representative_source": "news.knn.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-24T07:44:00Z",
-      "last_published_at": "2026-12-24T07:44:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "news.knn.co.kr"
-      ],
-      "categories": [
-        "기타"
-      ],
-      "event_keywords": [],
-      "importance_score": 15,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "거제시의회 ' 삼성중공업 , 체육관 건립이행 촉구' 부결",
-          "url": "https://news.knn.co.kr/news/article/196265",
-          "source": "news.knn.co.kr",
-          "source_domain": "news.knn.co.kr",
-          "published_at": "2026-12-24T16:44:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

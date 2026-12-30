@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-29T18:49:26.380015Z",
+  "generated_at": "2026-12-30T03:30:23.513430Z",
   "company_name": "SK하이닉스",
   "stock_code": "000660",
-  "status": "ok",
-  "last_successful_update": "2026-12-29T18:49:26.380015Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-30T03:30:23.513430Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "0a94f90eaa6d684b",
@@ -6334,78 +6339,15 @@
       ]
     },
     {
-      "cluster_id": "2de81f5819e55df3",
+      "cluster_id": "106a86a8533794b8",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "삼성전자· SK하이닉스 HBM 4E 경쟁…2027년 점유율 역전 전망, 32GB·48GB 승...",
-      "representative_url": "https://topstarnews.net/news/articleView.html?idxno=16312993",
-      "representative_source": "topstarnews.net",
+      "representative_title": "SK하이닉스 14조 배당...내년초 결산배당 15兆 또 있어",
+      "representative_url": "https://newstopkorea.com/ko-kr/articles/50068",
+      "representative_source": "newstopkorea.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T08:14:00Z",
-      "last_published_at": "2026-12-29T18:00:00Z",
-      "article_count": 2,
-      "domestic_article_count": 1,
-      "international_article_count": 1,
-      "providers": [
-        "gdelt",
-        "naver"
-      ],
-      "source_domains": [
-        "techtimes.com",
-        "topstarnews.net"
-      ],
-      "categories": [
-        "공급·규제",
-        "기술·제품"
-      ],
-      "event_keywords": [
-        " 32gb",
-        " 48gb",
-        "ai_memory",
-        "hbm"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "국내·해외 교차 보도 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "SK hynix Mass - Produces HBM4E AI Memory , Putting Smaller 32GB Stack First",
-          "url": "https://techtimes.com/articles/333047/20261228/sk-hynix-mass-produces-hbm4e-ai-memory-putting-smaller-32gb-stack-first.htm",
-          "source": "techtimes.com",
-          "source_domain": "techtimes.com",
-          "published_at": "2026-12-29T18:00:00Z",
-          "language": "English",
-          "region": "international",
-          "provider": "GDELT"
-        },
-        {
-          "title": "삼성전자· SK하이닉스 HBM 4E 경쟁…2027년 점유율 역전 전망, 32GB·48GB 승...",
-          "url": "https://topstarnews.net/news/articleView.html?idxno=16312993",
-          "source": "topstarnews.net",
-          "source_domain": "topstarnews.net",
-          "published_at": "2026-12-29T17:14:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "81700067bf233a8d",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "[2026 결산] 삼성전자· SK하이닉스 , 韓 기업사 새로 쓴 한 해…메모리가...",
-      "representative_url": "https://greened.kr/news/articleView.html?idxno=358973",
-      "representative_source": "greened.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-29T13:54:00Z",
-      "last_published_at": "2026-12-29T13:54:00Z",
+      "first_published_at": "2026-12-30T03:10:00Z",
+      "last_published_at": "2026-12-30T03:10:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -6413,15 +6355,14 @@
         "naver"
       ],
       "source_domains": [
-        "greened.kr"
+        "newstopkorea.com"
       ],
       "categories": [
-        "기술·제품",
         "실적",
         "투자·생산"
       ],
       "event_keywords": [
-        "2026"
+        " 14조"
       ],
       "importance_score": 15,
       "importance_level": "low",
@@ -6432,11 +6373,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "[2026 결산] 삼성전자· SK하이닉스 , 韓 기업사 새로 쓴 한 해…메모리가...",
-          "url": "https://greened.kr/news/articleView.html?idxno=358973",
-          "source": "greened.kr",
-          "source_domain": "greened.kr",
-          "published_at": "2026-12-29T22:54:00+09:00",
+          "title": "SK하이닉스 14조 배당...내년초 결산배당 15兆 또 있어",
+          "url": "https://newstopkorea.com/ko-kr/articles/50068",
+          "source": "newstopkorea.com",
+          "source_domain": "newstopkorea.com",
+          "published_at": "2026-12-30T12:10:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -6444,120 +6385,72 @@
       ]
     },
     {
-      "cluster_id": "7c01e086fad760b5",
+      "cluster_id": "2ba4d22da976b43d",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "Intel Future Coral Rapids & Iron Rapids CPUs Could Feature 3D - Stacked DRAM Directly On The Logic Die As SK Hynix Eyes sHBM Partnership",
-      "representative_url": "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus",
-      "representative_source": "wccftech.com",
-      "representative_language": "English",
-      "first_published_at": "2026-12-29T10:45:00Z",
-      "last_published_at": "2026-12-29T10:45:00Z",
-      "article_count": 1,
-      "domestic_article_count": 0,
-      "international_article_count": 1,
-      "providers": [
-        "gdelt"
-      ],
-      "source_domains": [
-        "wccftech.com"
-      ],
-      "categories": [
-        "기술·제품"
-      ],
-      "event_keywords": [
-        "dram",
-        "hbm"
-      ],
-      "importance_score": 25,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +10",
-        "최근 24시간 +5"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "Intel Future Coral Rapids & Iron Rapids CPUs Could Feature 3D - Stacked DRAM Directly On The Logic Die As SK Hynix Eyes sHBM Partnership",
-          "url": "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus",
-          "source": "wccftech.com",
-          "source_domain": "wccftech.com",
-          "published_at": "2026-12-29T10:45:00Z",
-          "language": "English",
-          "region": "international",
-          "provider": "GDELT"
-        }
-      ]
-    },
-    {
-      "cluster_id": "e6aa3c8b72cbbb33",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "HBM 가격도 계약도 맞춤형으로SK하이닉스 , 반도체 판매전략 미세 조정",
-      "representative_url": "https://newsway.co.kr/news/view?ud=2026122912322764932",
-      "representative_source": "newsway.co.kr",
+      "representative_title": "SK하이닉스 , 목표가 300만 원서 190만 원으로 급락…신한투자증권 눈높...",
+      "representative_url": "https://jemin.com/news/articleView.html?idxno=856241",
+      "representative_source": "jemin.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T10:45:00Z",
-      "last_published_at": "2026-12-29T10:45:00Z",
+      "first_published_at": "2026-12-30T03:00:00Z",
+      "last_published_at": "2026-12-30T03:00:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
-        "gdelt",
         "naver"
       ],
       "source_domains": [
-        "newsway.co.kr"
+        "jemin.com"
       ],
       "categories": [
-        "공급·규제",
-        "기술·제품"
+        "기술·제품",
+        "실적",
+        "주가·투자의견",
+        "투자·생산"
       ],
       "event_keywords": [
-        "hbm",
-        "supply"
+        "investment"
       ],
-      "importance_score": 35,
+      "importance_score": 30,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
         "최근 24시간 +5",
         "중요 사건 신호 +15"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "HBM 가격도 계약도 맞춤형으로SK하이닉스 , 반도체 판매전략 미세 조정",
-          "url": "https://newsway.co.kr/news/view?ud=2026122912322764932",
-          "source": "newsway.co.kr",
-          "source_domain": "newsway.co.kr",
-          "published_at": "2026-12-29T10:45:00Z",
+          "title": "SK하이닉스 , 목표가 300만 원서 190만 원으로 급락…신한투자증권 눈높...",
+          "url": "https://jemin.com/news/articleView.html?idxno=856241",
+          "source": "jemin.com",
+          "source_domain": "jemin.com",
+          "published_at": "2026-12-30T12:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
-          "provider": "BOTH"
+          "provider": "NAVER"
         }
       ]
     },
     {
-      "cluster_id": "a2a6f0e58dfe1547",
+      "cluster_id": "19fc6d2f4b93a794",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "5년 전 SK스퀘어 함께 만든 윤풍영 · 송재승 ... 이번엔 SK하이닉스서 다시 뭉쳤다",
-      "representative_url": "https://insight.co.kr/news/587891",
-      "representative_source": "insight.co.kr",
+      "representative_title": "삼성전자 노태문· SK하이닉스 곽노정, 대기업 전문경영인 자사주 취득액...",
+      "representative_url": "https://jemin.com/news/articleView.html?idxno=856240",
+      "representative_source": "jemin.com",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T10:00:00Z",
-      "last_published_at": "2026-12-29T10:00:00Z",
+      "first_published_at": "2026-12-30T02:58:00Z",
+      "last_published_at": "2026-12-30T02:58:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
       "providers": [
-        "gdelt"
+        "naver"
       ],
       "source_domains": [
-        "insight.co.kr"
+        "jemin.com"
       ],
       "categories": [
         "기타"
@@ -6572,27 +6465,27 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "5년 전 SK스퀘어 함께 만든 윤풍영 · 송재승 ... 이번엔 SK하이닉스서 다시 뭉쳤다",
-          "url": "https://insight.co.kr/news/587891",
-          "source": "insight.co.kr",
-          "source_domain": "insight.co.kr",
-          "published_at": "2026-12-29T10:00:00Z",
+          "title": "삼성전자 노태문· SK하이닉스 곽노정, 대기업 전문경영인 자사주 취득액...",
+          "url": "https://jemin.com/news/articleView.html?idxno=856240",
+          "source": "jemin.com",
+          "source_domain": "jemin.com",
+          "published_at": "2026-12-30T11:58:00+09:00",
           "language": "Korean",
           "region": "domestic",
-          "provider": "GDELT"
+          "provider": "NAVER"
         }
       ]
     },
     {
-      "cluster_id": "ab28f6df362e4521",
+      "cluster_id": "87fe06f7ec53a309",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "HBM 경쟁 판도 바뀐다…삼성· SK하이닉스 , 속도 넘어 '용량 전쟁'",
-      "representative_url": "https://queen.co.kr/news/articleView.html?idxno=468733",
-      "representative_source": "queen.co.kr",
+      "representative_title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시...",
+      "representative_url": "https://livebiz.today/news/articleView.html?idxno=208219",
+      "representative_source": "livebiz.today",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T08:56:00Z",
-      "last_published_at": "2026-12-29T08:56:00Z",
+      "first_published_at": "2026-12-30T02:50:00Z",
+      "last_published_at": "2026-12-30T02:50:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -6600,29 +6493,27 @@
         "naver"
       ],
       "source_domains": [
-        "queen.co.kr"
+        "livebiz.today"
       ],
       "categories": [
-        "기술·제품"
+        "공급·규제",
+        "투자·생산"
       ],
-      "event_keywords": [
-        "hbm"
-      ],
-      "importance_score": 20,
+      "event_keywords": [],
+      "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
         "최근 24시간 +5"
       ],
       "needs_review": false,
       "articles": [
         {
-          "title": "HBM 경쟁 판도 바뀐다…삼성· SK하이닉스 , 속도 넘어 '용량 전쟁'",
-          "url": "https://queen.co.kr/news/articleView.html?idxno=468733",
-          "source": "queen.co.kr",
-          "source_domain": "queen.co.kr",
-          "published_at": "2026-12-29T17:56:00+09:00",
+          "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시...",
+          "url": "https://livebiz.today/news/articleView.html?idxno=208219",
+          "source": "livebiz.today",
+          "source_domain": "livebiz.today",
+          "published_at": "2026-12-30T11:50:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -6630,98 +6521,57 @@
       ]
     },
     {
-      "cluster_id": "96f44961f4096984",
+      "cluster_id": "5522ce1dd5b1d412",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "Trump Wont Sign Chip Export Law ; Samsung , SK hynix China Fab Licenses Expire Day Before It Starts",
-      "representative_url": "https://techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
-      "representative_source": "techtimes.com",
-      "representative_language": "English",
-      "first_published_at": "2026-12-29T08:45:00Z",
-      "last_published_at": "2026-12-29T08:45:00Z",
-      "article_count": 1,
-      "domestic_article_count": 0,
-      "international_article_count": 1,
+      "representative_title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주",
+      "representative_url": "https://mk.co.kr/article/12245887",
+      "representative_source": "mk.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-30T02:21:00Z",
+      "last_published_at": "2026-12-30T02:34:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
       "providers": [
-        "gdelt"
+        "naver"
       ],
       "source_domains": [
-        "techtimes.com"
+        "dailian.co.kr",
+        "mk.co.kr"
       ],
       "categories": [
         "공급·규제",
-        "기술·제품",
         "투자·생산"
       ],
       "event_keywords": [
-        "production"
+        " 3213억"
       ],
       "importance_score": 35,
       "importance_level": "low",
       "scoring_reasons": [
+        "Tier 1 출처 +20",
         "회사명이 제목에 정확히 등장 +10",
-        "핵심 키워드 +5",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
+        "최근 24시간 +5"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "articles": [
         {
-          "title": "Trump Wont Sign Chip Export Law ; Samsung , SK hynix China Fab Licenses Expire Day Before It Starts",
-          "url": "https://techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
-          "source": "techtimes.com",
-          "source_domain": "techtimes.com",
-          "published_at": "2026-12-29T08:45:00Z",
-          "language": "English",
-          "region": "international",
-          "provider": "GDELT"
-        }
-      ]
-    },
-    {
-      "cluster_id": "432d5b579551c1fd",
-      "company_name": "SK하이닉스",
-      "stock_code": "000660",
-      "representative_title": "'예상 실적 1000조인데 주가는 반토막'…삼전· SK하이닉스 , 연말 극심한...",
-      "representative_url": "https://pointdaily.co.kr/news/articleView.html?idxno=331686",
-      "representative_source": "pointdaily.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-29T08:36:00Z",
-      "last_published_at": "2026-12-29T08:36:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pointdaily.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "실적",
-        "주가·투자의견"
-      ],
-      "event_keywords": [
-        " 1000조",
-        "earnings"
-      ],
-      "importance_score": 5,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15",
-        "단순 주가·종목 추천 -25"
-      ],
-      "needs_review": false,
-      "articles": [
+          "title": "동부건설, SK하이닉스 용인서 3213억원 수주",
+          "url": "https://dailian.co.kr/news/view/1733727?sc=Naver",
+          "source": "dailian.co.kr",
+          "source_domain": "dailian.co.kr",
+          "published_at": "2026-12-30T11:34:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
         {
-          "title": "'예상 실적 1000조인데 주가는 반토막'…삼전· SK하이닉스 , 연말 극심한...",
-          "url": "https://pointdaily.co.kr/news/articleView.html?idxno=331686",
-          "source": "pointdaily.co.kr",
-          "source_domain": "pointdaily.co.kr",
-          "published_at": "2026-12-29T17:36:00+09:00",
+          "title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주",
+          "url": "https://mk.co.kr/article/12245887",
+          "source": "mk.co.kr",
+          "source_domain": "mk.co.kr",
+          "published_at": "2026-12-30T11:21:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -6729,15 +6579,15 @@
       ]
     },
     {
-      "cluster_id": "7ce13a6a9ab350a0",
+      "cluster_id": "3e5531e6e31b2c23",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자· SK하이닉스 최대 실...",
-      "representative_url": "https://etnews.com/20261228000383",
-      "representative_source": "etnews.com",
+      "representative_title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+      "representative_url": "https://yna.co.kr/view/AKR20261230089400003?input=1195m",
+      "representative_source": "yna.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T08:02:00Z",
-      "last_published_at": "2026-12-29T08:02:00Z",
+      "first_published_at": "2026-12-30T02:32:00Z",
+      "last_published_at": "2026-12-30T02:32:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -6745,13 +6595,15 @@
         "naver"
       ],
       "source_domains": [
-        "etnews.com"
+        "yna.co.kr"
       ],
       "categories": [
-        "기술·제품",
-        "실적"
+        "공급·규제",
+        "투자·생산"
       ],
-      "event_keywords": [],
+      "event_keywords": [
+        "213억"
+      ],
       "importance_score": 35,
       "importance_level": "low",
       "scoring_reasons": [
@@ -6762,11 +6614,11 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자· SK하이닉스 최대 실...",
-          "url": "https://etnews.com/20261228000383",
-          "source": "etnews.com",
-          "source_domain": "etnews.com",
-          "published_at": "2026-12-29T17:02:00+09:00",
+          "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+          "url": "https://yna.co.kr/view/AKR20261230089400003?input=1195m",
+          "source": "yna.co.kr",
+          "source_domain": "yna.co.kr",
+          "published_at": "2026-12-30T11:32:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -6774,15 +6626,15 @@
       ]
     },
     {
-      "cluster_id": "17b133f6365933c2",
+      "cluster_id": "6e616bf732023c4c",
       "company_name": "SK하이닉스",
       "stock_code": "000660",
-      "representative_title": "SK하이닉스 , 180조 자금 집행 시험대…26.8조 AI 베팅은 '묘수'인가 '자충...",
-      "representative_url": "https://newsquest.co.kr/news/articleView.html?idxno=307924",
-      "representative_source": "newsquest.co.kr",
+      "representative_title": "[단독] SK하이닉스 차세대 메모리 개발, 日키옥시아 한국법인도 뛰었다",
+      "representative_url": "https://dailian.co.kr/news/view/1733740?sc=Naver",
+      "representative_source": "dailian.co.kr",
       "representative_language": "Korean",
-      "first_published_at": "2026-12-29T07:38:00Z",
-      "last_published_at": "2026-12-29T07:38:00Z",
+      "first_published_at": "2026-12-30T02:27:00Z",
+      "last_published_at": "2026-12-30T02:27:00Z",
       "article_count": 1,
       "domestic_article_count": 1,
       "international_article_count": 0,
@@ -6790,16 +6642,12 @@
         "naver"
       ],
       "source_domains": [
-        "newsquest.co.kr"
+        "dailian.co.kr"
       ],
       "categories": [
-        "기술·제품",
-        "주가·투자의견"
+        "기술·제품"
       ],
-      "event_keywords": [
-        " 180조",
-        " 8조"
-      ],
+      "event_keywords": [],
       "importance_score": 15,
       "importance_level": "low",
       "scoring_reasons": [
@@ -6809,11 +6657,177 @@
       "needs_review": false,
       "articles": [
         {
-          "title": "SK하이닉스 , 180조 자금 집행 시험대…26.8조 AI 베팅은 '묘수'인가 '자충...",
-          "url": "https://newsquest.co.kr/news/articleView.html?idxno=307924",
-          "source": "newsquest.co.kr",
-          "source_domain": "newsquest.co.kr",
-          "published_at": "2026-12-29T16:38:00+09:00",
+          "title": "[단독] SK하이닉스 차세대 메모리 개발, 日키옥시아 한국법인도 뛰었다",
+          "url": "https://dailian.co.kr/news/view/1733740?sc=Naver",
+          "source": "dailian.co.kr",
+          "source_domain": "dailian.co.kr",
+          "published_at": "2026-12-30T11:27:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "f8e42b71e10e96dc",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "신한투자증권, SK하이닉스 목표가 190만원으로 하향…\"매수 의견은 유지...",
+      "representative_url": "https://widedaily.com/news/articleView.html?idxno=307067",
+      "representative_source": "widedaily.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-30T02:22:00Z",
+      "last_published_at": "2026-12-30T02:22:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "widedaily.com"
+      ],
+      "categories": [
+        "기술·제품",
+        "주가·투자의견",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "investment"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "신한투자증권, SK하이닉스 목표가 190만원으로 하향…\"매수 의견은 유지...",
+          "url": "https://widedaily.com/news/articleView.html?idxno=307067",
+          "source": "widedaily.com",
+          "source_domain": "widedaily.com",
+          "published_at": "2026-12-30T11:22:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "0c2c122200eed67c",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "동부건설, SK하이닉스 용인서 3213억 공사계약…반도체분야 연간수주 1조...",
+      "representative_url": "https://updownnews.co.kr/news/articleView.html?idxno=320217",
+      "representative_source": "updownnews.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-30T02:04:00Z",
+      "last_published_at": "2026-12-30T02:12:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "smartbizn.com",
+        "updownnews.co.kr"
+      ],
+      "categories": [
+        "공급·규제",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        " 1조",
+        " 3213억",
+        "supply"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스 서 3213억 ...",
+          "url": "https://smartbizn.com/news/articleView.html?idxno=163880",
+          "source": "smartbizn.com",
+          "source_domain": "smartbizn.com",
+          "published_at": "2026-12-30T11:12:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "동부건설, SK하이닉스 용인서 3213억 공사계약…반도체분야 연간수주 1조...",
+          "url": "https://updownnews.co.kr/news/articleView.html?idxno=320217",
+          "source": "updownnews.co.kr",
+          "source_domain": "updownnews.co.kr",
+          "published_at": "2026-12-30T11:04:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "355f359b21c1fd47",
+      "company_name": "SK하이닉스",
+      "stock_code": "000660",
+      "representative_title": "신한證 “ SK하이닉스 , 목표가 300만→190만원…中 데이터센터 증설 차질...",
+      "representative_url": "https://biz.chosun.com/stock/stock_general/2026/12/30/TY3UQ6L7BZCJZOAXUGXXVOGBNA",
+      "representative_source": "biz.chosun.com",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-29T23:36:00Z",
+      "last_published_at": "2026-12-30T01:50:00Z",
+      "article_count": 2,
+      "domestic_article_count": 2,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "biz.chosun.com",
+        "kukinews.com"
+      ],
+      "categories": [
+        "기술·제품",
+        "투자·생산"
+      ],
+      "event_keywords": [
+        "investment"
+      ],
+      "importance_score": 30,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5",
+        "중요 사건 신호 +15"
+      ],
+      "needs_review": true,
+      "articles": [
+        {
+          "title": "신한證 “ SK하이닉스 , 목표가 300만원 →190만원…中 데이터센터 투자 차...",
+          "url": "https://kukinews.com/article/view/kuk202612300042?mtm_campaign=naver",
+          "source": "kukinews.com",
+          "source_domain": "kukinews.com",
+          "published_at": "2026-12-30T10:50:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        },
+        {
+          "title": "신한證 “ SK하이닉스 , 목표가 300만→190만원…中 데이터센터 증설 차질...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/30/TY3UQ6L7BZCJZOAXUGXXVOGBNA",
+          "source": "biz.chosun.com",
+          "source_domain": "biz.chosun.com",
+          "published_at": "2026-12-30T08:36:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

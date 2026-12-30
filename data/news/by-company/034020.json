@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-29T18:49:26.380015Z",
+  "generated_at": "2026-12-30T03:30:23.513430Z",
   "company_name": "두산에너빌리티",
   "stock_code": "034020",
-  "status": "ok",
-  "last_successful_update": "2026-12-29T18:49:26.380015Z",
-  "errors": [],
+  "status": "partial",
+  "last_successful_update": "2026-12-30T03:30:23.513430Z",
+  "errors": [
+    {
+      "provider": "gdelt",
+      "type": "HTTP429"
+    }
+  ],
   "news": [
     {
       "cluster_id": "f342d5bd7b046cac",
@@ -2672,6 +2677,50 @@
       ]
     },
     {
+      "cluster_id": "16cf2141a48b6a9c",
+      "company_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "representative_title": "두산에너빌리티 4%대 반등…원전주 대체로 올랐지만 한전KPS는 뒷걸음",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=639951",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2026-12-29T21:20:00Z",
+      "last_published_at": "2026-12-29T21:20:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 20,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "핵심 키워드 +5",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "두산에너빌리티 4%대 반등…원전주 대체로 올랐지만 한전KPS는 뒷걸음",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=639951",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2026-12-30T06:20:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
       "cluster_id": "4481a40f9dc214cf",
       "company_name": "두산에너빌리티",
       "stock_code": "034020",
@@ -3068,52 +3117,6 @@
           "source": "cbci.co.kr",
           "source_domain": "cbci.co.kr",
           "published_at": "2026-12-29T06:16:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "4587266f689dc46b",
-      "company_name": "두산에너빌리티",
-      "stock_code": "034020",
-      "representative_title": "두산에너빌리티 , 美 AI 데이터센터용 터빈 체코서도 제작…공급 경쟁력...",
-      "representative_url": "https://pinpointnews.co.kr/news/articleView.html?idxno=517281",
-      "representative_source": "pinpointnews.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-28T02:50:00Z",
-      "last_published_at": "2026-12-28T02:50:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "pinpointnews.co.kr"
-      ],
-      "categories": [
-        "공급·규제"
-      ],
-      "event_keywords": [
-        "supply"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "두산에너빌리티 , 美 AI 데이터센터용 터빈 체코서도 제작…공급 경쟁력...",
-          "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=517281",
-          "source": "pinpointnews.co.kr",
-          "source_domain": "pinpointnews.co.kr",
-          "published_at": "2026-12-28T11:50:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"

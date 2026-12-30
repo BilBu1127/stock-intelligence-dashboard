@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-29T18:49:26.380015Z",
+  "updated_at": "2026-12-30T03:30:23.513430Z",
   "companies": {
     "000660": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T13:54:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T03:10:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -17,8 +17,8 @@
           "last_article_published_at": "2026-12-29T18:00:00Z",
           "last_collected_at": "2026-12-29T18:49:26.380015Z",
           "continuation": null,
-          "last_error": null,
-          "consecutive_failures": 0
+          "last_error": "HTTP429",
+          "consecutive_failures": 1
         }
       },
       "event_fingerprints": [
@@ -219,44 +219,44 @@
           "last_seen_at": "2026-10-03T21:15:00Z"
         },
         {
-          "cluster_id": "2de81f5819e55df3",
-          "last_seen_at": "2026-12-29T18:00:00Z"
+          "cluster_id": "106a86a8533794b8",
+          "last_seen_at": "2026-12-30T03:10:00Z"
         },
         {
-          "cluster_id": "81700067bf233a8d",
-          "last_seen_at": "2026-12-29T13:54:00Z"
+          "cluster_id": "2ba4d22da976b43d",
+          "last_seen_at": "2026-12-30T03:00:00Z"
         },
         {
-          "cluster_id": "7c01e086fad760b5",
-          "last_seen_at": "2026-12-29T10:45:00Z"
+          "cluster_id": "19fc6d2f4b93a794",
+          "last_seen_at": "2026-12-30T02:58:00Z"
         },
         {
-          "cluster_id": "e6aa3c8b72cbbb33",
-          "last_seen_at": "2026-12-29T10:45:00Z"
+          "cluster_id": "87fe06f7ec53a309",
+          "last_seen_at": "2026-12-30T02:50:00Z"
         },
         {
-          "cluster_id": "a2a6f0e58dfe1547",
-          "last_seen_at": "2026-12-29T10:00:00Z"
+          "cluster_id": "5522ce1dd5b1d412",
+          "last_seen_at": "2026-12-30T02:34:00Z"
         },
         {
-          "cluster_id": "ab28f6df362e4521",
-          "last_seen_at": "2026-12-29T08:56:00Z"
+          "cluster_id": "3e5531e6e31b2c23",
+          "last_seen_at": "2026-12-30T02:32:00Z"
         },
         {
-          "cluster_id": "96f44961f4096984",
-          "last_seen_at": "2026-12-29T08:45:00Z"
+          "cluster_id": "6e616bf732023c4c",
+          "last_seen_at": "2026-12-30T02:27:00Z"
         },
         {
-          "cluster_id": "432d5b579551c1fd",
-          "last_seen_at": "2026-12-29T08:36:00Z"
+          "cluster_id": "f8e42b71e10e96dc",
+          "last_seen_at": "2026-12-30T02:22:00Z"
         },
         {
-          "cluster_id": "7ce13a6a9ab350a0",
-          "last_seen_at": "2026-12-29T08:02:00Z"
+          "cluster_id": "0c2c122200eed67c",
+          "last_seen_at": "2026-12-30T02:12:00Z"
         },
         {
-          "cluster_id": "17b133f6365933c2",
-          "last_seen_at": "2026-12-29T07:38:00Z"
+          "cluster_id": "355f359b21c1fd47",
+          "last_seen_at": "2026-12-30T01:50:00Z"
         }
       ],
       "article_hashes": [
@@ -1861,57 +1861,65 @@
           "published_at": "2026-10-04T06:15:00+09:00"
         },
         {
-          "hash": "25c6eed20929965f2e505609",
-          "published_at": "2026-12-29T18:00:00Z"
+          "hash": "c42d5a1af0883256f2ee1671",
+          "published_at": "2026-12-30T12:10:00+09:00"
         },
         {
-          "hash": "181d8447cd03925aa74ad44a",
-          "published_at": "2026-12-29T17:14:00+09:00"
+          "hash": "d91cf4af9fe555a65e6e16f7",
+          "published_at": "2026-12-30T12:00:00+09:00"
         },
         {
-          "hash": "803d4eddcc4aee72f5bf6441",
-          "published_at": "2026-12-29T22:54:00+09:00"
+          "hash": "a64a19c546cb3a0a2c81ec20",
+          "published_at": "2026-12-30T11:58:00+09:00"
         },
         {
-          "hash": "0e8015a645b38105ae17446c",
-          "published_at": "2026-12-29T10:45:00Z"
+          "hash": "7311550cf03baba1d8869c9c",
+          "published_at": "2026-12-30T11:50:00+09:00"
         },
         {
-          "hash": "12fa98b48a284d1fcf32ceb5",
-          "published_at": "2026-12-29T10:45:00Z"
+          "hash": "88ccd15e8c61d50af83a6b3e",
+          "published_at": "2026-12-30T11:34:00+09:00"
         },
         {
-          "hash": "09624ad60b91cb86ac0d078b",
-          "published_at": "2026-12-29T10:00:00Z"
+          "hash": "727666ca99edb4e4f41d0a32",
+          "published_at": "2026-12-30T11:21:00+09:00"
         },
         {
-          "hash": "6257784dde8997314f12523d",
-          "published_at": "2026-12-29T17:56:00+09:00"
+          "hash": "89ff7a7bffee36d119a96c3b",
+          "published_at": "2026-12-30T11:32:00+09:00"
         },
         {
-          "hash": "5d8f56900b2230070f72511f",
-          "published_at": "2026-12-29T08:45:00Z"
+          "hash": "26ab154f7aca39a6bae5d7b5",
+          "published_at": "2026-12-30T11:27:00+09:00"
         },
         {
-          "hash": "3c59e892e43b1a49d12d6b74",
-          "published_at": "2026-12-29T17:36:00+09:00"
+          "hash": "247ee3445496cf8c45911b38",
+          "published_at": "2026-12-30T11:22:00+09:00"
         },
         {
-          "hash": "0df909c31503477eec498367",
-          "published_at": "2026-12-29T17:02:00+09:00"
+          "hash": "bd6c6d29bd4f1c64412e7b17",
+          "published_at": "2026-12-30T11:12:00+09:00"
         },
         {
-          "hash": "c1c6ef291fedee206f74e728",
-          "published_at": "2026-12-29T16:38:00+09:00"
+          "hash": "54b941450b7476e5c571cba5",
+          "published_at": "2026-12-30T11:04:00+09:00"
+        },
+        {
+          "hash": "20e9a2f04bf5789d6d3fedca",
+          "published_at": "2026-12-30T10:50:00+09:00"
+        },
+        {
+          "hash": "270134e50729410350abe33b",
+          "published_at": "2026-12-30T08:36:00+09:00"
         }
       ]
     },
     "005380": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T07:47:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:46:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -1921,14 +1929,18 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
         {
           "cluster_id": "df26c1b1025509ea",
           "last_seen_at": "2026-10-17T07:54:00Z"
+        },
+        {
+          "cluster_id": "95b1bf31059a2b1c",
+          "last_seen_at": "2026-12-30T02:46:00Z"
         },
         {
           "cluster_id": "22def544303e2a4e",
@@ -1965,16 +1977,16 @@
         {
           "cluster_id": "65ed842ba8da5da4",
           "last_seen_at": "2026-12-24T08:08:00Z"
-        },
-        {
-          "cluster_id": "2bd8fca1acb96424",
-          "last_seen_at": "2026-12-24T07:22:00Z"
         }
       ],
       "article_hashes": [
         {
           "hash": "a56cfa3ce78c6970fd32af8d",
           "published_at": "2026-10-17T16:54:00+09:00"
+        },
+        {
+          "hash": "ac6faeba207489f786650426",
+          "published_at": "2026-12-30T11:46:00+09:00"
         },
         {
           "hash": "bfb91398a5b5b14c163e0a3e",
@@ -2011,19 +2023,15 @@
         {
           "hash": "95712ecfbdfd1d1b1a4901e1",
           "published_at": "2026-12-24T17:08:00+09:00"
-        },
-        {
-          "hash": "d8a903e62164c33188c062da",
-          "published_at": "2026-12-24T16:22:00+09:00"
         }
       ]
     },
     "005930": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T14:34:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T03:28:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -2033,11 +2041,19 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "1b09c48e31ca74e9",
+          "last_seen_at": "2026-12-30T03:22:00Z"
+        },
+        {
+          "cluster_id": "f59c1ff9815f5604",
+          "last_seen_at": "2026-12-29T23:20:00Z"
+        },
         {
           "cluster_id": "05826dcc483e8074",
           "last_seen_at": "2026-12-27T22:01:00Z"
@@ -2279,51 +2295,55 @@
           "last_seen_at": "2026-10-03T23:01:00Z"
         },
         {
-          "cluster_id": "8609ac7698bb0384",
-          "last_seen_at": "2026-09-30T22:28:00Z"
+          "cluster_id": "ae764411a30517ff",
+          "last_seen_at": "2026-12-30T03:28:00Z"
         },
         {
-          "cluster_id": "41627cabc97a2849",
-          "last_seen_at": "2026-12-29T14:34:00Z"
+          "cluster_id": "29f15376341168a4",
+          "last_seen_at": "2026-12-30T03:22:00Z"
         },
         {
-          "cluster_id": "8f1f5fe363dbde05",
-          "last_seen_at": "2026-12-29T13:55:00Z"
+          "cluster_id": "71b6bf13f882a7ac",
+          "last_seen_at": "2026-12-30T03:14:00Z"
         },
         {
-          "cluster_id": "66ea79da143309ab",
-          "last_seen_at": "2026-12-29T13:54:00Z"
+          "cluster_id": "b559c3b1350be6fb",
+          "last_seen_at": "2026-12-30T03:02:00Z"
         },
         {
-          "cluster_id": "153bece73131ebb4",
-          "last_seen_at": "2026-12-29T13:54:00Z"
+          "cluster_id": "e3b040498474cd18",
+          "last_seen_at": "2026-12-30T02:58:00Z"
         },
         {
-          "cluster_id": "ffa708407583720a",
-          "last_seen_at": "2026-12-29T12:16:00Z"
+          "cluster_id": "b951c06713695646",
+          "last_seen_at": "2026-12-30T02:46:00Z"
         },
         {
-          "cluster_id": "b323863b8f5e2fb5",
-          "last_seen_at": "2026-12-29T11:42:00Z"
+          "cluster_id": "dac219e212782625",
+          "last_seen_at": "2026-12-30T02:40:00Z"
         },
         {
-          "cluster_id": "ad32b89fc6f14308",
-          "last_seen_at": "2026-12-29T11:34:00Z"
+          "cluster_id": "62d811a284375a83",
+          "last_seen_at": "2026-12-30T02:32:00Z"
         },
         {
-          "cluster_id": "681821f3519f12ff",
-          "last_seen_at": "2026-12-29T09:54:00Z"
+          "cluster_id": "d4be4e4fd580fb6a",
+          "last_seen_at": "2026-12-30T02:28:00Z"
         },
         {
-          "cluster_id": "d6c7828e377bd972",
-          "last_seen_at": "2026-12-29T09:34:00Z"
-        },
-        {
-          "cluster_id": "7b6d04775cf7d99d",
-          "last_seen_at": "2026-12-29T08:28:00Z"
+          "cluster_id": "da332ccaac4f1e1d",
+          "last_seen_at": "2026-12-30T02:19:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "03d2cfb7a30259e4fc0e6c80",
+          "published_at": "2026-12-30T12:22:00+09:00"
+        },
+        {
+          "hash": "e63fbf31367ead10223951f5",
+          "published_at": "2026-12-30T08:20:00+09:00"
+        },
         {
           "hash": "02a5ecab6fa411d423f96004",
           "published_at": "2026-12-28T07:01:00+09:00"
@@ -3433,57 +3453,61 @@
           "published_at": "2026-10-04T08:01:00+09:00"
         },
         {
-          "hash": "cecf579faf89066a68173a23",
-          "published_at": "2026-10-01T07:28:00+09:00"
+          "hash": "c580f6d9547226ca966fd49f",
+          "published_at": "2026-12-30T12:28:00+09:00"
         },
         {
-          "hash": "60218de3faa8fe984325ac30",
-          "published_at": "2026-12-29T23:34:00+09:00"
+          "hash": "2e40a995423d6a30d8d323ef",
+          "published_at": "2026-12-30T12:26:00+09:00"
         },
         {
-          "hash": "4c733e8b60c96d4c8a462c8e",
-          "published_at": "2026-12-29T22:55:00+09:00"
+          "hash": "9b88e4b10b5924a5bfe7cb71",
+          "published_at": "2026-12-30T11:12:00+09:00"
         },
         {
-          "hash": "803d4eddcc4aee72f5bf6441",
-          "published_at": "2026-12-29T22:54:00+09:00"
+          "hash": "49908929a43024fcd330f390",
+          "published_at": "2026-12-30T12:22:00+09:00"
         },
         {
-          "hash": "00aacf153e97b2dfe3b7efe7",
-          "published_at": "2026-12-29T22:54:00+09:00"
+          "hash": "c45a96ee418b361bca8566b5",
+          "published_at": "2026-12-30T12:14:00+09:00"
         },
         {
-          "hash": "db159480ca43f2b826e1679c",
-          "published_at": "2026-12-29T21:16:00+09:00"
+          "hash": "cc298847bf3bc39821e88952",
+          "published_at": "2026-12-30T12:02:00+09:00"
         },
         {
-          "hash": "611d1713cf67e26e3c11e0f4",
-          "published_at": "2026-12-29T20:42:00+09:00"
+          "hash": "a64a19c546cb3a0a2c81ec20",
+          "published_at": "2026-12-30T11:58:00+09:00"
         },
         {
-          "hash": "c5984a8773ef565a66391a57",
-          "published_at": "2026-12-29T20:34:00+09:00"
+          "hash": "15b954de85116a9ab39a10cd",
+          "published_at": "2026-12-30T11:46:00+09:00"
         },
         {
-          "hash": "1df6219545bafea867bb67aa",
-          "published_at": "2026-12-29T18:54:00+09:00"
+          "hash": "8d162e5c470d3a6eb2146141",
+          "published_at": "2026-12-30T11:40:00+09:00"
         },
         {
-          "hash": "5bf8d7661dd502ce4f41f403",
-          "published_at": "2026-12-29T18:34:00+09:00"
+          "hash": "60d02971afaece940ad55680",
+          "published_at": "2026-12-30T11:32:00+09:00"
         },
         {
-          "hash": "d3f93d71084986eabab9acdf",
-          "published_at": "2026-12-29T17:28:00+09:00"
+          "hash": "0d82b53e73e245976dd9a751",
+          "published_at": "2026-12-30T11:28:00+09:00"
+        },
+        {
+          "hash": "2c41c29351c7baa4c2d5d692",
+          "published_at": "2026-12-30T11:19:00+09:00"
         }
       ]
     },
     "018260": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T08:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T00:50:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -3493,11 +3517,15 @@
           "last_article_published_at": null,
           "last_collected_at": "2026-12-29T18:49:26.380015Z",
           "continuation": null,
-          "last_error": null,
-          "consecutive_failures": 0
+          "last_error": "HTTP429",
+          "consecutive_failures": 1
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "d74e60d936388fe9",
+          "last_seen_at": "2026-12-30T00:50:00Z"
+        },
         {
           "cluster_id": "0d69f9656bc63fbd",
           "last_seen_at": "2026-12-29T08:52:00Z"
@@ -3533,13 +3561,13 @@
         {
           "cluster_id": "e8e5e1fac07c14ea",
           "last_seen_at": "2026-12-21T05:08:00Z"
-        },
-        {
-          "cluster_id": "4ff6557d0944a42f",
-          "last_seen_at": "2026-12-17T04:42:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "8508c9bf671d9dedcf9dd847",
+          "published_at": "2026-12-30T09:50:00+09:00"
+        },
         {
           "hash": "00964f2c6109c98b3389a047",
           "published_at": "2026-12-29T17:52:00+09:00"
@@ -3575,19 +3603,15 @@
         {
           "hash": "47291380bc0a0d20233890bb",
           "published_at": "2026-12-21T14:08:00+09:00"
-        },
-        {
-          "hash": "1ddb2461a2347e1952f2a4df",
-          "published_at": "2026-12-17T13:42:00+09:00"
         }
       ]
     },
     "031980": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-27T03:02:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -3598,7 +3622,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -3681,9 +3705,9 @@
     "062040": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T07:48:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -3694,7 +3718,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -3861,9 +3885,9 @@
     "067310": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-26T00:00:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -3873,8 +3897,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -3993,9 +4017,9 @@
     "101160": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T14:28:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4006,7 +4030,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4097,9 +4121,9 @@
     "108490": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T09:43:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T01:57:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4109,8 +4133,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4155,6 +4179,18 @@
           "last_seen_at": "2026-10-01T08:40:00Z"
         },
         {
+          "cluster_id": "a864bb0381789e8d",
+          "last_seen_at": "2026-12-30T01:57:00Z"
+        },
+        {
+          "cluster_id": "8130b660b0485f28",
+          "last_seen_at": "2026-12-30T01:24:00Z"
+        },
+        {
+          "cluster_id": "4713aad6a1ef7476",
+          "last_seen_at": "2026-12-30T01:22:00Z"
+        },
+        {
           "cluster_id": "7d479ebac14b2cfc",
           "last_seen_at": "2026-12-29T09:43:00Z"
         },
@@ -4181,18 +4217,6 @@
         {
           "cluster_id": "7677b7a0f02003f9",
           "last_seen_at": "2026-12-28T00:45:00Z"
-        },
-        {
-          "cluster_id": "a853c597bedd95c7",
-          "last_seen_at": "2026-12-28T00:42:00Z"
-        },
-        {
-          "cluster_id": "95c3c6d8b28ee8de",
-          "last_seen_at": "2026-12-28T00:03:00Z"
-        },
-        {
-          "cluster_id": "3371cffb8bbb2b46",
-          "last_seen_at": "2026-12-27T23:30:00Z"
         }
       ],
       "article_hashes": [
@@ -4257,6 +4281,18 @@
           "published_at": "2026-10-01T17:40:00+09:00"
         },
         {
+          "hash": "b27db73aed6aae2a44f4149d",
+          "published_at": "2026-12-30T10:57:00+09:00"
+        },
+        {
+          "hash": "0c957704ebe05b3f676d4746",
+          "published_at": "2026-12-30T10:24:00+09:00"
+        },
+        {
+          "hash": "38a1a15dad750ece9817aefc",
+          "published_at": "2026-12-30T10:22:00+09:00"
+        },
+        {
           "hash": "484dbecb7a6c1aa122831e37",
           "published_at": "2026-12-29T18:43:00+09:00"
         },
@@ -4283,27 +4319,15 @@
         {
           "hash": "dd1cba2282727da081fa2e20",
           "published_at": "2026-12-28T09:45:00+09:00"
-        },
-        {
-          "hash": "5f6a667b25c414a020d04f2b",
-          "published_at": "2026-12-28T09:42:00+09:00"
-        },
-        {
-          "hash": "e273a0df07244d1c65b35556",
-          "published_at": "2026-12-28T09:03:00+09:00"
-        },
-        {
-          "hash": "75d0fc3d9d3707be16d7c5be",
-          "published_at": "2026-12-28T08:30:00+09:00"
         }
       ]
     },
     "114810": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-16T21:30:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4313,8 +4337,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4465,9 +4489,9 @@
     "119850": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-17T01:42:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:38:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4477,14 +4501,30 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
         {
           "cluster_id": "279cfa98a72d05a7",
           "last_seen_at": "2026-11-12T23:32:00Z"
+        },
+        {
+          "cluster_id": "c8f9f80c424a4097",
+          "last_seen_at": "2026-12-30T02:38:00Z"
+        },
+        {
+          "cluster_id": "d524f73f8b509a1f",
+          "last_seen_at": "2026-12-30T01:40:00Z"
+        },
+        {
+          "cluster_id": "542743f00f8d7c56",
+          "last_seen_at": "2026-12-30T01:13:00Z"
+        },
+        {
+          "cluster_id": "7a022132c77c83b6",
+          "last_seen_at": "2026-12-30T01:10:00Z"
         },
         {
           "cluster_id": "1dba8b0f386c75bf",
@@ -4509,6 +4549,26 @@
           "published_at": "2026-11-13T08:06:00+09:00"
         },
         {
+          "hash": "46bbceaf1e2615bfdb258528",
+          "published_at": "2026-12-30T11:38:00+09:00"
+        },
+        {
+          "hash": "81d20ec96d4df94665ad2fde",
+          "published_at": "2026-12-30T10:40:00+09:00"
+        },
+        {
+          "hash": "3ab7d473a16db0d646471d5c",
+          "published_at": "2026-12-30T10:13:00+09:00"
+        },
+        {
+          "hash": "46a9bea7db86151a3bf21b16",
+          "published_at": "2026-12-30T10:12:00+09:00"
+        },
+        {
+          "hash": "a066e3c10bcbb9730ce6fcda",
+          "published_at": "2026-12-30T10:10:00+09:00"
+        },
+        {
           "hash": "4ee99babd3ad0d29cc8d6345",
           "published_at": "2026-12-17T10:42:00+09:00"
         },
@@ -4525,9 +4585,9 @@
     "166090": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-01T22:20:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4538,7 +4598,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4581,9 +4641,9 @@
     "200710": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-21T06:56:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4593,8 +4653,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4697,9 +4757,9 @@
     "204620": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-27T15:06:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4709,8 +4769,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -4793,9 +4853,9 @@
     "240810": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T12:16:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-29T23:42:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4806,7 +4866,7 @@
           "last_collected_at": "2026-12-29T04:38:48.612869Z",
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       },
       "event_fingerprints": [
@@ -4821,6 +4881,10 @@
         {
           "cluster_id": "914a63b4a1aa493e",
           "last_seen_at": "2026-10-11T23:23:00Z"
+        },
+        {
+          "cluster_id": "f62bfdd871da04c6",
+          "last_seen_at": "2026-12-29T23:42:00Z"
         },
         {
           "cluster_id": "c1210365c1255134",
@@ -4857,10 +4921,6 @@
         {
           "cluster_id": "c96c623d5d880bbc",
           "last_seen_at": "2026-12-23T08:04:00Z"
-        },
-        {
-          "cluster_id": "792b7f82933289e1",
-          "last_seen_at": "2026-12-22T19:32:00Z"
         }
       ],
       "article_hashes": [
@@ -4879,6 +4939,10 @@
         {
           "hash": "f0f7886e1ce1d3b1e1257c5f",
           "published_at": "2026-10-12T08:23:00+09:00"
+        },
+        {
+          "hash": "174fff4a8718a72aa0fcb718",
+          "published_at": "2026-12-30T08:42:00+09:00"
         },
         {
           "hash": "c6a4c9941c317d8151527126",
@@ -4915,19 +4979,15 @@
         {
           "hash": "23bcc64df7fda3570d106ae4",
           "published_at": "2026-12-23T17:04:00+09:00"
-        },
-        {
-          "hash": "2d3a5bb50f936a0289018bea",
-          "published_at": "2026-12-23T04:32:00+09:00"
         }
       ]
     },
     "252990": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-07T23:44:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -4937,8 +4997,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -5033,9 +5093,9 @@
     "272110": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-15T07:32:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5045,8 +5105,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -5153,9 +5213,9 @@
     "281820": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-16T22:02:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5166,7 +5226,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -5249,9 +5309,9 @@
     "327260": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-18T01:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5262,7 +5322,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -5297,9 +5357,9 @@
     "0008Z0": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-07T23:57:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5309,8 +5369,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -5329,9 +5389,9 @@
     "010120": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-21T05:32:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5342,7 +5402,7 @@
           "last_collected_at": "2026-12-27T17:22:24.976254Z",
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 4
+          "consecutive_failures": 5
         }
       },
       "event_fingerprints": [
@@ -5385,9 +5445,9 @@
     "010140": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T08:18:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-29T23:54:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -5397,8 +5457,8 @@
           "last_article_published_at": "2026-12-28T07:15:00Z",
           "last_collected_at": "2026-12-29T18:49:26.380015Z",
           "continuation": null,
-          "last_error": null,
-          "consecutive_failures": 0
+          "last_error": "HTTP429",
+          "consecutive_failures": 1
         }
       },
       "event_fingerprints": [
@@ -5523,6 +5583,10 @@
           "last_seen_at": "2026-10-02T02:04:00Z"
         },
         {
+          "cluster_id": "44307e2eaccbedec",
+          "last_seen_at": "2026-12-29T23:54:00Z"
+        },
+        {
           "cluster_id": "b743225b9499e49f",
           "last_seen_at": "2026-12-29T08:18:00Z"
         },
@@ -5557,10 +5621,6 @@
         {
           "cluster_id": "96cc1a5c09d5de1c",
           "last_seen_at": "2026-12-25T01:02:00Z"
-        },
-        {
-          "cluster_id": "1ba3e73b8a640f43",
-          "last_seen_at": "2026-12-24T07:44:00Z"
         }
       ],
       "article_hashes": [
@@ -6121,6 +6181,10 @@
           "published_at": "2026-10-02T11:04:00+09:00"
         },
         {
+          "hash": "d65f52e4972614414bc564f2",
+          "published_at": "2026-12-30T08:54:00+09:00"
+        },
+        {
           "hash": "e755660e892d6d6b0f3a66d5",
           "published_at": "2026-12-29T17:18:00+09:00"
         },
@@ -6155,30 +6219,26 @@
         {
           "hash": "812fdf887b912348ee7c815a",
           "published_at": "2026-12-25T10:02:00+09:00"
-        },
-        {
-          "hash": "02aba201aae97c381e6d8762",
-          "published_at": "2026-12-24T16:44:00+09:00"
         }
       ]
     },
     "012330": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T17:14:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T03:06:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-29T04:38:48.612869Z",
-          "last_article_published_at": "2026-11-25T05:15:00Z",
-          "last_collected_at": "2026-12-29T04:38:48.612869Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T01:00:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -6267,8 +6327,36 @@
           "last_seen_at": "2026-10-01T22:02:00Z"
         },
         {
-          "cluster_id": "05a372fdf244730d",
-          "last_seen_at": "2026-09-30T23:04:00Z"
+          "cluster_id": "dbea43956ae2507d",
+          "last_seen_at": "2026-12-30T03:06:00Z"
+        },
+        {
+          "cluster_id": "6e95915199ec0126",
+          "last_seen_at": "2026-12-30T03:05:00Z"
+        },
+        {
+          "cluster_id": "4bcbbb2d93be3aa6",
+          "last_seen_at": "2026-12-30T03:00:00Z"
+        },
+        {
+          "cluster_id": "94e9a77290e5781b",
+          "last_seen_at": "2026-12-30T01:03:00Z"
+        },
+        {
+          "cluster_id": "85b241b5b0472173",
+          "last_seen_at": "2026-12-30T01:00:00Z"
+        },
+        {
+          "cluster_id": "d2b6268f73411a6b",
+          "last_seen_at": "2026-12-30T00:44:00Z"
+        },
+        {
+          "cluster_id": "3c2b5dfe659f3a4b",
+          "last_seen_at": "2026-12-30T00:00:00Z"
+        },
+        {
+          "cluster_id": "fd15ab991bce1a8b",
+          "last_seen_at": "2026-12-29T23:03:00Z"
         },
         {
           "cluster_id": "9cd97919ade36140",
@@ -6277,38 +6365,6 @@
         {
           "cluster_id": "a39330b2f281d27c",
           "last_seen_at": "2026-12-29T13:41:00Z"
-        },
-        {
-          "cluster_id": "2b0384a4da62ee84",
-          "last_seen_at": "2026-12-29T07:56:00Z"
-        },
-        {
-          "cluster_id": "0d5b501dacc1204b",
-          "last_seen_at": "2026-12-29T07:38:00Z"
-        },
-        {
-          "cluster_id": "45120ad4ece0f2c9",
-          "last_seen_at": "2026-12-29T07:02:00Z"
-        },
-        {
-          "cluster_id": "938c748367dd908e",
-          "last_seen_at": "2026-12-29T07:00:00Z"
-        },
-        {
-          "cluster_id": "fa4aecc3551444a6",
-          "last_seen_at": "2026-12-29T06:16:00Z"
-        },
-        {
-          "cluster_id": "b215b8f6b6fe3b3f",
-          "last_seen_at": "2026-12-29T06:11:00Z"
-        },
-        {
-          "cluster_id": "83af0b4d0a1675c1",
-          "last_seen_at": "2026-12-29T05:20:00Z"
-        },
-        {
-          "cluster_id": "894d9651b08c434c",
-          "last_seen_at": "2026-12-29T05:19:00Z"
         }
       ],
       "article_hashes": [
@@ -6529,8 +6585,36 @@
           "published_at": "2026-10-02T07:02:00+09:00"
         },
         {
-          "hash": "32f325a6b4a6afadf7015db9",
-          "published_at": "2026-10-01T08:04:00+09:00"
+          "hash": "f804b753abeec34a9a452ea0",
+          "published_at": "2026-12-30T12:06:00+09:00"
+        },
+        {
+          "hash": "e4acc716f570dd98a37fd02f",
+          "published_at": "2026-12-30T12:05:00+09:00"
+        },
+        {
+          "hash": "00c7c2bae8681bd307230717",
+          "published_at": "2026-12-30T12:00:00+09:00"
+        },
+        {
+          "hash": "677ab566197abb33f04cc15f",
+          "published_at": "2026-12-30T10:03:00+09:00"
+        },
+        {
+          "hash": "fb1159d0c979959618e04bfb",
+          "published_at": "2026-12-30T01:00:00Z"
+        },
+        {
+          "hash": "200968751b4c8ec19249bdd8",
+          "published_at": "2026-12-30T09:44:00+09:00"
+        },
+        {
+          "hash": "ddefa558cbb7f7ef0c5493bf",
+          "published_at": "2026-12-30T09:00:00+09:00"
+        },
+        {
+          "hash": "371888aa5d09578350b857f1",
+          "published_at": "2026-12-30T08:03:00+09:00"
         },
         {
           "hash": "ae67ad1e207eb73ff25b04ec",
@@ -6539,63 +6623,15 @@
         {
           "hash": "68310ea8c67b7274ff956c67",
           "published_at": "2026-12-29T22:41:00+09:00"
-        },
-        {
-          "hash": "e7807bea56b3f6b000ed140b",
-          "published_at": "2026-12-29T16:56:00+09:00"
-        },
-        {
-          "hash": "fc07b446ea87369819e49d74",
-          "published_at": "2026-12-29T14:33:00+09:00"
-        },
-        {
-          "hash": "acbb527d179c70fab171519b",
-          "published_at": "2026-12-29T13:03:00+09:00"
-        },
-        {
-          "hash": "0c3507a9366373473c6a7940",
-          "published_at": "2026-12-29T13:02:00+09:00"
-        },
-        {
-          "hash": "b4003a0846ec51dfbec0b6b3",
-          "published_at": "2026-12-29T16:38:00+09:00"
-        },
-        {
-          "hash": "9d43e92fb5df70b6a8cbd904",
-          "published_at": "2026-12-29T16:02:00+09:00"
-        },
-        {
-          "hash": "28809a956b11be9b3a0a88c7",
-          "published_at": "2026-12-29T16:00:00+09:00"
-        },
-        {
-          "hash": "915459bc1c9e48de3e9d3378",
-          "published_at": "2026-12-29T15:16:00+09:00"
-        },
-        {
-          "hash": "fb0b38a208f7633cf3367721",
-          "published_at": "2026-12-29T15:11:00+09:00"
-        },
-        {
-          "hash": "9ed30e1b90930c5008958804",
-          "published_at": "2026-12-29T14:20:00+09:00"
-        },
-        {
-          "hash": "867eebec620486845422c0a8",
-          "published_at": "2026-12-29T14:19:00+09:00"
-        },
-        {
-          "hash": "644fa8ca9ee52bc497ad3302",
-          "published_at": "2026-12-29T13:03:00+09:00"
         }
       ]
     },
     "034020": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T15:02:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-29T21:20:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -6605,8 +6641,8 @@
           "last_article_published_at": "2026-10-20T06:45:00Z",
           "last_collected_at": "2026-12-29T18:49:26.380015Z",
           "continuation": null,
-          "last_error": null,
-          "consecutive_failures": 0
+          "last_error": "HTTP429",
+          "consecutive_failures": 1
         }
       },
       "event_fingerprints": [
@@ -6751,8 +6787,8 @@
           "last_seen_at": "2026-10-01T08:40:00Z"
         },
         {
-          "cluster_id": "0c8fcbf6b9bfcc79",
-          "last_seen_at": "2026-10-01T00:23:00Z"
+          "cluster_id": "16cf2141a48b6a9c",
+          "last_seen_at": "2026-12-29T21:20:00Z"
         },
         {
           "cluster_id": "4481a40f9dc214cf",
@@ -6789,10 +6825,6 @@
         {
           "cluster_id": "e7f702b7d7b33328",
           "last_seen_at": "2026-12-28T21:16:00Z"
-        },
-        {
-          "cluster_id": "4587266f689dc46b",
-          "last_seen_at": "2026-12-28T02:50:00Z"
         }
       ],
       "article_hashes": [
@@ -7273,12 +7305,8 @@
           "published_at": "2026-10-01T17:40:00+09:00"
         },
         {
-          "hash": "74522aa1bffd2434c38c18b3",
-          "published_at": "2026-10-01T09:23:00+09:00"
-        },
-        {
-          "hash": "fe3d0e93ae6772406d697f4a",
-          "published_at": "2026-10-01T09:02:00+09:00"
+          "hash": "622f6faae198b9f88fe7beed",
+          "published_at": "2026-12-30T06:20:00+09:00"
         },
         {
           "hash": "201e79fda7d07f4969fceb3e",
@@ -7315,19 +7343,15 @@
         {
           "hash": "d24ecb9f8dd298b687af7800",
           "published_at": "2026-12-29T06:16:00+09:00"
-        },
-        {
-          "hash": "3f4f281297d2c230aef9f5f8",
-          "published_at": "2026-12-28T11:50:00+09:00"
         }
       ]
     },
     "035420": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T11:26:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T03:22:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -7338,10 +7362,14 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "25a0dfabf8323f44",
+          "last_seen_at": "2026-12-30T03:00:00Z"
+        },
         {
           "cluster_id": "ef297723b94af324",
           "last_seen_at": "2026-12-09T02:04:00Z"
@@ -7363,6 +7391,30 @@
           "last_seen_at": "2026-10-05T23:34:00Z"
         },
         {
+          "cluster_id": "83e686f216b2ecb5",
+          "last_seen_at": "2026-12-30T03:22:00Z"
+        },
+        {
+          "cluster_id": "7904ac0173901a45",
+          "last_seen_at": "2026-12-30T03:03:00Z"
+        },
+        {
+          "cluster_id": "f721592ad592a796",
+          "last_seen_at": "2026-12-30T03:02:00Z"
+        },
+        {
+          "cluster_id": "1f35055e4db6c634",
+          "last_seen_at": "2026-12-30T03:00:00Z"
+        },
+        {
+          "cluster_id": "877e5681b900b304",
+          "last_seen_at": "2026-12-30T03:00:00Z"
+        },
+        {
+          "cluster_id": "f580f147014529fc",
+          "last_seen_at": "2026-12-29T22:42:00Z"
+        },
+        {
           "cluster_id": "42b314563a3f3660",
           "last_seen_at": "2026-12-29T11:26:00Z"
         },
@@ -7377,33 +7429,13 @@
         {
           "cluster_id": "3fa54a672e7ce26b",
           "last_seen_at": "2026-12-29T02:12:00Z"
-        },
-        {
-          "cluster_id": "da58cc924904fcd8",
-          "last_seen_at": "2026-12-29T00:10:00Z"
-        },
-        {
-          "cluster_id": "e6e42db2ec0cc26f",
-          "last_seen_at": "2026-12-28T10:47:00Z"
-        },
-        {
-          "cluster_id": "ca3fa98822963740",
-          "last_seen_at": "2026-12-28T08:56:00Z"
-        },
-        {
-          "cluster_id": "4a46ee11337b95d4",
-          "last_seen_at": "2026-12-27T07:00:00Z"
-        },
-        {
-          "cluster_id": "c3ae3b88901452e2",
-          "last_seen_at": "2026-12-26T04:50:00Z"
-        },
-        {
-          "cluster_id": "f21aef0f4487bd93",
-          "last_seen_at": "2026-12-26T03:18:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "b3d6d0cc22de7d42c27cd39e",
+          "published_at": "2026-12-30T12:00:00+09:00"
+        },
         {
           "hash": "2169e328bba5a8be5642a702",
           "published_at": "2026-12-09T11:04:00+09:00"
@@ -7425,6 +7457,30 @@
           "published_at": "2026-10-06T08:34:00+09:00"
         },
         {
+          "hash": "dcfd631b85d20602cd4d7cdb",
+          "published_at": "2026-12-30T12:22:00+09:00"
+        },
+        {
+          "hash": "f9ed5fd317e349b006e66fbd",
+          "published_at": "2026-12-30T12:03:00+09:00"
+        },
+        {
+          "hash": "7ea78840679c5c992856bc99",
+          "published_at": "2026-12-30T12:02:00+09:00"
+        },
+        {
+          "hash": "9ea03479ec500ff593f688be",
+          "published_at": "2026-12-30T12:00:00+09:00"
+        },
+        {
+          "hash": "3353caed3cf7f29b7449b526",
+          "published_at": "2026-12-30T12:00:00+09:00"
+        },
+        {
+          "hash": "f60274fb6f67c0c8f21ec729",
+          "published_at": "2026-12-30T07:42:00+09:00"
+        },
+        {
           "hash": "bec43e64527a007db4e888de",
           "published_at": "2026-12-29T20:26:00+09:00"
         },
@@ -7439,50 +7495,26 @@
         {
           "hash": "1462f482ce8de048b099b7e9",
           "published_at": "2026-12-29T11:12:00+09:00"
-        },
-        {
-          "hash": "1e0083a7b0af93bdea28af7c",
-          "published_at": "2026-12-29T09:10:00+09:00"
-        },
-        {
-          "hash": "6efc41c17655e5e567b9332b",
-          "published_at": "2026-12-28T19:47:00+09:00"
-        },
-        {
-          "hash": "d592e64eb83360cee32d7a72",
-          "published_at": "2026-12-28T17:56:00+09:00"
-        },
-        {
-          "hash": "6aaf9b67da21f778f15d2dc4",
-          "published_at": "2026-12-27T16:00:00+09:00"
-        },
-        {
-          "hash": "1433af930098c5d1012e8497",
-          "published_at": "2026-12-26T13:50:00+09:00"
-        },
-        {
-          "hash": "a3eb26d1744e051936902909",
-          "published_at": "2026-12-26T12:18:00+09:00"
         }
       ]
     },
     "042700": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T07:18:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-29T04:38:48.612869Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-28T10:00:00Z",
-          "last_collected_at": "2026-12-29T04:38:48.612869Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -8409,20 +8441,20 @@
     "047050": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T07:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T01:02:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-27T17:22:24.976254Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": null,
-          "last_collected_at": "2026-12-27T17:22:24.976254Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 4
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -8451,8 +8483,12 @@
           "last_seen_at": "2026-10-27T01:33:00Z"
         },
         {
-          "cluster_id": "df87de445450ace4",
-          "last_seen_at": "2026-09-30T22:48:00Z"
+          "cluster_id": "e044f0458775b4ed",
+          "last_seen_at": "2026-12-30T01:02:00Z"
+        },
+        {
+          "cluster_id": "a05f94b0b27da0a4",
+          "last_seen_at": "2026-12-30T00:54:00Z"
         },
         {
           "cluster_id": "7160f95ff1dbd5cb",
@@ -8485,14 +8521,6 @@
         {
           "cluster_id": "4a3cbdbce893033b",
           "last_seen_at": "2026-12-28T23:54:00Z"
-        },
-        {
-          "cluster_id": "b62fedbcede0e463",
-          "last_seen_at": "2026-12-28T23:40:00Z"
-        },
-        {
-          "cluster_id": "3903111374ece272",
-          "last_seen_at": "2026-12-28T23:29:00Z"
         }
       ],
       "article_hashes": [
@@ -8689,8 +8717,12 @@
           "published_at": "2026-10-27T09:14:00+09:00"
         },
         {
-          "hash": "7682af352280d388849d25ac",
-          "published_at": "2026-10-01T07:48:00+09:00"
+          "hash": "f0bf3fb7de59da82d5f8a6f9",
+          "published_at": "2026-12-30T10:02:00+09:00"
+        },
+        {
+          "hash": "0d405fb02e408d10b2b4250f",
+          "published_at": "2026-12-30T09:54:00+09:00"
         },
         {
           "hash": "dd18ce327bac094c08d2d849",
@@ -8723,23 +8755,15 @@
         {
           "hash": "955b7a18a98984f2d9e58a3d",
           "published_at": "2026-12-29T08:54:00+09:00"
-        },
-        {
-          "hash": "5f2ac4f62d77592721aece1c",
-          "published_at": "2026-12-29T08:40:00+09:00"
-        },
-        {
-          "hash": "13e1e8c06a1030602b35fc20",
-          "published_at": "2026-12-29T08:29:00+09:00"
         }
       ]
     },
     "059090": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-24T01:51:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -8749,8 +8773,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -8777,20 +8801,20 @@
     "079550": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T09:34:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:30:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-28T21:29:11.598903Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": null,
-          "last_collected_at": "2026-12-28T21:29:11.598903Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 2
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -8895,6 +8919,14 @@
           "last_seen_at": "2026-10-07T07:08:00Z"
         },
         {
+          "cluster_id": "97d7fadbd51452ee",
+          "last_seen_at": "2026-12-30T02:30:00Z"
+        },
+        {
+          "cluster_id": "b0e2133d2b9d1e60",
+          "last_seen_at": "2026-12-29T22:12:00Z"
+        },
+        {
           "cluster_id": "d9b8b3629a7ac48d",
           "last_seen_at": "2026-12-29T09:12:00Z"
         },
@@ -8925,14 +8957,6 @@
         {
           "cluster_id": "bbf69ddf135c76b7",
           "last_seen_at": "2026-12-29T00:28:00Z"
-        },
-        {
-          "cluster_id": "35b88a8d7448b98a",
-          "last_seen_at": "2026-12-29T00:11:00Z"
-        },
-        {
-          "cluster_id": "e2f1a1ee9afac5bd",
-          "last_seen_at": "2026-12-28T23:56:00Z"
         }
       ],
       "article_hashes": [
@@ -9081,6 +9105,14 @@
           "published_at": "2026-10-07T16:08:00+09:00"
         },
         {
+          "hash": "6462d13039792950d1a30ace",
+          "published_at": "2026-12-30T11:30:00+09:00"
+        },
+        {
+          "hash": "7da7da72b3a05bb3965c3f23",
+          "published_at": "2026-12-30T07:12:00+09:00"
+        },
+        {
           "hash": "df881f3c86e8552d54254da9",
           "published_at": "2026-12-29T18:12:00+09:00"
         },
@@ -9111,45 +9143,15 @@
         {
           "hash": "68a01d9d2c9b9d5bb2ae9eb3",
           "published_at": "2026-12-29T09:28:00+09:00"
-        },
-        {
-          "hash": "a512124425c8a5412a044209",
-          "published_at": "2026-12-29T09:11:00+09:00"
-        },
-        {
-          "hash": "244a99b58b59455cdadf5099",
-          "published_at": "2026-12-29T08:56:00+09:00"
         }
       ]
     },
     "083450": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": null,
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
-          "continuation": null,
-          "last_error": null,
-          "consecutive_failures": 0
-        },
-        "gdelt": {
-          "last_successful_run": null,
-          "last_article_published_at": null,
-          "last_collected_at": null,
-          "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
-        }
-      },
-      "event_fingerprints": [],
-      "article_hashes": []
-    },
-    "084370": {
-      "providers": {
-        "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-13T16:46:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9160,7 +9162,29 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
+        }
+      },
+      "event_fingerprints": [],
+      "article_hashes": []
+    },
+    "084370": {
+      "providers": {
+        "naver": {
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-13T16:46:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
+          "continuation": null,
+          "last_error": null,
+          "consecutive_failures": 0
+        },
+        "gdelt": {
+          "last_successful_run": null,
+          "last_article_published_at": null,
+          "last_collected_at": null,
+          "continuation": null,
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9187,9 +9211,9 @@
     "089030": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T04:10:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9199,8 +9223,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9351,9 +9375,9 @@
     "095610": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-07T13:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9364,7 +9388,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9391,9 +9415,9 @@
     "101490": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-23T00:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9403,8 +9427,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9439,9 +9463,9 @@
     "131290": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-22T07:26:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9451,8 +9475,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9535,9 +9559,9 @@
     "183300": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-28T08:06:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9547,8 +9571,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -9635,9 +9659,9 @@
     "214450": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T02:46:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -9647,8 +9671,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -10119,9 +10143,9 @@
     "278470": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T14:20:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:38:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -10132,10 +10156,14 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "2bdf75bcf98a50c2",
+          "last_seen_at": "2026-12-29T23:26:00Z"
+        },
         {
           "cluster_id": "850a80f02ad6b7dd",
           "last_seen_at": "2026-12-15T05:11:00Z"
@@ -10277,47 +10305,51 @@
           "last_seen_at": "2026-10-12T23:46:00Z"
         },
         {
-          "cluster_id": "44fbe43ceca51dbf",
-          "last_seen_at": "2026-12-29T14:20:00Z"
+          "cluster_id": "0cd653c5d5d11ed0",
+          "last_seen_at": "2026-12-30T02:38:00Z"
         },
         {
-          "cluster_id": "5048de61eb735bf2",
-          "last_seen_at": "2026-12-29T14:09:00Z"
+          "cluster_id": "ceb4b7273ba6d5f6",
+          "last_seen_at": "2026-12-30T01:10:00Z"
         },
         {
-          "cluster_id": "c510be3c9cccfae8",
-          "last_seen_at": "2026-12-29T10:04:00Z"
+          "cluster_id": "0fd6a62746c48bdf",
+          "last_seen_at": "2026-12-30T01:10:00Z"
         },
         {
-          "cluster_id": "9ff86402e783a1c3",
-          "last_seen_at": "2026-12-29T09:44:00Z"
+          "cluster_id": "5479971e381d1f74",
+          "last_seen_at": "2026-12-30T00:58:00Z"
         },
         {
-          "cluster_id": "c825180841299b8a",
-          "last_seen_at": "2026-12-29T09:08:00Z"
+          "cluster_id": "c9ddd32bac7d8530",
+          "last_seen_at": "2026-12-30T00:50:00Z"
         },
         {
-          "cluster_id": "e2450652a1cd1e03",
-          "last_seen_at": "2026-12-29T08:50:00Z"
+          "cluster_id": "efcb511758802f64",
+          "last_seen_at": "2026-12-30T00:36:00Z"
         },
         {
-          "cluster_id": "7d180a1191745b20",
-          "last_seen_at": "2026-12-29T08:48:00Z"
+          "cluster_id": "c3db0dd61c8f5af6",
+          "last_seen_at": "2026-12-30T00:26:00Z"
         },
         {
-          "cluster_id": "281f807a385b0bf7",
-          "last_seen_at": "2026-12-29T08:41:00Z"
+          "cluster_id": "140a4310b75c9cef",
+          "last_seen_at": "2026-12-30T00:04:00Z"
         },
         {
-          "cluster_id": "aa620736a1b27857",
-          "last_seen_at": "2026-12-29T08:38:00Z"
+          "cluster_id": "f1c09d709852e60a",
+          "last_seen_at": "2026-12-29T23:33:00Z"
         },
         {
-          "cluster_id": "b5bea52b2a721d2c",
-          "last_seen_at": "2026-12-29T08:22:00Z"
+          "cluster_id": "3d37ae3141d11f92",
+          "last_seen_at": "2026-12-29T23:26:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "20f2d1de998ba5a3ea14366d",
+          "published_at": "2026-12-30T08:26:00+09:00"
+        },
         {
           "hash": "ea069c21fd0498310cf54233",
           "published_at": "2026-12-15T14:11:00+09:00"
@@ -11487,97 +11519,61 @@
           "published_at": "2026-10-13T08:46:00+09:00"
         },
         {
-          "hash": "7aa208e73a2a4368fb9fb3cd",
-          "published_at": "2026-12-29T23:20:00+09:00"
+          "hash": "4fa1132de17c0f4920408429",
+          "published_at": "2026-12-30T11:38:00+09:00"
         },
         {
-          "hash": "a9fb17d5d789530a64573ed6",
-          "published_at": "2026-12-29T23:09:00+09:00"
+          "hash": "6774886c2180d8e020a3dec3",
+          "published_at": "2026-12-30T10:10:00+09:00"
         },
         {
-          "hash": "6f34c72fa649e3a83dd4b162",
-          "published_at": "2026-12-29T19:15:00+09:00"
+          "hash": "f7dda7c3a86ce1964b51e0dd",
+          "published_at": "2026-12-30T10:10:00+09:00"
         },
         {
-          "hash": "a928f521f51884095507aa03",
-          "published_at": "2026-12-29T18:02:00+09:00"
+          "hash": "9a6413aab704cbf9a777d425",
+          "published_at": "2026-12-30T09:58:00+09:00"
         },
         {
-          "hash": "8e67c4c6781f9b00d5487b7b",
-          "published_at": "2026-12-29T17:48:00+09:00"
+          "hash": "4f8549d0cf437c70adfaa994",
+          "published_at": "2026-12-30T09:50:00+09:00"
         },
         {
-          "hash": "39da3e15cabf1b2d9ab0f87f",
-          "published_at": "2026-12-29T17:21:00+09:00"
+          "hash": "deefe57a05a9e7c5adcb309e",
+          "published_at": "2026-12-30T09:36:00+09:00"
         },
         {
-          "hash": "903574605003c99d1651f146",
-          "published_at": "2026-12-29T17:09:00+09:00"
+          "hash": "8827b3e4273d72a54b48893f",
+          "published_at": "2026-12-30T09:26:00+09:00"
         },
         {
-          "hash": "c00fca1d9e7fda1e44411b8b",
-          "published_at": "2026-12-29T17:09:00+09:00"
+          "hash": "1de19ebd5c628ec49606efee",
+          "published_at": "2026-12-30T09:04:00+09:00"
         },
         {
-          "hash": "79370fd4c9275ba08c6373eb",
-          "published_at": "2026-12-29T16:49:00+09:00"
+          "hash": "c38ad77568c4f5ff77d9f661",
+          "published_at": "2026-12-30T08:33:00+09:00"
         },
         {
-          "hash": "5ad4e42ca92c019a078b6b4a",
-          "published_at": "2026-12-29T16:14:00+09:00"
-        },
-        {
-          "hash": "d86a397a0b8b50001834322a",
-          "published_at": "2026-12-29T19:04:00+09:00"
-        },
-        {
-          "hash": "6ff94d79a3f8fa111418cb4f",
-          "published_at": "2026-12-29T18:44:00+09:00"
-        },
-        {
-          "hash": "50f7f665bd9abaea2f0e7f04",
-          "published_at": "2026-12-29T18:08:00+09:00"
-        },
-        {
-          "hash": "7cec244bc22486cd5e410976",
-          "published_at": "2026-12-29T17:50:00+09:00"
-        },
-        {
-          "hash": "eee98d7d0589025604affee3",
-          "published_at": "2026-12-29T17:15:00+09:00"
-        },
-        {
-          "hash": "ab10e91ac9604dc60aa939af",
-          "published_at": "2026-12-29T17:48:00+09:00"
-        },
-        {
-          "hash": "af08eeb07949e8f0646d0da4",
-          "published_at": "2026-12-29T17:41:00+09:00"
-        },
-        {
-          "hash": "415da1298274dc9b72427aa1",
-          "published_at": "2026-12-29T17:38:00+09:00"
-        },
-        {
-          "hash": "f6b836b3de94dbd4bfe73269",
-          "published_at": "2026-12-29T17:22:00+09:00"
+          "hash": "4fb1a301bc360f5f16e102f3",
+          "published_at": "2026-12-30T08:26:00+09:00"
         }
       ]
     },
     "298040": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T07:00:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:06:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-09-10T05:45:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -11693,6 +11689,18 @@
           "last_seen_at": "2026-10-06T22:45:00Z"
         },
         {
+          "cluster_id": "7b38cc59a3b2e213",
+          "last_seen_at": "2026-12-30T02:06:00Z"
+        },
+        {
+          "cluster_id": "382c097474b958bd",
+          "last_seen_at": "2026-12-30T01:12:00Z"
+        },
+        {
+          "cluster_id": "1d02cf684842cfca",
+          "last_seen_at": "2026-12-30T00:00:00Z"
+        },
+        {
           "cluster_id": "3fe6a2aa49147d22",
           "last_seen_at": "2026-12-29T07:00:00Z"
         },
@@ -11719,18 +11727,6 @@
         {
           "cluster_id": "feef70bb48926d18",
           "last_seen_at": "2026-12-24T03:52:00Z"
-        },
-        {
-          "cluster_id": "a4e81b713bae7e65",
-          "last_seen_at": "2026-12-24T03:14:00Z"
-        },
-        {
-          "cluster_id": "f9b5e92cb2bd055a",
-          "last_seen_at": "2026-12-24T02:10:00Z"
-        },
-        {
-          "cluster_id": "8872ba17d59f095f",
-          "last_seen_at": "2026-12-23T05:22:00Z"
         }
       ],
       "article_hashes": [
@@ -12463,6 +12459,18 @@
           "published_at": "2026-10-07T07:45:00+09:00"
         },
         {
+          "hash": "86f1f01973f6570812969652",
+          "published_at": "2026-12-30T11:06:00+09:00"
+        },
+        {
+          "hash": "205dd2f013904e05fe30487e",
+          "published_at": "2026-12-30T10:12:00+09:00"
+        },
+        {
+          "hash": "af29b560bf2967803ecfec67",
+          "published_at": "2026-12-30T09:00:00+09:00"
+        },
+        {
           "hash": "8fd5aa01306d38df30bc6d51",
           "published_at": "2026-12-29T16:00:00+09:00"
         },
@@ -12489,27 +12497,15 @@
         {
           "hash": "c493221177177569d8f29a9f",
           "published_at": "2026-12-24T12:52:00+09:00"
-        },
-        {
-          "hash": "be517bc80e7e2aab7783fdb6",
-          "published_at": "2026-12-24T12:14:00+09:00"
-        },
-        {
-          "hash": "7db342256503cd2cf4e20abd",
-          "published_at": "2026-12-24T11:10:00+09:00"
-        },
-        {
-          "hash": "740c2158313580c6e8d1453e",
-          "published_at": "2026-12-23T14:22:00+09:00"
         }
       ]
     },
     "319660": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T09:03:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -12519,8 +12515,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -12559,20 +12555,20 @@
     "329180": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T18:36:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T03:30:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-28T02:51:08.636753Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-09-10T10:15:00Z",
-          "last_collected_at": "2026-12-28T02:51:08.636753Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 3
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -12645,44 +12641,44 @@
           "last_seen_at": "2026-10-02T01:32:00Z"
         },
         {
-          "cluster_id": "30d9f529a977b872",
-          "last_seen_at": "2026-12-29T18:36:00Z"
+          "cluster_id": "fb0fdf7a8747424f",
+          "last_seen_at": "2026-12-30T03:30:00Z"
         },
         {
-          "cluster_id": "b481d951ceb33a2d",
-          "last_seen_at": "2026-12-29T12:42:00Z"
+          "cluster_id": "7698a010282be669",
+          "last_seen_at": "2026-12-30T03:28:00Z"
         },
         {
-          "cluster_id": "7f52cf2a047efa52",
-          "last_seen_at": "2026-12-29T06:42:00Z"
+          "cluster_id": "13f453ddb6e90494",
+          "last_seen_at": "2026-12-30T03:18:00Z"
         },
         {
-          "cluster_id": "f990648be617c982",
-          "last_seen_at": "2026-12-29T02:56:00Z"
+          "cluster_id": "e7a7badef28d0029",
+          "last_seen_at": "2026-12-30T03:18:00Z"
         },
         {
-          "cluster_id": "b12aa1a2ad8f48df",
-          "last_seen_at": "2026-12-29T02:16:00Z"
+          "cluster_id": "3a9ec33c68607eca",
+          "last_seen_at": "2026-12-30T03:02:00Z"
         },
         {
-          "cluster_id": "afa97010c6b27c3a",
-          "last_seen_at": "2026-12-28T22:01:00Z"
+          "cluster_id": "5fe95800b8e008eb",
+          "last_seen_at": "2026-12-30T02:50:00Z"
         },
         {
-          "cluster_id": "a9053f3c9a523d19",
-          "last_seen_at": "2026-12-28T15:00:00Z"
+          "cluster_id": "2a21da407a552f21",
+          "last_seen_at": "2026-12-30T02:45:00Z"
         },
         {
-          "cluster_id": "c5437159a1bf0460",
-          "last_seen_at": "2026-12-28T13:04:00Z"
+          "cluster_id": "736793e37a1f39a6",
+          "last_seen_at": "2026-12-30T02:42:00Z"
         },
         {
-          "cluster_id": "d87f05f3d39c2741",
-          "last_seen_at": "2026-12-28T11:07:00Z"
+          "cluster_id": "c5d9c4a00410170b",
+          "last_seen_at": "2026-12-30T02:40:00Z"
         },
         {
-          "cluster_id": "804a8f6468709b5d",
-          "last_seen_at": "2026-12-28T08:18:00Z"
+          "cluster_id": "52692a6ba8cdbbc0",
+          "last_seen_at": "2026-12-30T02:38:00Z"
         }
       ],
       "article_hashes": [
@@ -13327,53 +13323,69 @@
           "published_at": "2026-10-02T09:06:00+09:00"
         },
         {
-          "hash": "6322043aede7c6ab7092d54c",
-          "published_at": "2026-12-30T03:36:00+09:00"
+          "hash": "25d21ea9dd321a2b64eac4b3",
+          "published_at": "2026-12-30T12:30:00+09:00"
         },
         {
-          "hash": "336e7726175ff1ba64281307",
-          "published_at": "2026-12-29T21:42:00+09:00"
+          "hash": "13484f73fd42901df458c7cc",
+          "published_at": "2026-12-30T12:28:00+09:00"
         },
         {
-          "hash": "1b6dca5d5dea3a68f3cba1fb",
-          "published_at": "2026-12-29T15:42:00+09:00"
+          "hash": "0e6db8da8bc6d3ef9dc57cc4",
+          "published_at": "2026-12-30T12:18:00+09:00"
         },
         {
-          "hash": "edb6b3dcfa61d9976b9598d2",
-          "published_at": "2026-12-29T11:56:00+09:00"
+          "hash": "9c9a3651cbee751c59b0e0b7",
+          "published_at": "2026-12-30T12:08:00+09:00"
         },
         {
-          "hash": "5503dc62732ef41f6aaa36a6",
-          "published_at": "2026-12-29T11:16:00+09:00"
+          "hash": "ca65a07814993ad7b398b0e2",
+          "published_at": "2026-12-30T11:30:00+09:00"
         },
         {
-          "hash": "8b1ae4ddb2178f71843f1625",
-          "published_at": "2026-12-29T07:01:00+09:00"
+          "hash": "02bff71f9ed9e97f49ef79af",
+          "published_at": "2026-12-30T12:18:00+09:00"
         },
         {
-          "hash": "f8c904f99554ab86eb004cee",
-          "published_at": "2026-12-29T00:00:00+09:00"
+          "hash": "a813f5ab91f0e5d954be25ea",
+          "published_at": "2026-12-30T12:02:00+09:00"
         },
         {
-          "hash": "5a38d1fce5e5ca0bc9b806b9",
-          "published_at": "2026-12-28T22:04:00+09:00"
+          "hash": "a17b0d93fd15a6a04774d3fc",
+          "published_at": "2026-12-30T11:38:00+09:00"
         },
         {
-          "hash": "94e533d28bd10ec86cee2379",
-          "published_at": "2026-12-28T20:07:00+09:00"
+          "hash": "12c6215da67342374d5c1eb3",
+          "published_at": "2026-12-30T11:30:00+09:00"
         },
         {
-          "hash": "82ee012db4d19f25f29f1124",
-          "published_at": "2026-12-28T17:18:00+09:00"
+          "hash": "ab3fb1e29b6e2e0c7e157619",
+          "published_at": "2026-12-30T11:50:00+09:00"
+        },
+        {
+          "hash": "f280ff04cb6dad29c7f7ce6e",
+          "published_at": "2026-12-30T11:45:00+09:00"
+        },
+        {
+          "hash": "486d06b74366200678410aab",
+          "published_at": "2026-12-30T11:42:00+09:00"
+        },
+        {
+          "hash": "932d84b7f2d561fef3f999ff",
+          "published_at": "2026-12-30T11:40:00+09:00"
+        },
+        {
+          "hash": "a8b20b2f7bcd1fe3fdd233f1",
+          "published_at": "2026-12-30T11:38:00+09:00"
         }
       ]
     },
     "353200": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T07:46:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -13384,7 +13396,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -13515,9 +13527,9 @@
     "356860": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T11:34:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T00:01:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -13528,7 +13540,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -13545,44 +13557,44 @@
           "last_seen_at": "2026-11-11T23:18:00Z"
         },
         {
+          "cluster_id": "e01bc6b98999ba60",
+          "last_seen_at": "2026-12-30T00:01:00Z"
+        },
+        {
+          "cluster_id": "4bdec6cd615d7362",
+          "last_seen_at": "2026-12-29T23:54:00Z"
+        },
+        {
+          "cluster_id": "a1fe3f3d36f9df75",
+          "last_seen_at": "2026-12-29T23:50:00Z"
+        },
+        {
+          "cluster_id": "a2414bed8b22ee01",
+          "last_seen_at": "2026-12-29T23:44:00Z"
+        },
+        {
+          "cluster_id": "d2e2c8f0965dd50a",
+          "last_seen_at": "2026-12-29T23:34:00Z"
+        },
+        {
+          "cluster_id": "52f39bddb26e5a79",
+          "last_seen_at": "2026-12-29T23:32:00Z"
+        },
+        {
+          "cluster_id": "1e7860eeb948d6f1",
+          "last_seen_at": "2026-12-29T23:20:00Z"
+        },
+        {
+          "cluster_id": "e77e167e50c51ba2",
+          "last_seen_at": "2026-12-29T23:19:00Z"
+        },
+        {
+          "cluster_id": "71bad591ad5eeb8d",
+          "last_seen_at": "2026-12-29T21:30:00Z"
+        },
+        {
           "cluster_id": "ae3cd6c41067af39",
           "last_seen_at": "2026-12-29T11:34:00Z"
-        },
-        {
-          "cluster_id": "2d1d18a1d0c93f3a",
-          "last_seen_at": "2026-12-29T00:50:00Z"
-        },
-        {
-          "cluster_id": "4f25b0d1f8223597",
-          "last_seen_at": "2026-12-28T21:46:00Z"
-        },
-        {
-          "cluster_id": "4ca67f0f89e44649",
-          "last_seen_at": "2026-12-25T22:10:00Z"
-        },
-        {
-          "cluster_id": "9ee4cfbff141cc10",
-          "last_seen_at": "2026-12-23T21:30:00Z"
-        },
-        {
-          "cluster_id": "a5bedb6733149dfa",
-          "last_seen_at": "2026-12-21T21:20:00Z"
-        },
-        {
-          "cluster_id": "643e1e0df586b448",
-          "last_seen_at": "2026-12-18T22:20:00Z"
-        },
-        {
-          "cluster_id": "0bcc3be54e3f28ce",
-          "last_seen_at": "2026-12-17T16:22:00Z"
-        },
-        {
-          "cluster_id": "7073b274473f09b0",
-          "last_seen_at": "2026-12-16T20:22:00Z"
-        },
-        {
-          "cluster_id": "4d7b5a6c7196e744",
-          "last_seen_at": "2026-12-16T15:36:00Z"
         }
       ],
       "article_hashes": [
@@ -13599,53 +13611,53 @@
           "published_at": "2026-11-12T08:18:00+09:00"
         },
         {
+          "hash": "1bc4b1debfeb617b0bb47f89",
+          "published_at": "2026-12-30T09:01:00+09:00"
+        },
+        {
+          "hash": "21818cb4ffb5cb6d6a01679f",
+          "published_at": "2026-12-30T08:54:00+09:00"
+        },
+        {
+          "hash": "bb6d4d2f42b0a96372909bcf",
+          "published_at": "2026-12-30T08:50:00+09:00"
+        },
+        {
+          "hash": "5ece3c3ebe27ce2b9fbe76e6",
+          "published_at": "2026-12-30T08:44:00+09:00"
+        },
+        {
+          "hash": "fbfb2920323bcd744318845d",
+          "published_at": "2026-12-30T08:34:00+09:00"
+        },
+        {
+          "hash": "768eeffdc6a17e52f57919bc",
+          "published_at": "2026-12-30T08:32:00+09:00"
+        },
+        {
+          "hash": "11867496771a6c68ff9777d9",
+          "published_at": "2026-12-30T08:20:00+09:00"
+        },
+        {
+          "hash": "29104d67ccdf79afb783d6c4",
+          "published_at": "2026-12-30T08:19:00+09:00"
+        },
+        {
+          "hash": "45fec6f11f0173eabed4f37e",
+          "published_at": "2026-12-30T06:30:00+09:00"
+        },
+        {
           "hash": "1a834a1406651cec4ffa5863",
           "published_at": "2026-12-29T20:34:00+09:00"
-        },
-        {
-          "hash": "8b4df26c61461b4f849d059f",
-          "published_at": "2026-12-29T09:50:00+09:00"
-        },
-        {
-          "hash": "6ceba308ee87b50d741cacd7",
-          "published_at": "2026-12-29T06:46:00+09:00"
-        },
-        {
-          "hash": "0be934cade2f68e60b56718a",
-          "published_at": "2026-12-26T07:10:00+09:00"
-        },
-        {
-          "hash": "639f8cedb414a565088fb4e7",
-          "published_at": "2026-12-24T06:30:00+09:00"
-        },
-        {
-          "hash": "1f458fbe5a8ab67cba4d096e",
-          "published_at": "2026-12-22T06:20:00+09:00"
-        },
-        {
-          "hash": "54b78e0ae09c55ec327896df",
-          "published_at": "2026-12-19T07:20:00+09:00"
-        },
-        {
-          "hash": "667a0f669ef5810a02f4430a",
-          "published_at": "2026-12-18T01:22:00+09:00"
-        },
-        {
-          "hash": "577817cbb45a3c71d1bf62b3",
-          "published_at": "2026-12-17T05:22:00+09:00"
-        },
-        {
-          "hash": "9772e4bda929aaf34f19ed47",
-          "published_at": "2026-12-17T00:36:00+09:00"
         }
       ]
     },
     "357780": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-28T06:46:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -13656,7 +13668,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -13747,9 +13759,9 @@
     "439260": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-24T21:30:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -13760,7 +13772,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -13915,9 +13927,9 @@
     "000720": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T14:28:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T01:26:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -13927,8 +13939,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -14065,6 +14077,18 @@
           "last_seen_at": "2026-10-01T23:47:00Z"
         },
         {
+          "cluster_id": "b50e7757df4ce0df",
+          "last_seen_at": "2026-12-30T01:26:00Z"
+        },
+        {
+          "cluster_id": "18d0c5486188b21b",
+          "last_seen_at": "2026-12-30T00:56:00Z"
+        },
+        {
+          "cluster_id": "9b48cd9fe87f0405",
+          "last_seen_at": "2026-12-30T00:27:00Z"
+        },
+        {
           "cluster_id": "166f13a24e21138c",
           "last_seen_at": "2026-12-29T14:28:00Z"
         },
@@ -14091,18 +14115,6 @@
         {
           "cluster_id": "c9a604d829537bbe",
           "last_seen_at": "2026-12-28T18:23:00Z"
-        },
-        {
-          "cluster_id": "0a3d808e8a00579b",
-          "last_seen_at": "2026-12-28T14:44:00Z"
-        },
-        {
-          "cluster_id": "f2b666a350781411",
-          "last_seen_at": "2026-12-28T12:04:00Z"
-        },
-        {
-          "cluster_id": "a47b5906ad269563",
-          "last_seen_at": "2026-12-28T09:34:00Z"
         }
       ],
       "article_hashes": [
@@ -14607,6 +14619,18 @@
           "published_at": "2026-10-02T08:47:00+09:00"
         },
         {
+          "hash": "c4d6ae27a3ba3a55e9c9ef70",
+          "published_at": "2026-12-30T10:26:00+09:00"
+        },
+        {
+          "hash": "57b8996af32c96ac10b4f6be",
+          "published_at": "2026-12-30T09:56:00+09:00"
+        },
+        {
+          "hash": "f00f7649367742a917cb0f72",
+          "published_at": "2026-12-30T09:27:00+09:00"
+        },
+        {
           "hash": "e271bbc1f40162aefc425581",
           "published_at": "2026-12-29T23:28:00+09:00"
         },
@@ -14633,38 +14657,26 @@
         {
           "hash": "0f6230a60a1435d8c592f543",
           "published_at": "2026-12-29T03:23:00+09:00"
-        },
-        {
-          "hash": "09f4742cc2427c451a378de9",
-          "published_at": "2026-12-28T23:44:00+09:00"
-        },
-        {
-          "hash": "32fe6abae8c8e74b6e8285cb",
-          "published_at": "2026-12-28T21:04:00+09:00"
-        },
-        {
-          "hash": "570c676a87e4aa6907764eb3",
-          "published_at": "2026-12-28T18:34:00+09:00"
         }
       ]
     },
     "005290": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-18T07:57:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-29T04:38:48.612869Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": null,
-          "last_collected_at": "2026-12-29T04:38:48.612869Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
@@ -14699,9 +14711,9 @@
     "005490": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T07:38:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-29T22:46:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -14712,10 +14724,14 @@
           "last_collected_at": "2026-12-29T04:38:48.612869Z",
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "80ca2fe89f1d61fa",
+          "last_seen_at": "2026-12-29T22:46:00Z"
+        },
         {
           "cluster_id": "64c1929f31772dad",
           "last_seen_at": "2026-12-29T07:38:00Z"
@@ -14751,13 +14767,13 @@
         {
           "cluster_id": "95823f00ade21eb1",
           "last_seen_at": "2026-12-19T02:56:00Z"
-        },
-        {
-          "cluster_id": "6b8d78f66a6b791d",
-          "last_seen_at": "2026-12-18T05:58:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "15ca151ee3bad73c40cff49d",
+          "published_at": "2026-12-30T07:46:00+09:00"
+        },
         {
           "hash": "1397b97c0912282136d13c35",
           "published_at": "2026-12-29T16:38:00+09:00"
@@ -14793,19 +14809,15 @@
         {
           "hash": "7ca451b72856d185a47b9d3b",
           "published_at": "2026-12-19T11:56:00+09:00"
-        },
-        {
-          "hash": "5f62baefde5c68598c934576",
-          "published_at": "2026-12-18T14:58:00+09:00"
         }
       ]
     },
     "007660": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T14:30:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T01:55:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -14816,7 +14828,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -14827,6 +14839,10 @@
         {
           "cluster_id": "013cfd1ccf174d07",
           "last_seen_at": "2026-11-02T15:23:00Z"
+        },
+        {
+          "cluster_id": "13d062ae22048f08",
+          "last_seen_at": "2026-12-30T01:55:00Z"
         },
         {
           "cluster_id": "d56ac930f2598195",
@@ -14863,10 +14879,6 @@
         {
           "cluster_id": "4acd5b36d434e848",
           "last_seen_at": "2026-12-24T15:16:00Z"
-        },
-        {
-          "cluster_id": "24a016a787e4377e",
-          "last_seen_at": "2026-12-23T23:34:00Z"
         }
       ],
       "article_hashes": [
@@ -15039,6 +15051,10 @@
           "published_at": "2026-11-02T15:00:00+09:00"
         },
         {
+          "hash": "05be6d4729b6a06f91c33851",
+          "published_at": "2026-12-30T10:55:00+09:00"
+        },
+        {
           "hash": "ed685308c8b4fe250bee5989",
           "published_at": "2026-12-29T23:30:00+09:00"
         },
@@ -15077,33 +15093,37 @@
         {
           "hash": "19f118bc77caa6e5623f8f11",
           "published_at": "2026-12-24T15:28:00+09:00"
-        },
-        {
-          "hash": "115ffd1317a270aeff52bcd0",
-          "published_at": "2026-12-24T08:34:00+09:00"
         }
       ]
     },
     "012450": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T10:18:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:05:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
         },
         "gdelt": {
-          "last_successful_run": "2026-12-29T04:38:48.612869Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-09-23T04:30:00Z",
-          "last_collected_at": "2026-12-29T04:38:48.612869Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 1
+          "last_error": null,
+          "consecutive_failures": 0
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "81c885f809af06d0",
+          "last_seen_at": "2026-12-30T01:50:00Z"
+        },
+        {
+          "cluster_id": "5f341a92fb5fb2c8",
+          "last_seen_at": "2026-12-30T00:32:00Z"
+        },
         {
           "cluster_id": "0452564a1416dafd",
           "last_seen_at": "2026-12-21T08:54:00Z"
@@ -15141,47 +15161,91 @@
           "last_seen_at": "2026-10-01T07:34:00Z"
         },
         {
+          "cluster_id": "487bbc6fe6cfd395",
+          "last_seen_at": "2026-12-30T02:05:00Z"
+        },
+        {
+          "cluster_id": "e3e26c87865932be",
+          "last_seen_at": "2026-12-30T01:02:00Z"
+        },
+        {
+          "cluster_id": "b947d0ad0fac7208",
+          "last_seen_at": "2026-12-30T00:42:00Z"
+        },
+        {
+          "cluster_id": "fd5c9570f04a5d43",
+          "last_seen_at": "2026-12-30T00:34:00Z"
+        },
+        {
+          "cluster_id": "273607cede6844b7",
+          "last_seen_at": "2026-12-30T00:28:00Z"
+        },
+        {
+          "cluster_id": "3a619ff0b212547c",
+          "last_seen_at": "2026-12-30T00:22:00Z"
+        },
+        {
+          "cluster_id": "2d260408148b0b5b",
+          "last_seen_at": "2026-12-30T00:12:00Z"
+        },
+        {
+          "cluster_id": "e983bad44ebbd1b6",
+          "last_seen_at": "2026-12-30T00:03:00Z"
+        },
+        {
+          "cluster_id": "812a1c8da1e7f490",
+          "last_seen_at": "2026-12-29T23:58:00Z"
+        },
+        {
           "cluster_id": "cfb01869f771bbe3",
           "last_seen_at": "2026-12-29T10:18:00Z"
-        },
-        {
-          "cluster_id": "0570a0de464ad85f",
-          "last_seen_at": "2026-12-29T09:32:00Z"
-        },
-        {
-          "cluster_id": "9902f0088be7f06f",
-          "last_seen_at": "2026-12-29T04:32:00Z"
-        },
-        {
-          "cluster_id": "f252af496a85daaf",
-          "last_seen_at": "2026-12-29T04:22:00Z"
-        },
-        {
-          "cluster_id": "4c1526bf3db25a25",
-          "last_seen_at": "2026-12-29T02:58:00Z"
-        },
-        {
-          "cluster_id": "c668d987055cebd7",
-          "last_seen_at": "2026-12-29T02:30:00Z"
-        },
-        {
-          "cluster_id": "6f226bb604ac6689",
-          "last_seen_at": "2026-12-29T02:20:00Z"
-        },
-        {
-          "cluster_id": "59f85e20b620cc43",
-          "last_seen_at": "2026-12-29T02:14:00Z"
-        },
-        {
-          "cluster_id": "c04fcdcbf152f91b",
-          "last_seen_at": "2026-12-29T02:04:00Z"
-        },
-        {
-          "cluster_id": "a8ccfe35880eec0d",
-          "last_seen_at": "2026-12-29T02:02:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "740a48f3f90641d3131d5132",
+          "published_at": "2026-12-30T10:50:00+09:00"
+        },
+        {
+          "hash": "af57d3cd46cc5c398cb5ca24",
+          "published_at": "2026-12-30T10:42:00+09:00"
+        },
+        {
+          "hash": "a30fd6281c2ac249ab10e1da",
+          "published_at": "2026-12-30T10:07:00+09:00"
+        },
+        {
+          "hash": "883d3fa562159c4b34e2b170",
+          "published_at": "2026-12-30T10:02:00+09:00"
+        },
+        {
+          "hash": "7ace79e5d359a463ad635521",
+          "published_at": "2026-12-30T09:30:00+09:00"
+        },
+        {
+          "hash": "dfc8fc6f80165213dce6ba45",
+          "published_at": "2026-12-30T09:28:00+09:00"
+        },
+        {
+          "hash": "061b4e36c668cddcf107cf27",
+          "published_at": "2026-12-30T09:26:00+09:00"
+        },
+        {
+          "hash": "10d9b61750877f2ed3e1febd",
+          "published_at": "2026-12-30T09:14:00+09:00"
+        },
+        {
+          "hash": "a3820c9e514f840ab9917085",
+          "published_at": "2026-12-30T09:10:00+09:00"
+        },
+        {
+          "hash": "2ca64cf3a5e2ca3ffa365bb0",
+          "published_at": "2026-12-30T09:02:00+09:00"
+        },
+        {
+          "hash": "f72102075db1dcefac282619",
+          "published_at": "2026-12-30T09:32:00+09:00"
+        },
         {
           "hash": "2ac9ea496913387f0d6a2369",
           "published_at": "2026-12-21T17:54:00+09:00"
@@ -15315,57 +15379,53 @@
           "published_at": "2026-10-01T16:34:00+09:00"
         },
         {
+          "hash": "768b742d8701e856f5b84903",
+          "published_at": "2026-12-30T11:05:00+09:00"
+        },
+        {
+          "hash": "323c37e180a843b3c4ed9853",
+          "published_at": "2026-12-30T10:02:00+09:00"
+        },
+        {
+          "hash": "91f073f91007636f33fa6822",
+          "published_at": "2026-12-30T09:42:00+09:00"
+        },
+        {
+          "hash": "c41d13e2d1355248d68ab4fe",
+          "published_at": "2026-12-30T09:34:00+09:00"
+        },
+        {
+          "hash": "9c61c16c83f6faf0b148e8ef",
+          "published_at": "2026-12-30T09:28:00+09:00"
+        },
+        {
+          "hash": "852764edf4a8237a8e96b052",
+          "published_at": "2026-12-30T09:22:00+09:00"
+        },
+        {
+          "hash": "48efd5b9fe6d4f2b33ec869b",
+          "published_at": "2026-12-30T09:12:00+09:00"
+        },
+        {
+          "hash": "73d9434cffa3125a3e432cc8",
+          "published_at": "2026-12-30T09:03:00+09:00"
+        },
+        {
+          "hash": "36fa4f653dad2f21a58bfec2",
+          "published_at": "2026-12-30T08:58:00+09:00"
+        },
+        {
           "hash": "2003133fc5115b93f5bcc21d",
           "published_at": "2026-12-29T19:18:00+09:00"
-        },
-        {
-          "hash": "068ab01109a23904b207b522",
-          "published_at": "2026-12-29T18:32:00+09:00"
-        },
-        {
-          "hash": "9196cb46e6b5885292a51fb8",
-          "published_at": "2026-12-29T13:32:00+09:00"
-        },
-        {
-          "hash": "6d8066eb451ea30e3cdead78",
-          "published_at": "2026-12-29T13:22:00+09:00"
-        },
-        {
-          "hash": "61463cff7da7cf595a5cc349",
-          "published_at": "2026-12-29T11:58:00+09:00"
-        },
-        {
-          "hash": "4bbcf670c2e88492e6338ffe",
-          "published_at": "2026-12-29T11:30:00+09:00"
-        },
-        {
-          "hash": "a0038657f23235ca9608206d",
-          "published_at": "2026-12-29T10:38:00+09:00"
-        },
-        {
-          "hash": "e81d8ffad6c04ec1a8f02ce0",
-          "published_at": "2026-12-29T11:20:00+09:00"
-        },
-        {
-          "hash": "3e12d10932c99997307838e2",
-          "published_at": "2026-12-29T11:14:00+09:00"
-        },
-        {
-          "hash": "c10b4bb52a485a776d2fe3e4",
-          "published_at": "2026-12-29T11:04:00+09:00"
-        },
-        {
-          "hash": "aa2dd680669bcd96151825cd",
-          "published_at": "2026-12-29T11:02:00+09:00"
         }
       ]
     },
     "036810": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-29T04:06:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -15375,8 +15435,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -15483,9 +15543,9 @@
     "039440": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-07T03:22:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-29T23:44:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -15496,16 +15556,32 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "054e8f6f6df59edf",
+          "last_seen_at": "2026-12-29T23:44:00Z"
+        },
+        {
+          "cluster_id": "b1cdc66b2c28993c",
+          "last_seen_at": "2026-12-29T23:34:00Z"
+        },
         {
           "cluster_id": "f1e19ce0d97fc284",
           "last_seen_at": "2026-12-07T03:22:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "d3decd89c2098b753e4713cf",
+          "published_at": "2026-12-30T08:44:00+09:00"
+        },
+        {
+          "hash": "4526ce185582b0d39abf08f0",
+          "published_at": "2026-12-30T08:34:00+09:00"
+        },
         {
           "hash": "5a629bc72136841c32458e92",
           "published_at": "2026-12-07T12:22:00+09:00"
@@ -15539,9 +15615,9 @@
     "047810": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T11:48:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:32:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -15552,7 +15628,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -15669,6 +15745,22 @@
           "last_seen_at": "2026-10-08T13:56:00Z"
         },
         {
+          "cluster_id": "ee920c61f8286288",
+          "last_seen_at": "2026-12-30T02:32:00Z"
+        },
+        {
+          "cluster_id": "a5fd90cc5bd95198",
+          "last_seen_at": "2026-12-30T00:40:00Z"
+        },
+        {
+          "cluster_id": "d71a1a7c6c206ead",
+          "last_seen_at": "2026-12-30T00:00:00Z"
+        },
+        {
+          "cluster_id": "67f58a96f3db6935",
+          "last_seen_at": "2026-12-29T22:14:00Z"
+        },
+        {
           "cluster_id": "c659168c3977ff6e",
           "last_seen_at": "2026-12-29T11:48:00Z"
         },
@@ -15691,22 +15783,6 @@
         {
           "cluster_id": "d711ef0cd801da17",
           "last_seen_at": "2026-12-29T06:46:00Z"
-        },
-        {
-          "cluster_id": "0f3ca9b73b62a53f",
-          "last_seen_at": "2026-12-29T06:09:00Z"
-        },
-        {
-          "cluster_id": "49ccf63e0603cbf7",
-          "last_seen_at": "2026-12-29T05:50:00Z"
-        },
-        {
-          "cluster_id": "e41f5aeab19eaa87",
-          "last_seen_at": "2026-12-29T05:50:00Z"
-        },
-        {
-          "cluster_id": "1fe516890605ea76",
-          "last_seen_at": "2026-12-29T05:50:00Z"
         }
       ],
       "article_hashes": [
@@ -16555,6 +16631,22 @@
           "published_at": "2026-10-08T15:56:00+09:00"
         },
         {
+          "hash": "ccc9de07b81231eed9d3f39e",
+          "published_at": "2026-12-30T11:32:00+09:00"
+        },
+        {
+          "hash": "4a261b43972cb200b850cec7",
+          "published_at": "2026-12-30T09:40:00+09:00"
+        },
+        {
+          "hash": "926c432e40e238910110d449",
+          "published_at": "2026-12-30T09:00:00+09:00"
+        },
+        {
+          "hash": "2a05cc0cbe92fdf10d154cd4",
+          "published_at": "2026-12-30T07:14:00+09:00"
+        },
+        {
           "hash": "89ea9194e06b4a6424c759ec",
           "published_at": "2026-12-29T20:48:00+09:00"
         },
@@ -16581,31 +16673,15 @@
         {
           "hash": "345c1ce7b38131cdf1e695a1",
           "published_at": "2026-12-29T15:46:00+09:00"
-        },
-        {
-          "hash": "1209d83dde6a906b3d4d7f27",
-          "published_at": "2026-12-29T15:09:00+09:00"
-        },
-        {
-          "hash": "75dfa8cea321f5928aac3fab",
-          "published_at": "2026-12-29T14:50:00+09:00"
-        },
-        {
-          "hash": "291af5ccf6afa28c75aecaff",
-          "published_at": "2026-12-29T14:50:00+09:00"
-        },
-        {
-          "hash": "ee668bc24771746aeab54436",
-          "published_at": "2026-12-29T14:50:00+09:00"
         }
       ]
     },
     "058470": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-20T02:28:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -16615,8 +16691,8 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -16723,9 +16799,9 @@
     "064350": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T13:18:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:37:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -16735,11 +16811,23 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "last_error": "HTTP429",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
+        {
+          "cluster_id": "e59a1bb703984a33",
+          "last_seen_at": "2026-12-30T01:38:00Z"
+        },
+        {
+          "cluster_id": "cfae66cf73a711fa",
+          "last_seen_at": "2026-12-30T00:20:00Z"
+        },
+        {
+          "cluster_id": "14e307e42be99382",
+          "last_seen_at": "2026-12-29T23:02:00Z"
+        },
         {
           "cluster_id": "e388c4da832a0a21",
           "last_seen_at": "2026-12-29T12:40:00Z"
@@ -16845,6 +16933,34 @@
           "last_seen_at": "2026-10-05T23:28:00Z"
         },
         {
+          "cluster_id": "b52f6dfa2cf49b30",
+          "last_seen_at": "2026-12-30T02:37:00Z"
+        },
+        {
+          "cluster_id": "4eaf6ce79d5dfc37",
+          "last_seen_at": "2026-12-30T00:08:00Z"
+        },
+        {
+          "cluster_id": "cecaa9e429332aae",
+          "last_seen_at": "2026-12-30T00:08:00Z"
+        },
+        {
+          "cluster_id": "19ec5d6e4311f0f1",
+          "last_seen_at": "2026-12-30T00:08:00Z"
+        },
+        {
+          "cluster_id": "5dea08b57d4e56e2",
+          "last_seen_at": "2026-12-29T23:31:00Z"
+        },
+        {
+          "cluster_id": "dbb2967c0f9e665e",
+          "last_seen_at": "2026-12-29T22:12:00Z"
+        },
+        {
+          "cluster_id": "1d5017a9c7e0dda1",
+          "last_seen_at": "2026-12-29T19:16:00Z"
+        },
+        {
           "cluster_id": "4f7af49f4fcd4a28",
           "last_seen_at": "2026-12-29T13:18:00Z"
         },
@@ -16855,37 +16971,21 @@
         {
           "cluster_id": "120c0079d78d7acd",
           "last_seen_at": "2026-12-29T06:54:00Z"
-        },
-        {
-          "cluster_id": "1ea08b52c06ed85e",
-          "last_seen_at": "2026-12-29T06:36:00Z"
-        },
-        {
-          "cluster_id": "7d51ed7c361c673c",
-          "last_seen_at": "2026-12-29T06:10:00Z"
-        },
-        {
-          "cluster_id": "81059b23e3228a32",
-          "last_seen_at": "2026-12-29T05:54:00Z"
-        },
-        {
-          "cluster_id": "8dc36c531fa0cbc8",
-          "last_seen_at": "2026-12-29T04:16:00Z"
-        },
-        {
-          "cluster_id": "28d7418b968e3910",
-          "last_seen_at": "2026-12-29T03:52:00Z"
-        },
-        {
-          "cluster_id": "e0f33ecd793f0c81",
-          "last_seen_at": "2026-12-29T02:50:00Z"
-        },
-        {
-          "cluster_id": "b9cb1d7497a416e6",
-          "last_seen_at": "2026-12-29T01:40:00Z"
         }
       ],
       "article_hashes": [
+        {
+          "hash": "a9179422c872b42afe6c69bc",
+          "published_at": "2026-12-30T10:38:00+09:00"
+        },
+        {
+          "hash": "cca2119e1fffcdf7e3061974",
+          "published_at": "2026-12-30T09:20:00+09:00"
+        },
+        {
+          "hash": "8d80d48e6e5f6e1b16abf90b",
+          "published_at": "2026-12-30T08:02:00+09:00"
+        },
         {
           "hash": "7e61d7da4b8adf921d1c6225",
           "published_at": "2026-12-29T21:40:00+09:00"
@@ -17419,6 +17519,34 @@
           "published_at": "2026-10-06T08:28:00+09:00"
         },
         {
+          "hash": "7caff37d201f3144a0cf2d99",
+          "published_at": "2026-12-30T11:37:00+09:00"
+        },
+        {
+          "hash": "c6d9615ee8837a318e3a1072",
+          "published_at": "2026-12-30T09:08:00+09:00"
+        },
+        {
+          "hash": "9727bf842d61aa5121618a36",
+          "published_at": "2026-12-30T09:08:00+09:00"
+        },
+        {
+          "hash": "e2b9d0d7cec819e3bbe608d3",
+          "published_at": "2026-12-30T09:08:00+09:00"
+        },
+        {
+          "hash": "7bbb518f2b7677584f0d7bb4",
+          "published_at": "2026-12-30T08:31:00+09:00"
+        },
+        {
+          "hash": "7da7da72b3a05bb3965c3f23",
+          "published_at": "2026-12-30T07:12:00+09:00"
+        },
+        {
+          "hash": "090328042b678161f182221b",
+          "published_at": "2026-12-30T04:16:00+09:00"
+        },
+        {
           "hash": "8de3a4a484acdf5e06c83c43",
           "published_at": "2026-12-29T22:18:00+09:00"
         },
@@ -17429,47 +17557,15 @@
         {
           "hash": "7d4ac3334e39d45d20c1c8a0",
           "published_at": "2026-12-29T15:54:00+09:00"
-        },
-        {
-          "hash": "3c3b85624a172578530c55ee",
-          "published_at": "2026-12-29T15:36:00+09:00"
-        },
-        {
-          "hash": "67fc66c173734d962dee6be7",
-          "published_at": "2026-12-29T15:10:00+09:00"
-        },
-        {
-          "hash": "7606e0df15943d9e92be62ae",
-          "published_at": "2026-12-29T14:54:00+09:00"
-        },
-        {
-          "hash": "80904641aa793393bd27edf1",
-          "published_at": "2026-12-29T14:38:00+09:00"
-        },
-        {
-          "hash": "c096ca971a8ff10122ce4419",
-          "published_at": "2026-12-29T13:16:00+09:00"
-        },
-        {
-          "hash": "91299d959d17d4ff4d6d1ff2",
-          "published_at": "2026-12-29T12:52:00+09:00"
-        },
-        {
-          "hash": "81948edbbb5f642fc36e8cf2",
-          "published_at": "2026-12-29T11:50:00+09:00"
-        },
-        {
-          "hash": "4fafba308e8a415768f536a5",
-          "published_at": "2026-12-29T10:40:00+09:00"
         }
       ]
     },
     "080220": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-25T06:24:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -17480,7 +17576,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "JSONDecodeError",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -17579,9 +17675,9 @@
     "126340": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-24T02:00:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -17592,7 +17688,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -17719,9 +17815,9 @@
     "170920": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T10:46:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:06:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -17732,7 +17828,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -17743,6 +17839,14 @@
         {
           "cluster_id": "0c10ad204f7beeed",
           "last_seen_at": "2026-11-16T02:02:00Z"
+        },
+        {
+          "cluster_id": "e29c7e90d3635c16",
+          "last_seen_at": "2026-12-30T02:06:00Z"
+        },
+        {
+          "cluster_id": "ca5493ac1d03bbe5",
+          "last_seen_at": "2026-12-30T00:57:00Z"
         },
         {
           "cluster_id": "29716e79a46b5eb0",
@@ -17775,14 +17879,6 @@
         {
           "cluster_id": "c78d383ce79d4911",
           "last_seen_at": "2026-12-29T00:04:00Z"
-        },
-        {
-          "cluster_id": "46b08431ccd88973",
-          "last_seen_at": "2026-12-16T06:20:00Z"
-        },
-        {
-          "cluster_id": "d95d0a159d1e6861",
-          "last_seen_at": "2026-12-16T05:58:00Z"
         }
       ],
       "article_hashes": [
@@ -17793,6 +17889,14 @@
         {
           "hash": "46fd5e485807ab2d98927177",
           "published_at": "2026-11-16T11:02:00+09:00"
+        },
+        {
+          "hash": "cc5a1a6b0c3b8eb0708b6ee7",
+          "published_at": "2026-12-30T11:06:00+09:00"
+        },
+        {
+          "hash": "6652cc28523fc62793bab710",
+          "published_at": "2026-12-30T09:57:00+09:00"
         },
         {
           "hash": "e6453822235aa18e28cdccd4",
@@ -17837,23 +17941,15 @@
         {
           "hash": "32e900fea06345e2bbc0a9e2",
           "published_at": "2026-12-29T09:04:00+09:00"
-        },
-        {
-          "hash": "6cc19105e0465fef974a9ee1",
-          "published_at": "2026-12-16T15:20:00+09:00"
-        },
-        {
-          "hash": "a5b56fb0a564174a8e2c314f",
-          "published_at": "2026-12-16T14:58:00+09:00"
         }
       ]
     },
     "375500": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
-          "last_article_published_at": "2026-12-29T11:38:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
+          "last_article_published_at": "2026-12-30T02:08:00Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -17864,7 +17960,7 @@
           "last_collected_at": "2026-12-27T02:33:06.911684Z",
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 5
+          "consecutive_failures": 6
         }
       },
       "event_fingerprints": [
@@ -17921,6 +18017,30 @@
           "last_seen_at": "2026-10-14T13:58:00Z"
         },
         {
+          "cluster_id": "7c695edd6ece8dd3",
+          "last_seen_at": "2026-12-30T02:08:00Z"
+        },
+        {
+          "cluster_id": "7d0e4a553966b374",
+          "last_seen_at": "2026-12-30T01:32:00Z"
+        },
+        {
+          "cluster_id": "9f20fa1368f64a14",
+          "last_seen_at": "2026-12-30T01:24:00Z"
+        },
+        {
+          "cluster_id": "7871a06b22cfb727",
+          "last_seen_at": "2026-12-30T00:14:00Z"
+        },
+        {
+          "cluster_id": "a3106c619beca56e",
+          "last_seen_at": "2026-12-29T22:00:00Z"
+        },
+        {
+          "cluster_id": "11a8317bc49fb7b4",
+          "last_seen_at": "2026-12-29T21:10:00Z"
+        },
+        {
           "cluster_id": "94f74a28fdfe4eb2",
           "last_seen_at": "2026-12-29T11:38:00Z"
         },
@@ -17935,30 +18055,6 @@
         {
           "cluster_id": "45dc271c3a95ce84",
           "last_seen_at": "2026-12-29T07:12:00Z"
-        },
-        {
-          "cluster_id": "445c860f7e563370",
-          "last_seen_at": "2026-12-29T06:44:00Z"
-        },
-        {
-          "cluster_id": "b1dc26ef0f0cb8bc",
-          "last_seen_at": "2026-12-29T06:44:00Z"
-        },
-        {
-          "cluster_id": "344ddb27d4d171a0",
-          "last_seen_at": "2026-12-29T06:32:00Z"
-        },
-        {
-          "cluster_id": "b11b392a31d91422",
-          "last_seen_at": "2026-12-29T06:11:00Z"
-        },
-        {
-          "cluster_id": "9dc2b8bfc8e2a714",
-          "last_seen_at": "2026-12-29T05:19:00Z"
-        },
-        {
-          "cluster_id": "099e311258293675",
-          "last_seen_at": "2026-12-29T04:58:00Z"
         }
       ],
       "article_hashes": [
@@ -18587,6 +18683,30 @@
           "published_at": "2026-10-14T13:02:00+09:00"
         },
         {
+          "hash": "e55b60f994d29cd832b2eed0",
+          "published_at": "2026-12-30T11:08:00+09:00"
+        },
+        {
+          "hash": "dd5642c53bb4430e1376416a",
+          "published_at": "2026-12-30T10:32:00+09:00"
+        },
+        {
+          "hash": "86cb58dcdf5e1c7edecce790",
+          "published_at": "2026-12-30T10:24:00+09:00"
+        },
+        {
+          "hash": "0503fd6f76e3c81a503b1807",
+          "published_at": "2026-12-30T09:14:00+09:00"
+        },
+        {
+          "hash": "ee843acfda366eda5309234e",
+          "published_at": "2026-12-30T07:00:00+09:00"
+        },
+        {
+          "hash": "e97c06346ed2652ee1d81e41",
+          "published_at": "2026-12-30T06:10:00+09:00"
+        },
+        {
           "hash": "9c6cc32be4be2c2f0017ce85",
           "published_at": "2026-12-29T20:38:00+09:00"
         },
@@ -18601,39 +18721,15 @@
         {
           "hash": "4a534a15be859a3437b9bc74",
           "published_at": "2026-12-29T16:12:00+09:00"
-        },
-        {
-          "hash": "d38779dc8d40a77f664e7164",
-          "published_at": "2026-12-29T15:44:00+09:00"
-        },
-        {
-          "hash": "6f6feac49475a54f1b526e42",
-          "published_at": "2026-12-29T15:44:00+09:00"
-        },
-        {
-          "hash": "3c374d6fc251182fa96d281f",
-          "published_at": "2026-12-29T15:32:00+09:00"
-        },
-        {
-          "hash": "2959a4c7ad6cb4734c19d5e8",
-          "published_at": "2026-12-29T15:11:00+09:00"
-        },
-        {
-          "hash": "4c1ab4b765505bd6ea5277a9",
-          "published_at": "2026-12-29T14:19:00+09:00"
-        },
-        {
-          "hash": "a46e2368d2416549ea2146df",
-          "published_at": "2026-12-29T13:58:00+09:00"
         }
       ]
     },
     "403870": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-21T05:52:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -18644,7 +18740,7 @@
           "last_collected_at": null,
           "continuation": null,
           "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
@@ -18719,9 +18815,9 @@
     "474610": {
       "providers": {
         "naver": {
-          "last_successful_run": "2026-12-29T18:49:26.380015Z",
+          "last_successful_run": "2026-12-30T03:30:23.513430Z",
           "last_article_published_at": "2026-12-28T02:10:00Z",
-          "last_collected_at": "2026-12-29T18:49:26.380015Z",
+          "last_collected_at": "2026-12-30T03:30:23.513430Z",
           "continuation": null,
           "last_error": null,
           "consecutive_failures": 0
@@ -18731,35 +18827,27 @@
           "last_article_published_at": null,
           "last_collected_at": null,
           "continuation": null,
-          "last_error": "HTTP429",
-          "consecutive_failures": 299
+          "last_error": "JSONDecodeError",
+          "consecutive_failures": 300
         }
       },
       "event_fingerprints": [
         {
           "cluster_id": "f744963c403fdd0c",
           "last_seen_at": "2026-12-28T02:10:00Z"
-        },
-        {
-          "cluster_id": "dd0114933354e647",
-          "last_seen_at": "2026-11-29T02:14:00Z"
         }
       ],
       "article_hashes": [
         {
           "hash": "20044283cf18628981d73af0",
           "published_at": "2026-12-28T11:10:00+09:00"
-        },
-        {
-          "hash": "d0ab7ba4ef53b8bc439fd881",
-          "published_at": "2026-11-29T11:14:00+09:00"
         }
       ]
     }
   },
   "api_usage": {
     "date": "2026-12-30",
-    "naver": 125,
-    "gdelt": 150
+    "naver": 250,
+    "gdelt": 304
   }
 }
