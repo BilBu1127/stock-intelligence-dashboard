@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T18:51:23.643097Z",
+  "generated_at": "2027-01-02T03:27:53.413022Z",
   "company_name": "대덕전자",
   "stock_code": "353200",
   "status": "partial",
-  "last_successful_update": "2027-01-01T18:51:23.643097Z",
+  "last_successful_update": "2027-01-02T03:27:53.413022Z",
   "errors": [
     {
       "provider": "gdelt",
-      "type": "HTTP429"
+      "type": "JSONDecodeError"
     }
   ],
   "news": [
@@ -173,6 +173,49 @@
           "source": "hankyung.com",
           "source_domain": "hankyung.com",
           "published_at": "2026-10-08T08:07:00+09:00",
+          "language": "Korean",
+          "region": "domestic",
+          "provider": "NAVER"
+        }
+      ]
+    },
+    {
+      "cluster_id": "65a79d2b628bef95",
+      "company_name": "대덕전자",
+      "stock_code": "353200",
+      "representative_title": "대덕전자 3%대 약세·티엘비 소폭 올라…반도체기판주 대체로 내려",
+      "representative_url": "https://cbci.co.kr/news/articleView.html?idxno=640678",
+      "representative_source": "cbci.co.kr",
+      "representative_language": "Korean",
+      "first_published_at": "2027-01-01T21:06:00Z",
+      "last_published_at": "2027-01-01T21:06:00Z",
+      "article_count": 1,
+      "domestic_article_count": 1,
+      "international_article_count": 0,
+      "providers": [
+        "naver"
+      ],
+      "source_domains": [
+        "cbci.co.kr"
+      ],
+      "categories": [
+        "기타"
+      ],
+      "event_keywords": [],
+      "importance_score": 15,
+      "importance_level": "low",
+      "scoring_reasons": [
+        "회사명이 제목에 정확히 등장 +10",
+        "최근 24시간 +5"
+      ],
+      "needs_review": false,
+      "articles": [
+        {
+          "title": "대덕전자 3%대 약세·티엘비 소폭 올라…반도체기판주 대체로 내려",
+          "url": "https://cbci.co.kr/news/articleView.html?idxno=640678",
+          "source": "cbci.co.kr",
+          "source_domain": "cbci.co.kr",
+          "published_at": "2027-01-02T06:06:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
@@ -579,54 +622,6 @@
           "source": "newspim.com",
           "source_domain": "newspim.com",
           "published_at": "2026-12-23T17:09:00+09:00",
-          "language": "Korean",
-          "region": "domestic",
-          "provider": "NAVER"
-        }
-      ]
-    },
-    {
-      "cluster_id": "7c468d033aaed4cf",
-      "company_name": "대덕전자",
-      "stock_code": "353200",
-      "representative_title": "대덕전자 7만9400원, 반도체 기판 설비에 5040억원 투자",
-      "representative_url": "https://job-post.co.kr/news/articleView.html?idxno=247460",
-      "representative_source": "job-post.co.kr",
-      "representative_language": "Korean",
-      "first_published_at": "2026-12-23T06:00:00Z",
-      "last_published_at": "2026-12-23T06:00:00Z",
-      "article_count": 1,
-      "domestic_article_count": 1,
-      "international_article_count": 0,
-      "providers": [
-        "naver"
-      ],
-      "source_domains": [
-        "job-post.co.kr"
-      ],
-      "categories": [
-        "기술·제품",
-        "투자·생산"
-      ],
-      "event_keywords": [
-        " 5040억",
-        "investment"
-      ],
-      "importance_score": 30,
-      "importance_level": "low",
-      "scoring_reasons": [
-        "회사명이 제목에 정확히 등장 +10",
-        "최근 24시간 +5",
-        "중요 사건 신호 +15"
-      ],
-      "needs_review": false,
-      "articles": [
-        {
-          "title": "대덕전자 7만9400원, 반도체 기판 설비에 5040억원 투자",
-          "url": "https://job-post.co.kr/news/articleView.html?idxno=247460",
-          "source": "job-post.co.kr",
-          "source_domain": "job-post.co.kr",
-          "published_at": "2026-12-23T15:00:00+09:00",
           "language": "Korean",
           "region": "domestic",
           "provider": "NAVER"
